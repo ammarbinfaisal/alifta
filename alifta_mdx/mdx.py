@@ -43,6 +43,9 @@ def tokens(text: str) -> list[str]:
     return _TOKEN_RE.findall(_QUOTES_RE.sub("", t))
 
 
+_ESCAPE_RE = re.compile(r"\\([\\`*_{}\[\]()#+\-.!<>|~])")
+
+
 @dataclass
 class Tok:
     text: str
@@ -61,6 +64,8 @@ def mdx_tokens(mdx: str) -> list[Tok]:
     pos = 0
 
     def emit(text: str, marker: bool = False) -> None:
+        # Undo Markdown escapes first: Daw\`ah must tokenise like the source's Daw`ah.
+        text = _ESCAPE_RE.sub(r"\1", text).replace("&lt;", "<").replace("&amp;", "&")
         styled = any(t in BLUE_COMPONENTS for t in stack)
         role = next((t.lower() for t in reversed(stack) if t in ("Quran", "Hadith")), None)
         # bold: split on ** and alternate

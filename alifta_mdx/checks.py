@@ -206,7 +206,8 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
         return any(hay[k:k + n] == run for k in range(len(hay) - n + 1))
 
     issues: list[Issue] = []
-    missing, extra = [], []
+    missing, extra = [], []          # runs of 4+ words
+    small_missing, small_extra = [], []  # single words / short runs, with context
     moved = fuzzy = 0
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         a_run, b_run = src_toks[i1:i2], out_toks[j1:j2]
@@ -222,22 +223,30 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
                 moved += len(a_run)
             elif tuple(a_run) not in chrome:
                 missing.append(" ".join(a_run[:25]))
+        elif a_run and op in ("delete", "replace"):
+            ctx = " ".join(src_toks[max(0, i1 - 3):i1])
+            small_missing.append(f"{' '.join(a_run)} (after: …{ctx})" if b_run == [] else
+                                 f"{' '.join(a_run)} → you wrote: {' '.join(b_run)} (after: …{ctx})")
         if op in ("insert", "replace") and len(b_run) >= 4:
             if not occurs(b_run, src_toks):
                 extra.append(" ".join(b_run[:25]))
+        elif b_run and op in ("insert", "replace"):
+            ctx = " ".join(out_toks[max(0, j1 - 3):j1])
+            small_extra.append(f"{' '.join(b_run)} (after: …{ctx})" if op == "insert" else
+                               f"{' '.join(b_run)} instead of: {' '.join(a_run)} (after: …{ctx})")
     recall = min(1.0, (matched + moved + fuzzy) / len(src_toks))
     precision = min(1.0, (matched + moved + fuzzy) / len(out_toks))
     metrics.update(recall=round(recall, 4), precision=round(precision, 4), moved_tokens=moved, fuzzy_tokens=fuzzy)
 
     src_name = "the PDF text layer" if src.kind == "text" else "OCR of the page image"
     hedge = "" if src.kind == "text" else " (OCR can be wrong: verify against the image and only fix real omissions)"
-    for kind, value, err_t, warn_t, runs, verb in (
-        ("recall", recall, th["recall_error"], th["recall_warn"], missing, "missing from your output"),
-        ("precision", precision, th["precision_error"], th["precision_warn"], extra, "in your output but not on the page"),
+    for kind, value, err_t, warn_t, runs, small, verb in (
+        ("recall", recall, th["recall_error"], th["recall_warn"], missing, small_missing, "missing from your output"),
+        ("precision", precision, th["precision_error"], th["precision_warn"], extra, small_extra, "in your output but not on the page"),
     ):
         if value < warn_t:
             sev = "error" if value < err_t else "warn"
-            detail = "; ".join(f'"{r}"' for r in runs[:6]) or "(scattered words)"
+            detail = "; ".join(f'"{r}"' for r in (runs + small)[:10]) or "(word-order differences only)"
             issues.append(Issue(f"fidelity_{kind}", sev,
                                 f"Compared with {src_name}, {100 * (1 - value):.1f}% of words are {verb}{hedge}. Word runs: {detail}"))
 
