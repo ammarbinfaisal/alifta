@@ -176,6 +176,16 @@ def _fuzzy_align(a: list[str], b: list[str]) -> tuple[int, list[str], list[str]]
     return matched, a_left, b_left
 
 
+_OCR_TABLE = str.maketrans({"1": "i", "l": "i", "|": "i", "5": "s", "0": "o"})
+TINY_PAGE = 40  # tokens: below this, judge fidelity by absolute word counts
+
+
+def _ocr_norm(tok: str) -> str:
+    """Fold common OCR confusions (rn/m, 1/l/i, 5/s, 0/o). Applied to both
+    sides, on scans only, so it can't create a mismatch."""
+    return tok.replace("rn", "m").translate(_OCR_TABLE)
+
+
 def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
     th = THRESHOLDS[src.kind]
     src_toks: list[str] = []
@@ -195,6 +205,10 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
     if not out_toks:
         return [Issue("fidelity", "error", "Output has no text but the page does.")], metrics
 
+    # Scans: compare OCR-confusion-folded tokens ("hirn" ~ "him", "11 15" ~ "it is").
+    if src.kind == "scan":
+        src_toks = [_ocr_norm(x) for x in src_toks]
+        out_toks = [_ocr_norm(x) for x in out_toks]
     sm = SequenceMatcher(None, src_toks, out_toks, autojunk=False)
     matched = sum(b.size for b in sm.get_matching_blocks())
 
@@ -209,6 +223,7 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
     missing, extra = [], []          # runs of 4+ words
     small_missing, small_extra = [], []  # single words / short runs, with context
     moved = fuzzy = 0
+    real_missing = real_extra = 0  # unmatched words longer than one letter
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         a_run, b_run = src_toks[i1:i2], out_toks[j1:j2]
         if op == "replace" and src.kind == "scan":
@@ -223,14 +238,18 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
                 moved += len(a_run)
             elif tuple(a_run) not in chrome:
                 missing.append(" ".join(a_run[:25]))
+                real_missing += sum(len(x) > 1 for x in a_run)
         elif a_run and op in ("delete", "replace"):
+            real_missing += sum(len(x) > 1 for x in a_run)
             ctx = " ".join(src_toks[max(0, i1 - 3):i1])
             small_missing.append(f"{' '.join(a_run)} (after: …{ctx})" if b_run == [] else
                                  f"{' '.join(a_run)} → you wrote: {' '.join(b_run)} (after: …{ctx})")
         if op in ("insert", "replace") and len(b_run) >= 4:
             if not occurs(b_run, src_toks):
                 extra.append(" ".join(b_run[:25]))
+                real_extra += sum(len(x) > 1 for x in b_run)
         elif b_run and op in ("insert", "replace"):
+            real_extra += sum(len(x) > 1 for x in b_run)
             ctx = " ".join(out_toks[max(0, j1 - 3):j1])
             small_extra.append(f"{' '.join(b_run)} (after: …{ctx})" if op == "insert" else
                                f"{' '.join(b_run)} instead of: {' '.join(a_run)} (after: …{ctx})")
@@ -240,12 +259,18 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
 
     src_name = "the PDF text layer" if src.kind == "text" else "OCR of the page image"
     hedge = "" if src.kind == "text" else " (OCR can be wrong: verify against the image and only fix real omissions)"
-    for kind, value, err_t, warn_t, runs, small, verb in (
-        ("recall", recall, th["recall_error"], th["recall_warn"], missing, small_missing, "missing from your output"),
-        ("precision", precision, th["precision_error"], th["precision_warn"], extra, small_extra, "in your output but not on the page"),
+    tiny = len(src_toks) < TINY_PAGE
+    metrics.update(real_missing=real_missing, real_extra=real_extra)
+    for kind, value, err_t, warn_t, runs, small, verb, real in (
+        ("recall", recall, th["recall_error"], th["recall_warn"], missing, small_missing, "missing from your output", real_missing),
+        ("precision", precision, th["precision_error"], th["precision_warn"], extra, small_extra, "in your output but not on the page", real_extra),
     ):
         if value < warn_t:
             sev = "error" if value < err_t else "warn"
+            if tiny and sev == "error" and real < 2:
+                sev = "warn"  # one stray word on a near-empty page is not a fidelity failure
+            if tiny and real == 0:
+                continue
             detail = "; ".join(f'"{r}"' for r in (runs + small)[:10]) or "(word-order differences only)"
             issues.append(Issue(f"fidelity_{kind}", sev,
                                 f"Compared with {src_name}, {100 * (1 - value):.1f}% of words are {verb}{hedge}. Word runs: {detail}"))

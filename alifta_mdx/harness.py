@@ -172,6 +172,7 @@ class PageWorker:
         else:
             messages = base
 
+        prev_errs: Optional[list[str]] = None
         for attempt in range(1, self.opts.max_repairs + 2):
             reply = chat(self.client, self.opts.model, messages, max_tokens=self.opts.max_tokens,
                          reasoning_effort=self.opts.reasoning_effort)
@@ -197,6 +198,13 @@ class PageWorker:
                      f"{reply.usage.seconds:.0f}s, {reply.usage.reasoning_tokens} reasoning tokens")
             if not errs:
                 break
+            err_keys = sorted(f"{i.code}:{i.message}" for i in errs)
+            if err_keys == prev_errs:
+                # Same errors twice: another round won't help (typically OCR noise
+                # the model can't "fix"). Keep the best attempt; it gets reviewed.
+                self.log(f"  p{src.pdf_page}: same errors as the previous attempt, stopping repairs")
+                break
+            prev_errs = err_keys
             messages = prompts.repair_messages(base, mdx, [i.to_dict() for i in issues])
 
         assert best is not None

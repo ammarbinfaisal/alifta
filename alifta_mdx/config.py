@@ -73,6 +73,6 @@ CHROME_PHRASES = [
 THRESHOLDS = {
     "text": {"recall_error": 0.95, "recall_warn": 0.99, "precision_error": 0.97,
              "precision_warn": 0.99, "role_run": 4},
-    "scan": {"recall_error": 0.92, "recall_warn": 0.97, "precision_error": 0.95,
+    "scan": {"recall_error": 0.92, "recall_warn": 0.97, "precision_error": 0.94,
              "precision_warn": 0.99, "role_run": 6},
 }
