@@ -332,7 +332,7 @@ def load_page(doc: pymupdf.Document, vol: int, pdf_page: int) -> SourcePage:
         _assign_roles(items)
         annotated = _annotate(items, body_bold)
         return SourcePage(vol, pdf_page, "text", image_png, words, brackets, annotated, body_bold,
-                          has_arabic=bool(ARABIC_RE.search(annotated)))
+                          has_arabic=any(ARABIC_RE.search(w.text) for w in words))
     words, brackets = _ocr_words(page)
     items = _place_brackets(words, brackets)
     _assign_roles(items)

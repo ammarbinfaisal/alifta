@@ -2,3 +2,4 @@ openai
 pymupdf
 numpy
 python-dotenv
+scipy

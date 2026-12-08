@@ -52,3 +52,4 @@ work/
 trial/
 __pycache__/
 *.pyc
+smoke/

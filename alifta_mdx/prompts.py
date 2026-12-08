@@ -15,15 +15,15 @@ DROP ONLY the website chrome: the green "Kingdom of Saudi Arabia / Portal of the
 
 COMPONENTS (use exactly these names; no others):
 - <Quran ref="4:65">…</Quran>
-  Qur'an text: blue, enclosed in ornate brackets ﴿ ﴾. Put only the verse text inside (drop the ﴿ ﴾ glyphs). Set ref="surah:ayah" (or "surah:ayah-ayah") ONLY when the reference is printed on the page (e.g. "(Surah Al-Nisa', 4: 65)" or "See V.2: 2"); converting a printed surah NAME to its number is fine. If nothing is printed, omit ref. Printed reference text that sits inside the blue brackets stays inside the component; printed reference text outside stays outside.
+  Qur'an text: enclosed in ornate brackets drawn in LIGHT GREEN ﴿ ﴾ (text usually blue). Put only the verse text inside (drop the ﴿ ﴾ glyphs). Set ref="surah:ayah" (or "surah:ayah-ayah") ONLY when the reference is printed on the page (e.g. "(Surah Al-Nisa', 4: 65)" or "See V.2: 2"); converting a printed surah NAME to its number is fine. If nothing is printed, omit ref. Printed reference text that sits inside the brackets stays inside the component; printed reference text outside stays outside.
 - <Hadith source="Al-Bukhari and Muslim" narrator="Abu Hurayrah">…</Hadith>
-  Words of the Prophet (peace be upon him), or a Hadith Qudsi: blue text, usually after "The Prophet (peace be upon him) said:", enclosed in ⟮ ⟯ / (( )) style brackets. Put only the hadith text inside (drop the brackets). Set source / narrator ONLY if printed next to it (e.g. "(Agreed upon by Al-Bukhari and Muslim)" -> source="Al-Bukhari and Muslim"; "Abu Hurayrah reported that…" -> narrator="Abu Hurayrah"); the printed attribution text also stays in the normal text.
+  Words of the Prophet (peace be upon him), or a Hadith Qudsi: enclosed in brackets drawn in LIGHT BLUE-GREY ⟮ ⟯ (same shape as the Qur'an brackets, different colour; text usually blue), usually after "The Prophet (peace be upon him) said:". Put only the hadith text inside (drop the brackets). Set source / narrator ONLY if printed next to it (e.g. "(Agreed upon by Al-Bukhari and Muslim)" -> source="Al-Bukhari and Muslim"; "Abu Hurayrah reported that…" -> narrator="Abu Hurayrah"); the printed attribution text also stays in the normal text.
 - <Quote by="Ibn Taymiyyah">…</Quote>
   Any other quotation: sayings of Companions or scholars, quoted passages from books. by= only if the speaker/author is stated.
 - <Quote type="poetry">…</Quote>  Verse, often printed centred in two columns (two half-lines side by side). Write each verse as its own paragraph inside the Quote, the two half-lines joined with " / ", in reading order (right column after left).
 - <Person>…</Person>  A person's name printed in blue that is NOT inside Qur'an/hadith brackets.
 
-COLOUR IS A HINT, NOT THE RULE: the site sometimes prints whole ordinary paragraphs (the scholar's own answer) in blue. Only text inside ﴿ ﴾ (or clearly introduced as Allah's words) is Quran; only text inside ⟮ ⟯ / (( )) (or clearly introduced as the Prophet's words) is Hadith. Blue body text without those brackets stays normal text.
+THE BRACKET COLOUR DECIDES, NOT THE TEXT COLOUR: green brackets = Quran, blue-grey brackets = Hadith. The site sometimes prints whole ordinary paragraphs (the scholar's own answer) in blue; blue text without brackets stays normal text (or <Person> for a highlighted name). Text inside brackets is wrapped even if it is a single phrase.
 - <Arabic>…</Arabic>  Any run of Arabic script (e.g. صلى الله عليه وسلم), copied exactly.
 - <Basmala>In the Name of Allah, the Most Gracious, the Most Merciful</Basmala>  The basmala line, text verbatim.
 - <PageMarker part={15} page={105} />  For each green "(Part No. 15; Page No. 105)" marker, at the exact position where it appears. If a sentence continues across the marker, put the marker inline in the middle of that paragraph; otherwise on its own line.
@@ -56,10 +56,12 @@ MDX SAFETY:
 """
 
 TEXT_LAYER_NOTE = """This page has an embedded text layer, extracted from the PDF below. Treat it as the authoritative WORDING (copy from it to avoid misreading), and the image as the authority for LAYOUT, brackets and roles. Style runs are annotated:
-  [[blue]]…[[/blue]]   blue text (usually Qur'an, hadith or a name, but sometimes ordinary body text: decide from the brackets in the image and the context)
+  ﴿ … ﴾                Qur'an brackets   | detected from the page's coloured bracket images:
+  ⟮ … ⟯                hadith brackets   | RELIABLE. Wrap exactly these spans in <Quran> / <Hadith>.
+  [[blue]]…[[/blue]]   blue text (inside brackets, or a highlighted name, or occasionally ordinary body text)
   [[green]]…[[/green]] green book-page marker
   **…**                bold
-The text layer drops the ﴿ ﴾ / ⟮ ⟯ bracket glyphs, so rely on the image for those. Its ORDER can also differ from reading order (e.g. two-column poetry may appear at the end): follow the image for order.{bold_note}
+Its ORDER can also differ from reading order (e.g. two-column poetry may appear at the end): follow the image for order.{bold_note}
 
 <text_layer>
 {text}
