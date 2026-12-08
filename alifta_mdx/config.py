@@ -34,7 +34,9 @@ DEFAULT_MAX_TOKENS = 128000  # per call, reasoning included
 BLUE = 0x0000FF   # Qur'an, hadith, highlighted names
 GREEN = 0x008000  # "(Part No : 1, Page No: 43)" book-page markers
 
-RENDER_DPI = 150  # image sent to the LLM
+RENDER_DPI = 150  # current page image sent to the LLM
+CONTEXT_DPI = 110  # previous page image (context only)
+NEXT_PREVIEW_FRACTION = 0.4  # top share of the next page shown as context
 OCR_DPI = 200     # image given to tesseract (scanned volumes only)
 
 # --------------------------------------------------------------------------

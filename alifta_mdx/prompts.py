@@ -85,25 +85,34 @@ def context_block(ctx: dict) -> str:
         lines.append(f'- The previous page ENDED INSIDE an open <{ctx["open_element"]}> element. If this page begins with its continuation, wrap it in <{ctx["open_element"]} cont="prev">.')
     elif ctx.get("prev_ends_mid_sentence"):
         lines.append("- The previous page ended mid-sentence; this page probably starts with the rest of that sentence (write it as a normal paragraph).")
-    if ctx.get("prev_tail"):
-        lines.append("- End of the previous page's MDX:\n<previous_page_mdx>\n" + ctx["prev_tail"] + "\n</previous_page_mdx>")
     if len(lines) == 1:
         lines.append("- This is the first page converted in this volume.")
     return "\n".join(lines)
 
 
-def convert_messages(src: SourcePage, ctx: dict, next_preview: Optional[dict]) -> list[dict]:
-    content: list[dict] = [
-        {"type": "text", "text": context_block(ctx)},
-        {"type": "text", "text": f"CURRENT PAGE: volume {src.vol}, PDF page {src.pdf_page}. Convert THIS page to MDX."},
-        {"type": "image_url", "image_url": {"url": src.image_data_url()}},
-    ]
+def convert_messages(src: SourcePage, ctx: dict, prev_image: Optional[dict],
+                     next_preview: list[dict]) -> list[dict]:
+    """Window of images: previous page (context), CURRENT page (convert this),
+    top of the next page (context), plus the running text context."""
+    content: list[dict] = [{"type": "text", "text": context_block(ctx)}]
+    if prev_image:
+        content += [{"type": "text", "text": "IMAGE 1 = PREVIOUS PAGE (already converted; for continuity only, do NOT transcribe it):"},
+                    prev_image]
+    if ctx.get("prev_mdx"):
+        content.append({"type": "text", "text":
+            "The verified MDX you produced for the PREVIOUS PAGE (follow the same conventions: heading levels, components, "
+            "attribute style; if it ends with an element marked cont=\"next\", this page continues it):\n"
+            "<previous_page_mdx>\n" + ctx["prev_mdx"] + "\n</previous_page_mdx>"})
+    content += [{"type": "text", "text": f"IMAGE {2 if prev_image else 1} = CURRENT PAGE: volume {src.vol}, PDF page {src.pdf_page}. "
+                                         "Convert THIS page, and only this page, to MDX."},
+                {"type": "image_url", "image_url": {"url": src.image_data_url()}}]
     if src.annotated_text:
         content.append({"type": "text", "text": TEXT_LAYER_NOTE.format(
             text=src.annotated_text, bold_note=BOLD_NOTE if src.body_is_bold else "")})
     if next_preview:
-        content.append({"type": "text", "text": "NEXT PAGE PREVIEW (only to judge whether the last sentence / element of THIS page continues onto the next page; do NOT transcribe it):"})
-        content.append(next_preview)
+        content.append({"type": "text", "text": "NEXT PAGE PREVIEW (top of the following page; only to judge whether the last "
+                                                "sentence / element of THIS page continues; do NOT transcribe it):"})
+        content += next_preview
     return [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": content}]
 
 

@@ -35,7 +35,7 @@ import numpy as np
 import pymupdf
 from scipy import ndimage
 
-from .config import BLUE, GREEN, OCR_DPI, RENDER_DPI
+from .config import BLUE, CONTEXT_DPI, GREEN, NEXT_PREVIEW_FRACTION, OCR_DPI, RENDER_DPI
 
 QURAN, HADITH = "quran", "hadith"
 OPEN_GLYPH = {QURAN: "﴿", HADITH: "⟮"}
@@ -341,22 +341,35 @@ def load_page(doc: pymupdf.Document, vol: int, pdf_page: int) -> SourcePage:
     return SourcePage(vol, pdf_page, "scan", image_png, words, brackets, None, False, scan_has_arabic(words))
 
 
-def next_page_preview(doc: pymupdf.Document, pdf_page: int) -> Optional[dict]:
-    """A cheap look at the top of the next page, so the model can judge whether
-    the last sentence/element of the current page continues. Returns an OpenAI
-    content part (text for text-layer pages, a cropped image for scans)."""
-    if pdf_page >= len(doc):
+def _png_part(png: bytes) -> dict:
+    return {"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(png).decode()}}
+
+
+def prev_page_image(doc: pymupdf.Document, pdf_page: int) -> Optional[dict]:
+    """The whole previous page as an image, for visual continuity (how the
+    last verse/hadith/heading looked, bracket colours, markers)."""
+    if pdf_page <= 1:
         return None
+    return _png_part(doc.load_page(pdf_page - 2).get_pixmap(dpi=CONTEXT_DPI).tobytes("png"))
+
+
+def next_page_preview(doc: pymupdf.Document, pdf_page: int) -> list[dict]:
+    """The top of the next page, so the model can judge whether the last
+    sentence/element of the current page continues: a cropped image for every
+    page, plus the opening text when the page has a text layer."""
+    if pdf_page >= len(doc):
+        return []
     page = doc.load_page(pdf_page)  # 0-based index of the *next* page
-    text = page.get_text().strip()
-    if len(text) >= 50:
-        snippet = clean_text(" ".join(text.split()))[:700]
-        return {"type": "text", "text": f"<next_page_start>\n{snippet}\n</next_page_start>"}
+    parts: list[dict] = []
     pix = page.get_pixmap(dpi=RENDER_DPI)
     rows_ok = content_rows(_rgb(pix))
     skip = int(len(rows_ok) * 0.02)
     top = int(np.argmax(rows_ok[skip:])) + skip
-    bottom = min(pix.height, top + int(pix.height * 0.25))
+    bottom = min(pix.height, top + int(pix.height * NEXT_PREVIEW_FRACTION))
     clip = pymupdf.Rect(0, top * 72 / RENDER_DPI, page.rect.width, bottom * 72 / RENDER_DPI)
-    png = page.get_pixmap(dpi=RENDER_DPI, clip=clip).tobytes("png")
-    return {"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(png).decode()}}
+    parts.append(_png_part(page.get_pixmap(dpi=RENDER_DPI, clip=clip).tobytes("png")))
+    text = page.get_text().strip()
+    if len(text) >= 50:
+        snippet = clean_text(" ".join(text.split()))[:700]
+        parts.append({"type": "text", "text": f"<next_page_start>\n{snippet}\n</next_page_start>"})
+    return parts

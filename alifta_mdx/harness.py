@@ -36,7 +36,7 @@ from .config import DEFAULT_MAX_TOKENS, DEFAULT_MODEL, DEFAULT_REASONING, paths
 from .llm import Usage, chat, make_client
 from .mdx import MdxCompiler, clean_model_output, headings, page_markers
 from .sections import build_volume, head_cont_element, open_tail_element
-from .source import SourcePage, load_page, next_page_preview
+from .source import SourcePage, load_page, next_page_preview, prev_page_image
 from .state import State
 
 
@@ -101,7 +101,7 @@ class Running:
         ctx: dict = {"book": self.book, "article": self.article, "article_number": self.article_number,
                      "last_marker": self.last_marker}
         if self.prev_mdx:
-            ctx["prev_tail"] = self.prev_mdx[-2500:]
+            ctx["prev_mdx"] = self.prev_mdx[-16000:]  # the whole previous page in practice
             ctx["open_element"] = open_tail_element(self.prev_mdx)
             ctx["prev_ends_mid_sentence"] = bool(re.search(r"[A-Za-z,;]\s*$", self.prev_mdx))
         return ctx
@@ -156,9 +156,10 @@ class PageWorker:
                        encoding="utf-8")
         tmp.replace(path)
 
-    def convert(self, src: SourcePage, ctx: dict, next_preview: Optional[dict], stage: str = "page",
+    def convert(self, src: SourcePage, ctx: dict, doc: pymupdf.Document, stage: str = "page",
                 start_mdx: Optional[str] = None, extra_issues: Optional[list[Issue]] = None) -> PageResult:
-        base = prompts.convert_messages(src, ctx, next_preview)
+        base = prompts.convert_messages(src, ctx, prev_page_image(doc, src.pdf_page),
+                                        next_page_preview(doc, src.pdf_page))
         usage = Usage()
         best: Optional[PageResult] = None
         if start_mdx is not None:
@@ -200,7 +201,7 @@ class PageWorker:
 
         assert best is not None
         best.usage = usage
-        best.attempts = max(best.attempts, 1)
+        best.attempts = usage.calls or 1  # calls actually made, not the index of the best one
         return best
 
     def save(self, src: SourcePage, res: PageResult, stage: str) -> None:
@@ -310,17 +311,26 @@ def run_volume(pdf: str, opts: Options) -> dict:
                 state.set_volume(vol, "paused")
                 return {"volume": vol, "paused": True, **counts}
             row = state.page(vol, p)
-            done = row and row["mdx"] and (row["status"] in ("ok", "warn")
-                                           or (row["status"] == "failed" and not opts.retry_failed))
+            done = row and (row["mdx"] or row["stage"] == "blank") and (
+                row["status"] in ("ok", "warn") or (row["status"] == "failed" and not opts.retry_failed))
             if done and not opts.force:
-                running.update(row["mdx"])
+                if row["mdx"]:
+                    running.update(row["mdx"])
                 counts["skipped"] += 1
                 continue
             current = p
             src = load_page(doc, vol, p)
+            if not src.words and not src.brackets:
+                # Blank page (only the site footer): nothing to convert, no LLM call.
+                worker.save(src, PageResult("", [], {"src_tokens": 0}, 0), stage="blank")
+                state.set_page_fields(vol, p, status="ok")
+                counts["ok"] += 1
+                log(f"page {p}: blank, skipped")
+                current = None
+                continue
             state.mark_in_progress(vol, p, src.kind, opts.model)
             log(f"page {p}/{len(doc)} ({src.kind})")
-            res = worker.convert(src, running.context(), next_page_preview(doc, p))
+            res = worker.convert(src, running.context(), doc)
             worker.save(src, res, stage="page")
             current = None
             counts[res.status] += 1
@@ -343,7 +353,7 @@ def run_volume(pdf: str, opts: Options) -> dict:
                 current = q
                 src = load_page(doc, vol, q)
                 old = state.page(vol, q)["mdx"] or ""
-                res = worker.convert(src, running_before(state, vol, q).context(), next_page_preview(doc, q),
+                res = worker.convert(src, running_before(state, vol, q).context(), doc,
                                      stage="volume", start_mdx=old, extra_issues=vissues[q])
                 old_issues, _ = run_checks(old, src, worker.compiler)
                 # Cross-page issues are advisory: keep the repair only if the page's own checks didn't get worse.
