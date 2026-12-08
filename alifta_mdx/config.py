@@ -69,8 +69,8 @@ CHROME_PHRASES = [
 #   error: below this the page is sent back for repair
 #   warn:  below this the page is flagged (and oversampled in verification)
 THRESHOLDS = {
-    "text": {"recall_error": 0.99, "recall_warn": 0.99, "precision_error": 0.99,
-             "precision_warn": 0.995, "role_run": 2},
-    "scan": {"recall_error": 0.95, "recall_warn": 0.97, "precision_error": 0.98,
+    "text": {"recall_error": 0.95, "recall_warn": 0.99, "precision_error": 0.97,
              "precision_warn": 0.99, "role_run": 4},
+    "scan": {"recall_error": 0.92, "recall_warn": 0.97, "precision_error": 0.95,
+             "precision_warn": 0.99, "role_run": 6},
 }

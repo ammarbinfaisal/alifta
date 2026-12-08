@@ -13,7 +13,7 @@ KEY="${ALIFTA_KEY:-$HOME/.ssh/outofstalk_ed25519}"
 DEST="${ALIFTA_DEST:-alifta}"
 SSH="ssh -i $KEY -o BatchMode=yes"
 
-rsync -az --stats -e "$SSH" \
+rsync -az --partial --stats -e "$SSH" \
   --exclude '.git/' --exclude '.venv/' --exclude '__pycache__/' --exclude 'node_modules/' \
   --exclude 'work/' --exclude 'trial/' --exclude 'smoke/' --exclude 'mdx/' --exclude 'reports/' --exclude 'logs/' \
   ./ "$HOST:$DEST/"
