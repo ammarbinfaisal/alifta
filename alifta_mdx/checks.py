@@ -8,6 +8,7 @@ more likely to be picked for verification.
 from __future__ import annotations
 
 import re
+from collections import Counter
 from dataclasses import asdict, dataclass
 from difflib import SequenceMatcher
 from typing import Optional
@@ -333,6 +334,11 @@ _MARKER_RE = re.compile(r"part\s*no\.?\s*:?\s*(\d+)\D{0,12}?page\s*no\.?\s*:?\s*
 
 def source_markers(src: SourcePage) -> list[tuple[int, int]]:
     green = " ".join(w.text for w in src.words if w.style == "green")
+    if src.kind == "scan":
+        # Markers have a fixed format with integer numbers. OCR can read
+        # "Page No. 194" as "Paqe No. 19-4" even on clearly printed pages.
+        green = re.sub(r"\bpaqe\b", "page", green, flags=re.I)
+        green = re.sub(r"(?<=\d)\s*-\s*(?=\d)", "", green)
     return [(int(a), int(b)) for a, b in _MARKER_RE.findall(green)]
 
 
@@ -362,6 +368,9 @@ def fmt(markers: list[tuple[int, int]]) -> str:
 # --------------------------------------------------------------------------
 # 4. Hygiene: chrome, Arabic outside <Arabic>, page-break flags
 # --------------------------------------------------------------------------
+_ARABIC_RUN_RE = re.compile(ARABIC_RE.pattern + "+")
+
+
 def check_hygiene(mdx: str, src: SourcePage) -> list[Issue]:
     issues: list[Issue] = []
     flat = " ".join(re.sub(r"[*#]", " ", mdx).split()).lower()
@@ -373,7 +382,15 @@ def check_hygiene(mdx: str, src: SourcePage) -> list[Issue]:
     stray = ARABIC_RE.findall(outside)
     if stray:
         issues.append(Issue("arabic", "error", f"Arabic script must be wrapped in <Arabic>…</Arabic> (found {''.join(stray)[:30]!r})."))
-    if src.has_arabic and "<Arabic>" not in mdx:
+    if src.kind == "text":
+        want = Counter(run for word in src.words for run in _ARABIC_RUN_RE.findall(word.text))
+        got = Counter(_ARABIC_RUN_RE.findall(TAG_RE.sub(" ", mdx)))
+        if want != got:
+            missing = "، ".join(f"{word} ×{count}" for word, count in (want - got).most_common(6))
+            extra = "، ".join(f"{word} ×{count}" for word, count in (got - want).most_common(6))
+            issues.append(Issue("arabic", "error", "Copy Arabic exactly from the normalized PDF text layer. "
+                                f"Missing: {missing or 'none'}. Extra: {extra or 'none'}."))
+    elif src.has_arabic and "<Arabic>" not in mdx:
         issues.append(Issue("arabic", "warn", "The page contains Arabic script but the output has no <Arabic> element."))
 
     body = COMMENT_RE.sub("", mdx).strip()

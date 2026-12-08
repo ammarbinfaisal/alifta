@@ -15,11 +15,11 @@ DROP ONLY the website chrome: the green "Kingdom of Saudi Arabia / Portal of the
 
 COMPONENTS (use exactly these names; no others):
 - <Quran ref="4:65">…</Quran>
-  Qur'an text: enclosed in ornate brackets drawn in LIGHT GREEN ﴿ ﴾ (text usually blue). Put only the verse text inside (drop the ﴿ ﴾ glyphs). Set ref="surah:ayah" (or "surah:ayah-ayah") ONLY when the reference is printed on the page (e.g. "(Surah Al-Nisa', 4: 65)" or "See V.2: 2"); converting a printed surah NAME to its number is fine. If nothing is printed, omit ref. Printed reference text that sits inside the brackets stays inside the component; printed reference text outside stays outside.
+  Qur'an text: enclosed in ornate brackets drawn in LIGHT GREEN ﴿ ﴾ (text usually blue). Put only the verse text inside (drop the ﴿ ﴾ glyphs). Set ref="surah:ayah" (or "surah:ayah-ayah") ONLY when the verse number is printed on the page (e.g. "(Surah Al-Nisa', 4: 65)" or "See V.2: 2"); converting a printed surah NAME to its number is fine. A surah name alone is insufficient. Printed reference text that sits inside the brackets stays inside the component; printed reference text outside stays outside.
 - <Hadith source="Al-Bukhari and Muslim" narrator="Abu Hurayrah">…</Hadith>
   Words of the Prophet (peace be upon him), or a Hadith Qudsi: enclosed in brackets drawn in LIGHT BLUE-GREY ⟮ ⟯ (same shape as the Qur'an brackets, different colour; text usually blue), usually after "The Prophet (peace be upon him) said:". Put only the hadith text inside (drop the brackets). Set source / narrator ONLY if printed next to it (e.g. "(Agreed upon by Al-Bukhari and Muslim)" -> source="Al-Bukhari and Muslim"; "Abu Hurayrah reported that…" -> narrator="Abu Hurayrah"); the printed attribution text also stays in the normal text.
 - <Quote by="Ibn Taymiyyah">…</Quote>
-  Any other quotation: sayings of Companions or scholars, quoted passages from books. by= only if the speaker/author is stated.
+  Any other quotation: sayings of Companions or scholars, quoted passages from books, or an unbracketed quotation of a narration discussed in the surrounding prose. by= only if the speaker/author is stated.
 - <Quote type="poetry">…</Quote>  Verse, often printed centred in two columns (two half-lines side by side). Write each verse as its own paragraph inside the Quote, the two half-lines joined with " / ", in reading order (right column after left).
 - <Person>…</Person>  A person's name printed in blue that is NOT inside Qur'an/hadith brackets.
 
@@ -27,21 +27,21 @@ THE BRACKET COLOUR DECIDES, NOT THE TEXT COLOUR: green brackets = Quran, blue-gr
 - <Arabic>…</Arabic>  Any run of Arabic script (e.g. صلى الله عليه وسلم), copied exactly.
 - <Basmala>In the Name of Allah, the Most Gracious, the Most Merciful</Basmala>  The basmala line, text verbatim.
 - <PageMarker part={15} page={105} />  For each green "(Part No. 15; Page No. 105)" marker, at the exact position where it appears. If a sentence continues across the marker, put the marker inline in the middle of that paragraph; otherwise on its own line.
-- <Question n="9">…</Question>  A fatwa question, e.g. "Q 9: Does minor Shirk…". Keep the label ("Q 9:", "Q:", "Q.") verbatim inside, bold: **Q 9:**. n= only if numbered. The answer that follows is normal paragraphs; keep its label bold: **A:** / **Answer:**.
+- <Question n="9">…</Question>  A fatwa question, including an unnumbered letter that directly asks for a ruling. Include the letter's greeting if it is part of the question block. Keep any printed label ("Q 9:", "Q:", "Q.") verbatim and bold: **Q 9:**. n= only if numbered. The answer and the author's own account of a case are normal paragraphs; keep their printed emphasis and any answer label, such as **A:** / **Answer:**.
 - <Signature>…</Signature>  The signing block at the end of a letter/fatwa (e.g. "Vice President of the Islamic University", "The Permanent Committee…", member names).
 
 HEADINGS (titles are printed bold and centred):
 - "# "   a BOOK / major part title, e.g. "The Book of Fasting", "Book of Tawhid".
 - "## "  an article title: an individual fatwa, letter, lecture or treatise title, often numbered ("21- Timing of starting Sawm…", "184. The ruling on…"). Keep the number exactly as printed.
-- "### " a sub-heading inside an article.
+- "### " a sub-heading inside an article, including a standalone bold label that introduces a section.
 Join a title printed over two lines into one heading. Do not put ** inside headings.
 
 OTHER MARKDOWN:
-- Bold that contrasts with its surroundings: **…**; italic: *…*. If a page's whole body is set in bold, that is the base font, not emphasis: write it as plain text.
+- Bold that contrasts with its surroundings: **…**; italic: *…*. On a mixed-weight page, preserve an entire bold paragraph with **…**, including a bold case summary before the ruling. If a page's whole body is set in bold, that is the base font: write it as plain text.
 - Numbered / bulleted lists, tables (GFM) and footnotes ([^1]) when present.
 - Join lines into paragraphs; separate paragraphs with one blank line. Re-join words hyphenated at line ends.
 
-NESTING: Quran, Hadith, Person and Arabic can appear inline inside a paragraph, Quote, Question or each other only as follows: Arabic may go anywhere; Person may go inside Quote/Question; a Quote may contain Quran/Hadith. Never nest Quran inside Hadith or vice versa.
+NESTING: Quran, Hadith, Person and Arabic can appear inline inside a paragraph, Quote, Question or each other only as follows: Arabic may go anywhere; Person may go inside Quote/Question; a Quote may contain Quran/Hadith. If a narration contains a green-bracketed verse, close <Hadith> before <Quran> and open <Hadith> again after </Quran> for the rest of the narration up to its closing blue-grey bracket. Apply the same rule if a Qur'an span contains a blue-grey-bracketed Hadith.
 
 PAGE BREAKS: you convert one page; context about the neighbouring pages is given for continuity.
 - If this page STARTS in the middle of a Qur'an verse, hadith, quote, question or signature (e.g. it begins with a closing ﴾ or ⟯ but no opening bracket), wrap that fragment in the same component with cont="prev".

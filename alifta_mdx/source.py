@@ -76,7 +76,10 @@ class SourcePage:
 
 
 def clean_text(s: str) -> str:
-    # NFKC folds Arabic presentation forms (ﺻﻠﻰ ﺍﷲ) back to normal letters.
+    # The PDF encodes a single printed Allah as an isolated alif plus the
+    # Allah ligature. NFKC would expand the ligature after the redundant alif.
+    s = s.replace("ﺍﷲ", "الله")
+    # NFKC folds the remaining Arabic presentation forms back to letters.
     s = unicodedata.normalize("NFKC", s)
     # The PDFs encode real hyphens as soft hyphens (Ahl\xadul\xadSunnah).
     return s.replace("­", "-").replace(" ", " ")
@@ -179,36 +182,50 @@ def _scan_brackets(rgb: np.ndarray, rows_ok: np.ndarray, scale: float) -> list[B
     return out
 
 
-def _place_brackets(words: list[Word], brackets: list[Bracket]) -> list:
+def _place_brackets(words: list[Word], brackets: list[Bracket]) -> list[Word | Bracket]:
     """Interleave brackets into the word sequence by position: before the first
     word on the same visual line that starts at/after the bracket, else after
     the last word on that line, else before the next word below it."""
-    items: list = list(words)
-    for br in sorted(brackets, key=lambda b: (b.bbox[1], b.bbox[0])):
-        bx0, by0, bx1, by1 = br.bbox
+    placed: list[tuple[int, float, Bracket]] = []
+    for br in brackets:
+        bx0, by0, _, by1 = br.bbox
         cy = (by0 + by1) / 2
-        same_line = [i for i, it in enumerate(items) if isinstance(it, Word) and it.bbox[1] - 2 <= cy <= it.bbox[3] + 2]
-        pos = None
+        same_line = [i for i, word in enumerate(words) if word.bbox[1] - 2 <= cy <= word.bbox[3] + 2]
         if same_line:
-            after = [i for i in same_line if items[i].bbox[0] >= bx0 - 1]
-            pos = min(after) if after else max(same_line) + 1
+            pos = next((i for i in same_line if words[i].bbox[0] >= bx0 - 1), same_line[-1] + 1)
+            line_top = words[same_line[0]].bbox[1]
         else:
-            below = [i for i, it in enumerate(items) if isinstance(it, Word) and it.bbox[1] >= by1]
-            pos = min(below) if below else len(items)
-        items.insert(pos, br)
+            pos = next((i for i, word in enumerate(words) if word.bbox[1] >= by1), len(words))
+            line_top = by0
+        placed.append((pos, line_top, br))
+
+    # A closing bracket and the next opening bracket can share a slot at the
+    # end of a line. Use horizontal order even when their heights differ.
+    placed.sort(key=lambda item: (item[0], item[1], item[2].bbox[0]))
+    items: list[Word | Bracket] = []
+    start = 0
+    for pos, _, br in placed:
+        items.extend(words[start:pos])
+        items.append(br)
+        start = pos
+    items.extend(words[start:])
     return items
 
 
-def _assign_roles(items: list) -> None:
-    brackets = [it for it in items if isinstance(it, Bracket)]
-    inside: Optional[str] = None
-    if brackets and not brackets[0].opening:
-        inside = brackets[0].kind  # page starts inside a verse/hadith from the previous page
+def _assign_roles(items: list[Word | Bracket]) -> None:
+    first = next((it for it in items if isinstance(it, Bracket)), None)
+    # A leading closing bracket terminates a span from the preceding page.
+    inside = [first.kind] if first and not first.opening else []
     for it in items:
         if isinstance(it, Bracket):
-            inside = it.kind if it.opening else None
+            if it.opening:
+                inside.append(it.kind)
+            elif inside and inside[-1] == it.kind:
+                inside.pop()
+            else:
+                inside.clear()
         else:
-            it.role = inside
+            it.role = inside[-1] if inside else None
 
 
 # --------------------------------------------------------------------------
@@ -224,15 +241,21 @@ def _text_layer_words(page: pymupdf.Page) -> tuple[list[Word], bool]:
                 color = "blue" if c == BLUE else "green" if c == GREEN else "plain"
                 bold = "Bold" in span["font"] or bool(span["flags"] & 16)
                 cur, box = "", None
-                for ch in span["chars"] + [{"c": " ", "bbox": None}]:
-                    t = clean_text(ch["c"])
+                chars = span["chars"]
+                for i, ch in enumerate(chars + [{"c": " ", "bbox": None}]):
+                    t = ch["c"]
                     if not t.strip():
-                        if cur.strip():
-                            style = "plain" if color == "blue" and ("http" in cur or "www." in cur) else color
-                            words.append(Word(cur.strip(), style, bold, None, tuple(box), (bno, lno)))
+                        # The PDFs use explicit spaces between words. MuPDF can
+                        # infer an additional space inside a letter-spaced word.
+                        if ch.get("synthetic") and 0 < i < len(chars) - 1:
+                            continue
+                        text = clean_text(cur).strip()
+                        if text:
+                            style = "plain" if color == "blue" and ("http" in text or "www." in text) else color
+                            words.append(Word(text, style, bold, None, tuple(box), (bno, lno)))
                             if color == "plain":
-                                plain_chars += len(cur.strip())
-                                bold_plain_chars += len(cur.strip()) if bold else 0
+                                plain_chars += len(text)
+                                bold_plain_chars += len(text) if bold else 0
                         cur, box = "", None
                         continue
                     cur += t
