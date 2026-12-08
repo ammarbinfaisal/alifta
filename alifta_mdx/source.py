@@ -82,7 +82,9 @@ def clean_text(s: str) -> str:
     return s.replace("­", "-").replace(" ", " ")
 
 
-ARABIC_RE = re.compile(r"[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]")
+# Arabic script, excluding the ornate parentheses U+FD3E/U+FD3F that we
+# insert ourselves to mark Qur'an brackets in the annotated text layer.
+ARABIC_RE = re.compile("[\u0600-\u06FF\u0750-\u077F\uFB50-\uFD3D\uFD40-\uFDFF\uFE70-\uFEFF]")
 
 
 def _rgb(pix: pymupdf.Pixmap) -> np.ndarray:
