@@ -34,6 +34,22 @@ def _options(args: argparse.Namespace, pages=None):
                    retry_failed=args.retry_failed, volume_pass=not args.no_volume_pass)
 
 
+def _die_with_parent(parent_pid: int) -> None:
+    """Pool-worker initializer: exit if the main process goes away (killed,
+    SSH dropped), instead of running on unseen as an orphan. The page in
+    flight stays in_progress and is redone on resume."""
+    import threading
+    import time
+
+    def watch() -> None:
+        while True:
+            if os.getppid() != parent_pid:
+                os._exit(1)
+            time.sleep(2)
+
+    threading.Thread(target=watch, daemon=True).start()
+
+
 def _run_jobs(jobs: list[tuple[str, object]], parallel: int) -> None:
     """Run (pdf, Options) jobs, `parallel` at a time; a new job starts as soon
     as one finishes. Ctrl+C pauses everything; the next run resumes."""
@@ -41,7 +57,8 @@ def _run_jobs(jobs: list[tuple[str, object]], parallel: int) -> None:
     from .state import State
 
     State().set_flag("pause", None)  # a fresh run clears an earlier `pause`
-    pool = ProcessPoolExecutor(max_workers=max(1, min(parallel, len(jobs))))
+    pool = ProcessPoolExecutor(max_workers=max(1, min(parallel, len(jobs))),
+                               initializer=_die_with_parent, initargs=(os.getpid(),))
     try:
         futs = {pool.submit(run_volume, pdf, opts): pdf for pdf, opts in jobs}
         for fut in as_completed(futs):

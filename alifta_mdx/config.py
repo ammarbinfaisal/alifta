@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REPORTS_ROOT = ROOT / "reports"
+MDX_CHECKER = ROOT / "tools" / "mdx-check" / "check.mjs"
 
 
 @dataclass(frozen=True)
@@ -22,7 +23,6 @@ def paths() -> Dirs:
     base = os.environ.get("ALIFTA_WORKDIR")
     root = (ROOT / base) if base else ROOT
     return Dirs(work=root / "work", mdx=root / "mdx")
-MDX_CHECKER = ROOT / "tools" / "mdx-check" / "check.mjs"
 
 BASE_URL = "https://inference.hyde.tech/v1"
 API_KEY_ENV = "HYDE_INFERENCE_API_KEY"
