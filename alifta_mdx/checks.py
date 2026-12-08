@@ -187,6 +187,13 @@ def _ocr_norm(tok: str) -> str:
     return tok.replace("rn", "m").translate(_OCR_TABLE)
 
 
+_NAME_PARTICLES = {"ibn", "bin", "bint", "abu", "umm", "al", "ul", "ad", "adh", "ar", "as", "ash", "at", "az", "an",
+                   "and"}
+_NOT_NAMES = {"allah", "he", "him", "his", "exalted", "glorified", "praised", "the", "a", "i", "it", "this", "these",
+              "therefore", "however", "likewise", "furthermore", "moreover", "besides", "thus", "then", "also", "until",
+              "both", "verily", "may", "finally", "related", "muslims", "saying"}
+
+
 def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
     th = THRESHOLDS[src.kind]
     src_toks: list[str] = []
@@ -213,12 +220,33 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
     sm = SequenceMatcher(None, src_toks, out_toks, autojunk=False)
     matched = sum(b.size for b in sm.get_matching_blocks())
 
-    # Text-layer order is not always reading order (e.g. two-column poetry is
-    # stored at the end of the page). An unmatched run that occurs elsewhere
-    # on the other side was moved, not lost: count it as matched.
-    def occurs(run: list[str], hay: list[str]) -> bool:
-        n = len(run)
-        return any(hay[k:k + n] == run for k in range(len(hay) - n + 1))
+    # Text-layer order is not always reading order: two-column poetry is stored
+    # column by column, or all stanzas together while the page interleaves
+    # prose. An unmatched run whose pieces (4+ words) sit at unused positions on
+    # the other side was moved, not lost. Positions are consumed, so a dropped
+    # repeat of a line printed twice is still missing.
+    used_src = {blk.a + k for blk in sm.get_matching_blocks() for k in range(blk.size)}
+    used_out = {blk.b + k for blk in sm.get_matching_blocks() for k in range(blk.size)}
+
+    def cover(run: list[str], hay: list[str], used: set[int]) -> list[bool]:
+        """Per word of run: True if it lies in a 4+ word piece found unused in hay."""
+        got = [False] * len(run)
+        i = 0
+        while i < len(run):
+            best_k, best_n = -1, 0
+            for k in range(len(hay)):
+                n = 0
+                while i + n < len(run) and k + n < len(hay) and k + n not in used and hay[k + n] == run[i + n]:
+                    n += 1
+                if n > best_n:
+                    best_k, best_n = k, n
+            if best_n >= 4:
+                used.update(range(best_k, best_k + best_n))
+                got[i:i + best_n] = [True] * best_n
+                i += best_n
+            else:
+                i += 1
+        return got
 
     issues: list[Issue] = []
     missing, extra = [], []          # runs of 4+ words
@@ -235,20 +263,23 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
             fuzzy += n
             a_run, b_run = a_left, b_left
         if op in ("delete", "replace") and len(a_run) >= 4:
-            if occurs(a_run, out_toks):
-                moved += len(a_run)
-            elif tuple(a_run) not in chrome:
-                missing.append(" ".join(a_run[:25]))
-                real_missing += sum(len(x) > 1 for x in a_run)
+            got = cover(a_run, out_toks, used_out)
+            moved += sum(got)
+            left = [w for w, g in zip(a_run, got) if not g]
+            if left and tuple(a_run) not in chrome:
+                missing.append(" ".join(left[:25]))
+                real_missing += sum(len(x) > 1 for x in left)
         elif a_run and op in ("delete", "replace"):
             real_missing += sum(len(x) > 1 for x in a_run)
             ctx = " ".join(src_toks[max(0, i1 - 3):i1])
             small_missing.append(f"{' '.join(a_run)} (after: …{ctx})" if b_run == [] else
                                  f"{' '.join(a_run)} → you wrote: {' '.join(b_run)} (after: …{ctx})")
         if op in ("insert", "replace") and len(b_run) >= 4:
-            if not occurs(b_run, src_toks):
-                extra.append(" ".join(b_run[:25]))
-                real_extra += sum(len(x) > 1 for x in b_run)
+            got = cover(b_run, src_toks, used_src)
+            left = [w for w, g in zip(b_run, got) if not g]
+            if left:
+                extra.append(" ".join(left[:25]))
+                real_extra += sum(len(x) > 1 for x in left)
         elif b_run and op in ("insert", "replace"):
             real_extra += sum(len(x) > 1 for x in b_run)
             ctx = " ".join(out_toks[max(0, j1 - 3):j1])
@@ -309,8 +340,24 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
             issues.append(Issue("role", "error", f"This text {msg}: " + "; ".join(f'"{r}"' for r in runs[:6])))
     # Blue text outside brackets is usually a highlighted name -> <Person>, but
     # the site also prints some ordinary paragraphs in blue: warn only.
-    runs = _runs(blue_untagged, src_toks, 1)
-    short = [r for r in runs if len(r.split()) <= 8]
+    # A short blue run counts only if it reads as a name: every lowercase word
+    # is a name particle, and some capitalised word is not a common word. The
+    # site also prints connectives between adjacent verses ("…) and: (…") and
+    # introductory phrases ("Allah (Exalted be He) also says") in blue.
+    capital: list[bool] = []
+    for w in src.words:
+        first = next((ch for ch in w.text if ch.isalpha()), "")
+        capital += [first.isupper()] * len(tokens(w.text))
+    short, start = [], None
+    for i, flag in enumerate(blue_untagged + [False]):
+        if flag and start is None:
+            start = i
+        elif not flag and start is not None:
+            idx = range(start, i)
+            if len(idx) <= 8 and all(capital[k] or src_toks[k] in _NAME_PARTICLES for k in idx) and any(
+                    capital[k] and src_toks[k] not in _NOT_NAMES | _NAME_PARTICLES for k in idx):
+                short.append(" ".join(src_toks[start:i]))
+            start = None
     if short:
         issues.append(Issue("person", "warn", "Blue text outside brackets, usually a highlighted name that belongs in "
                                               "<Person>: " + "; ".join(f'"{r}"' for r in short[:6])))
