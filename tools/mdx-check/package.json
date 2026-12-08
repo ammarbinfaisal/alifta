@@ -1,0 +1,10 @@
+{
+  "name": "mdx-check",
+  "private": true,
+  "type": "module",
+  "description": "Compiles MDX bodies with the real MDX compiler; used by the Python harness as a deterministic check.",
+  "dependencies": {
+    "@mdx-js/mdx": "^3.1.0",
+    "remark-gfm": "^4.0.0"
+  }
+}
