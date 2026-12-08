@@ -65,6 +65,28 @@ volume boundary; page-break splits inside a volume are healed on assembly.
 Everything is recorded in `work/state.sqlite` (pages, every attempt, volumes,
 verifications).
 
+## Publishing on Next.js
+
+`mdx/` is the content root; copy or mount it into the site as-is.
+
+- **Routes**: one page per `.mdx` file; the path without `.mdx` is the URL
+  (`vol22/002-chapter-on-swearing-an-oath-of-talaq/001-43-ruling-on-…`).
+  Folder `index.mdx` is the chapter page. Every segment is `[a-z0-9-]`.
+- **Navigation**: `volNN/toc.json` lists every file in reading order, nested,
+  with titles and book-page ranges. Use it for `generateStaticParams` and
+  sidebars rather than walking the filesystem.
+- **Frontmatter**: YAML (`gray-matter` or `remark-frontmatter`), with `title`,
+  `volume`, `level`, `order` always present; `number`, `parents`,
+  `book_pages` when known.
+- **Body**: MDX 3 + `remark-gfm` (`next-mdx-remote/rsc` or `@next/mdx`).
+  Provide the nine components in the table above; no others appear.
+  `<Arabic>` should render with `dir="rtl" lang="ar"`.
+
+`python -m alifta_mdx site-check` checks exactly this: it parses the
+frontmatter with a YAML parser, evaluates every body with stub components
+(an unknown tag or attribute fails), and checks that `toc.json` and the files
+on disk agree. Run it before each publish.
+
 ## Running
 
 ```bash

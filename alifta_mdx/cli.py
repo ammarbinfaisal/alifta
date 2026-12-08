@@ -184,6 +184,16 @@ def cmd_rebuild(args: argparse.Namespace) -> None:
         print(f"vol{vol:02d}:", rebuild_tree(st, vol, pdfs[vol]))
 
 
+def cmd_site_check(_args: argparse.Namespace) -> None:
+    """Check the mdx/ tree the way a Next.js site would consume it."""
+    import subprocess
+
+    from .config import COMPONENTS, MDX_CHECKER
+    vocab = json.dumps({name: sorted(attrs) for name, attrs in COMPONENTS.items()})
+    proc = subprocess.run(["node", str(MDX_CHECKER.with_name("site-check.mjs")), str(paths().mdx), vocab])
+    raise SystemExit(proc.returncode)
+
+
 def cmd_verify(args: argparse.Namespace) -> None:
     from .verify import verify
     verify(args.sample, args.seed, args.volumes, None if args.no_judge else args.judge_model, args.workers,
@@ -232,6 +242,8 @@ def main() -> None:
     b = sub.add_parser("rebuild", help="regenerate the mdx/ title tree")
     b.add_argument("volumes", nargs="*", type=int)
     b.set_defaults(func=cmd_rebuild)
+
+    sub.add_parser("site-check", help="check the mdx/ tree is ready for a Next.js site").set_defaults(func=cmd_site_check)
 
     v = sub.add_parser("verify", help="random-sample audit")
     v.add_argument("--sample", type=int, default=30)

@@ -74,8 +74,18 @@ def join_pages(bodies: list[str]) -> str:
             value = "both" if had_prev and has_next else "prev" if had_prev else "next" if has_next else None
             if value:
                 new_open = new_open[:-1] + f' cont="{value}">'
-            stream = (stream[:first_open.start()] + new_open + stream[first_open.end():close_at].rstrip()
-                      + " " + body[head.end():].lstrip())
+            before, first_inner, rest = stream[:first_open.start()], stream[first_open.end():close_at], body[head.end():]
+            # MDX treats a tag followed by text on its line as inline, and an
+            # inline element cannot span paragraphs. If either half was written
+            # in block form, keep the merged element in block form, with both
+            # tags on their own lines.
+            block = (not before or before.endswith("\n")) and (
+                first_inner.startswith("\n") or rest.startswith("\n"))
+            if block:
+                rest = re.sub(rf"(?<!\n)</{tail}>", f"\n</{tail}>", rest.lstrip(), count=1)
+                stream = before + new_open + "\n" + first_inner.strip() + " " + rest
+            else:
+                stream = before + new_open + first_inner.rstrip() + " " + rest.lstrip()
         elif stream and re.search(r"[A-Za-z,;]$", stream) and re.match(r"[a-z]", body):
             stream += " " + body  # sentence cut by the page break
         else:
