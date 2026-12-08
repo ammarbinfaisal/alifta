@@ -54,3 +54,4 @@ __pycache__/
 *.pyc
 smoke/
 trial-baseline/
+trial-rescore/
