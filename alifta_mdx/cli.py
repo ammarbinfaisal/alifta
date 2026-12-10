@@ -9,6 +9,7 @@ PDF -> MDX harness for the Majmoo' al-Fatawa volumes.
   python -m alifta_mdx verify --sample 40          random-sample audit: LLM judge + review page
   python -m alifta_mdx check [VOL ...]             re-run deterministic checks on stored output (no LLM)
   python -m alifta_mdx rebuild [VOL ...]           regenerate the mdx/ title tree from stored pages
+  python -m alifta_mdx quran-refs --quran-app DIR  match <Quran> passages to verses (writes web/data/quran-refs.json)
 
 Set ALIFTA_WORKDIR=trial to point status/verify/check at the trial run.
 """
@@ -194,6 +195,14 @@ def cmd_site_check(_args: argparse.Namespace) -> None:
     raise SystemExit(proc.returncode)
 
 
+def cmd_quran_refs(args: argparse.Namespace) -> None:
+    """Match every <Quran> passage to its verse(s) using quran-app's translations."""
+    from .quranrefs import run
+    summary = run(Path(args.mdx), Path(args.quran_app).expanduser(), Path(args.report), Path(args.site_out))
+    print(json.dumps(summary, indent=1))
+    print(f"review list (refrains, fragments): {Path(args.report).with_name(Path(args.report).stem + '-review.json')}")
+
+
 def cmd_verify(args: argparse.Namespace) -> None:
     from .verify import verify
     verify(args.sample, args.seed, args.volumes, None if args.no_judge else args.judge_model, args.workers,
@@ -244,6 +253,13 @@ def main() -> None:
     b.set_defaults(func=cmd_rebuild)
 
     sub.add_parser("site-check", help="check the mdx/ tree is ready for a Next.js site").set_defaults(func=cmd_site_check)
+
+    q = sub.add_parser("quran-refs", help="match <Quran> passages to verse references")
+    q.add_argument("--quran-app", default="~/Documents/codes/quran-app", help="quran-app checkout (translations)")
+    q.add_argument("--mdx", default="mdx")
+    q.add_argument("--report", default="reports/quran-refs.json")
+    q.add_argument("--site-out", default="web/data/quran-refs.json")
+    q.set_defaults(func=cmd_quran_refs)
 
     v = sub.add_parser("verify", help="random-sample audit")
     v.add_argument("--sample", type=int, default=30)
