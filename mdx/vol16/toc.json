@@ -1,0 +1,1222 @@
+{
+ "volume": 16,
+ "source_pdf": "en_16_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 246,
+ "sections": [
+  {
+   "title": "Volume 16: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    1,
+    1
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r.mdx"
+  },
+  {
+   "title": "Chapter on Pilgrimage",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    2,
+    7
+   ],
+   "path": "002-chapter-on-pilgrimage/index.mdx",
+   "children": [
+    {
+     "title": "Recommendations for pilgrims and visitors",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      7,
+      22
+     ],
+     "path": "002-chapter-on-pilgrimage/001-recommendations-for-pilgrims-and-visitors.mdx"
+    },
+    {
+     "title": "Verification and explanation of many issues concerning Hajj, \\`Umrah and visit, in light of the Qur'an and the Sunnah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      23,
+      25
+     ],
+     "path": "002-chapter-on-pilgrimage/002-verification-and-explanation-of-many-issues-concerning-hajj/index.mdx",
+     "children": [
+      {
+       "title": "Preface",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        25,
+        28
+       ],
+       "path": "002-chapter-on-pilgrimage/002-verification-and-explanation-of-many-issues-concerning-hajj/001-preface.mdx"
+      },
+      {
+       "title": "A Chapter",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        29,
+        29
+       ],
+       "path": "002-chapter-on-pilgrimage/002-verification-and-explanation-of-many-issues-concerning-hajj/002-a-chapter.mdx"
+      },
+      {
+       "title": "on the evidence of the obligation of Hajj and \\`Umrah and of giving priority to performing them",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        29,
+        32
+       ],
+       "path": "002-chapter-on-pilgrimage/002-verification-and-explanation-of-many-issues-concerning-hajj/003-on-the-evidence-of-the-obligation-of-hajj-and-umrah-and-of-g.mdx"
+      },
+      {
+       "title": "A chapter on the obligation of Taubah from misdeeds and discharging oneself of the (burden of) injustices",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        32,
+        37
+       ],
+       "path": "002-chapter-on-pilgrimage/002-verification-and-explanation-of-many-issues-concerning-hajj/004-a-chapter-on-the-obligation-of-taubah-from-misdeeds-and-disc.mdx"
+      },
+      {
+       "title": "A chapter on what should be done upon arrival at the Miqat by those performing Hajj",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        37,
+        42
+       ],
+       "path": "002-chapter-on-pilgrimage/002-verification-and-explanation-of-many-issues-concerning-hajj/005-a-chapter-on-what-should-be-done-upon-arrival-at-the-miqat-b.mdx"
+      },
+      {
+       "title": "A chapter on the spatial Miqats and how to determine them",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        42,
+        42
+       ],
+       "path": "002-chapter-on-pilgrimage/002-verification-and-explanation-of-many-issues-concerning-hajj/006-a-chapter-on-the-spatial-miqats-and-how-to-determine-them.mdx"
+      },
+      {
+       "title": "The five Miqats (sites for entering the ritual state for Hajj and \\`Umrah):",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        42,
+        47
+       ],
+       "path": "002-chapter-on-pilgrimage/002-verification-and-explanation-of-many-issues-concerning-hajj/007-the-five-miqats-sites-for-entering-the-ritual-state-for-hajj.mdx"
+      }
+     ]
+    },
+    {
+     "title": "A chapter on the ruling on those who reach the Miqat at times other than the months of Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      47,
+      50
+     ],
+     "path": "002-chapter-on-pilgrimage/003-a-chapter-on-the-ruling-on-those-who-reach-the-miqat-at-time.mdx"
+    },
+    {
+     "title": "A chapter on the ruling on Hajj of minors; does it exempt them from the obligatory Hajj?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      50,
+      52
+     ],
+     "path": "002-chapter-on-pilgrimage/004-a-chapter-on-the-ruling-on-hajj-of-minors-does-it-exempt-the.mdx"
+    },
+    {
+     "title": "Chapter on explaining things that are forbidden in the state of Ihram and what the Muhrim is allowed to do",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      53,
+      59
+     ],
+     "path": "002-chapter-on-pilgrimage/005-chapter-on-explaining-things-that-are-forbidden-in-the-state.mdx"
+    },
+    {
+     "title": "Chapter on the acts that a pilgrim does upon entering Makkah and explaining what he does after entering Al-Masjid Al-Haram such as Tawaf",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      59,
+      66
+     ],
+     "path": "002-chapter-on-pilgrimage/006-chapter-on-the-acts-that-a-pilgrim-does-upon-entering-makkah.mdx"
+    },
+    {
+     "title": "Chapter on the Ruling on assuming Ihram for Hajj on the 8th of Dhul-Hijjah and setting out for Mina",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      67,
+      81
+     ],
+     "path": "002-chapter-on-pilgrimage/007-chapter-on-the-ruling-on-assuming-ihram-for-hajj-on-the-8th.mdx"
+    },
+    {
+     "title": "Chapter on the best things that pilgrims should offer on the Day of Nahr",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      82,
+      87
+     ],
+     "path": "002-chapter-on-pilgrimage/008-chapter-on-the-best-things-that-pilgrims-should-offer-on-the.mdx"
+    },
+    {
+     "title": "Chapter on the obligation of offering a sacrifice for a pilgrim who is performing Tamattu\\` or Qiran Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      87,
+      89
+     ],
+     "path": "002-chapter-on-pilgrimage/009-chapter-on-the-obligation-of-offering-a-sacrifice-for-a-pilg.mdx"
+    },
+    {
+     "title": "A chapter on the obligation of enjoining the right for pilgrims and others",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      89,
+      97
+     ],
+     "path": "002-chapter-on-pilgrimage/010-a-chapter-on-the-obligation-of-enjoining-the-right-for-pilgr.mdx"
+    },
+    {
+     "title": "Chapter on the desirability of doing many acts of worship",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      97,
+      98
+     ],
+     "path": "002-chapter-on-pilgrimage/011-chapter-on-the-desirability-of-doing-many-acts-of-worship.mdx"
+    },
+    {
+     "title": "Chapter on rulings and etiquette of visiting the Prophet",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      99,
+      111
+     ],
+     "path": "002-chapter-on-pilgrimage/012-chapter-on-rulings-and-etiquette-of-visiting-the-prophet/index.mdx",
+     "children": [
+      {
+       "title": "Note",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        111,
+        114
+       ],
+       "path": "002-chapter-on-pilgrimage/012-chapter-on-rulings-and-etiquette-of-visiting-the-prophet/001-note.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Chapter on Desirability of visiting Masjid Quba' and Al-Baqi\\`",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      114,
+      117
+     ],
+     "path": "002-chapter-on-pilgrimage/013-chapter-on-desirability-of-visiting-masjid-quba-and-al-baqi.mdx"
+    },
+    {
+     "title": "A guide to Hajj and ‘Umrah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      118,
+      118
+     ],
+     "path": "002-chapter-on-pilgrimage/014-a-guide-to-hajj-and-umrah.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on Hajj Rituals",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    118,
+    123
+   ],
+   "path": "003-book-on-hajj-rituals/index.mdx",
+   "children": [
+    {
+     "title": "Chapter on Miqats",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      123,
+      125
+     ],
+     "path": "003-book-on-hajj-rituals/001-chapter-on-miqats.mdx"
+    },
+    {
+     "title": "Chapter on Ihram",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      125,
+      131
+     ],
+     "path": "003-book-on-hajj-rituals/002-chapter-on-ihram.mdx"
+    },
+    {
+     "title": "Chapter on acts forbidden during Ihram",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      131,
+      133
+     ],
+     "path": "003-book-on-hajj-rituals/003-chapter-on-acts-forbidden-during-ihram.mdx"
+    },
+    {
+     "title": "Chapter on Fidyah",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      133,
+      134
+     ],
+     "path": "003-book-on-hajj-rituals/004-chapter-on-fidyah.mdx"
+    },
+    {
+     "title": "Chapter on hunting game in Haram",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      134,
+      135
+     ],
+     "path": "003-book-on-hajj-rituals/005-chapter-on-hunting-game-in-haram.mdx"
+    },
+    {
+     "title": "Chapter on the entrance to Makkah",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      135,
+      140
+     ],
+     "path": "003-book-on-hajj-rituals/006-chapter-on-the-entrance-to-makkah.mdx"
+    },
+    {
+     "title": "Chapter on the prescribed manner of Hajj and ‘Umrah",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      140,
+      153
+     ],
+     "path": "003-book-on-hajj-rituals/007-chapter-on-the-prescribed-manner-of-hajj-and-umrah.mdx"
+    },
+    {
+     "title": "Chapter on visiting Al-Masjid Al-Nabawy",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      153,
+      153
+     ],
+     "path": "003-book-on-hajj-rituals/008-chapter-on-visiting-al-masjid-al-nabawy.mdx"
+    },
+    {
+     "title": "Chapter on Ihsar and Fawat (missing Hajj)",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      153,
+      154
+     ],
+     "path": "003-book-on-hajj-rituals/009-chapter-on-ihsar-and-fawat-missing-hajj.mdx"
+    },
+    {
+     "title": "Chapter on Hady and Ud-hiyah",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      154,
+      156
+     ],
+     "path": "003-book-on-hajj-rituals/010-chapter-on-hady-and-ud-hiyah.mdx"
+    }
+   ]
+  },
+  {
+   "title": "The Book of Manasik of Hajj",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    157,
+    157
+   ],
+   "path": "004-the-book-of-manasik-of-hajj/index.mdx",
+   "children": [
+    {
+     "title": "Legislation of Hajj: Wisdom, rules and benefits",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      157,
+      176
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/001-legislation-of-hajj-wisdom-rules-and-benefits.mdx"
+    },
+    {
+     "title": "One of the objectives of Hajj is uniting Muslims to defend the Truth",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      177,
+      178
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/002-one-of-the-objectives-of-hajj-is-uniting-muslims-to-defend-t/index.mdx",
+     "children": [
+      {
+       "title": "To commence:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        178,
+        195
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/002-one-of-the-objectives-of-hajj-is-uniting-muslims-to-defend-t/001-to-commence.mdx"
+      }
+     ]
+    },
+    {
+     "title": "The objectives and purposes of Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      196,
+      215
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/003-the-objectives-and-purposes-of-hajj.mdx"
+    },
+    {
+     "title": "Recommendations for pilgrims and others",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      216,
+      219
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/004-recommendations-for-pilgrims-and-others/index.mdx",
+     "children": [
+      {
+       "title": "To Mina on the Day of Tarwiyah (8th of Dhul-Hijjah):",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        219,
+        220
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/004-recommendations-for-pilgrims-and-others/001-to-mina-on-the-day-of-tarwiyah-8th-of-dhul-hijjah.mdx"
+      },
+      {
+       "title": "To \\`Arafah after sunrise on the ninth day of Dhul-Hijjah:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        220,
+        222
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/004-recommendations-for-pilgrims-and-others/002-to-arafah-after-sunrise-on-the-ninth-day-of-dhul-hijjah.mdx"
+      },
+      {
+       "title": "To Al-Muzdalifah after sunset to spend the night:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        222,
+        223
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/004-recommendations-for-pilgrims-and-others/003-to-al-muzdalifah-after-sunset-to-spend-the-night.mdx"
+      },
+      {
+       "title": "Deeds of the Day of Sacrifice (10th of Dhul-Hijjah):",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        223,
+        224
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/004-recommendations-for-pilgrims-and-others/004-deeds-of-the-day-of-sacrifice-10th-of-dhul-hijjah.mdx"
+      },
+      {
+       "title": "Minor Tahalul and major Tahalul (final removal of the ritual state for Hajj and \\`Umrah, after performing the final obligatory circumambulation around the Ka\\`bah for Hajj) :",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        224,
+        224
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/004-recommendations-for-pilgrims-and-others/005-minor-tahalul-and-major-tahalul-final-removal-of-the-ritual.mdx"
+      },
+      {
+       "title": "Spending the night at Mina during the Days of Tashriq (11th, 12th and 13th of Dhul-Hijjah):",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        224,
+        226
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/004-recommendations-for-pilgrims-and-others/006-spending-the-night-at-mina-during-the-days-of-tashriq-11th-1.mdx"
+      },
+      {
+       "title": "Tawaf-ul-Wada\\` :",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        226,
+        227
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/004-recommendations-for-pilgrims-and-others/007-tawaf-ul-wada.mdx"
+      }
+     ]
+    },
+    {
+     "title": "A piece of advice to pilgrims of the Sacred Masjid in Makkah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      228,
+      240
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/005-a-piece-of-advice-to-pilgrims-of-the-sacred-masjid-in-makkah.mdx"
+    },
+    {
+     "title": "Benefits of Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      241,
+      248
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/006-benefits-of-hajj.mdx"
+    },
+    {
+     "title": "Following the example of the Prophet (peace be upon him) in all deeds",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      249,
+      256
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/007-following-the-example-of-the-prophet-peace-be-upon-him-in-al.mdx"
+    },
+    {
+     "title": "Sincerity to Allah (may He be Exalted and Glorified) in worship",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      257,
+      264
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/008-sincerity-to-allah-may-he-be-exalted-and-glorified-in-worshi.mdx"
+    },
+    {
+     "title": "Religion is advice",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      265,
+      276
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/009-religion-is-advice.mdx"
+    },
+    {
+     "title": "Establishing the meaning of Shahadah by words and deeds",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      277,
+      290
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/010-establishing-the-meaning-of-shahadah-by-words-and-deeds.mdx"
+    },
+    {
+     "title": "The obligation of fearing Allah (Glorified and Exalted be He) through the obedience of His commands and avoidance of what He prohibited",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      291,
+      301
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/011-the-obligation-of-fearing-allah-glorified-and-exalted-be-he.mdx"
+    },
+    {
+     "title": "Obligation of fearing Allah in private and in public",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      302,
+      321
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/012-obligation-of-fearing-allah-in-private-and-in-public.mdx"
+    },
+    {
+     "title": "Hajj is an opportune time to preach the Call of Truth",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      322,
+      332
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/013-hajj-is-an-opportune-time-to-preach-the-call-of-truth.mdx"
+    },
+    {
+     "title": "The accepted Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      333,
+      344
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/014-the-accepted-hajj.mdx"
+    },
+    {
+     "title": "All pilgrims should fear Allah in private and in public to have a perfect Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      345,
+      346
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/015-all-pilgrims-should-fear-allah-in-private-and-in-public-to-h.mdx"
+    },
+    {
+     "title": "Obligation on the financially and physically able person to hasten to perform Hajj and \\`Umrah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      347,
+      350
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/016-obligation-on-the-financially-and-physically-able-person-to.mdx"
+    },
+    {
+     "title": "Advising pilgrims who harm their neighbors by smoking and singing",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      351,
+      352
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/017-advising-pilgrims-who-harm-their-neighbors-by-smoking-and-si.mdx"
+    },
+    {
+     "title": "Books on Hajj rituals",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      353,
+      354
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/018-books-on-hajj-rituals.mdx"
+    },
+    {
+     "title": "\\`Umrah is obligatory once in a lifetime",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      355,
+      356
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/019-umrah-is-obligatory-once-in-a-lifetime.mdx"
+    },
+    {
+     "title": "Whoever performs \\`Umrah along with Hajj is not required to perform another \\`Umrah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      356,
+      358
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/020-whoever-performs-umrah-along-with-hajj-is-not-required-to-pe.mdx"
+    },
+    {
+     "title": "Performing Hajj immediately is obligatory if one is able to do it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      358,
+      359
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/021-performing-hajj-immediately-is-obligatory-if-one-is-able-to.mdx"
+    },
+    {
+     "title": "Ruling on delaying performing Hajj until after marriage",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      359,
+      361
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/022-ruling-on-delaying-performing-hajj-until-after-marriage.mdx"
+    },
+    {
+     "title": "Ruling on repetition of Hajj for men and women",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      361,
+      362
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/023-ruling-on-repetition-of-hajj-for-men-and-women.mdx"
+    },
+    {
+     "title": "Permissibility of \\`Umrah at any time",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      362,
+      364
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/024-permissibility-of-umrah-at-any-time.mdx"
+    },
+    {
+     "title": "Some common people say that whoever has performed their obligatory Hajj should not do it again to give others a chance to perform Hajj. Is this correct?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      364,
+      364
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/025-some-common-people-say-that-whoever-has-performed-their-obli.mdx"
+    },
+    {
+     "title": "Ruling on one who intended to perform Hajj every year but could not do that",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      365,
+      367
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/026-ruling-on-one-who-intended-to-perform-hajj-every-year-but-co.mdx"
+    },
+    {
+     "title": "Hajj and \\`Umrah (lesser pilgrimage) are better than giving alms equal to their costs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      368,
+      369
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/027-hajj-and-umrah-lesser-pilgrimage-are-better-than-giving-alms.mdx"
+    },
+    {
+     "title": "It is better for whoever has already performed the obligatory Hajj to donate the cost of the voluntary one in the cause of Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      369,
+      371
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/028-it-is-better-for-whoever-has-already-performed-the-obligator.mdx"
+    },
+    {
+     "title": "The costs of supererogatory Hajj are better to be spent in the maintenance of Masjids when necessary",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      372,
+      372
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/029-the-costs-of-supererogatory-hajj-are-better-to-be-spent-in-t.mdx"
+    },
+    {
+     "title": "Whoever dies as a Muslim, his good deeds before Islam will be rewarded",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      373,
+      374
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/030-whoever-dies-as-a-muslim-his-good-deeds-before-islam-will-be.mdx"
+    },
+    {
+     "title": "Whoever abandons Salah has no valid Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      374,
+      374
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/031-whoever-abandons-salah-has-no-valid-hajj.mdx"
+    },
+    {
+     "title": "Performing Hajj by minors does not suffice them for the obligatory one",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      375,
+      375
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/032-performing-hajj-by-minors-does-not-suffice-them-for-the-obli.mdx"
+    },
+    {
+     "title": "How would a minor perform Ihram and other rites of Hajj?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      375,
+      377
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/033-how-would-a-minor-perform-ihram-and-other-rites-of-hajj.mdx"
+    },
+    {
+     "title": "Children receive the reward for their good deeds and their parents are rewarded for instructing them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      377,
+      379
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/034-children-receive-the-reward-for-their-good-deeds-and-their-p.mdx"
+    },
+    {
+     "title": "The availability of a Mahram who can accompany a woman in Hajj is a condition of its obligation",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      379,
+      379
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/035-the-availability-of-a-mahram-who-can-accompany-a-woman-in-ha.mdx"
+    },
+    {
+     "title": "Ruling on maid servants performance of Hajj without Mahram",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      379,
+      380
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/036-ruling-on-maid-servants-performance-of-hajj-without-mahram.mdx"
+    },
+    {
+     "title": "Definition of a Mahram",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      380,
+      381
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/037-definition-of-a-mahram/index.mdx",
+     "children": [
+      {
+       "title": "The father-in-law is a Mahram to his daughter-in-law",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        382,
+        382
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/037-definition-of-a-mahram/001-the-father-in-law-is-a-mahram-to-his-daughter-in-law.mdx"
+      },
+      {
+       "title": "A Mahram has to have reached puberty",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        382,
+        382
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/037-definition-of-a-mahram/002-a-mahram-has-to-have-reached-puberty.mdx"
+      },
+      {
+       "title": "Ruling on a woman traveling by airplane without a Mahram",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        383,
+        386
+       ],
+       "path": "004-the-book-of-manasik-of-hajj/037-definition-of-a-mahram/003-ruling-on-a-woman-traveling-by-airplane-without-a-mahram.mdx"
+      }
+     ]
+    },
+    {
+     "title": "The degree of authenticity of the Hadith: <Hadith>The means (intended here) are the provision and transportation</Hadith>",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      386,
+      386
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/038-the-degree-of-authenticity-of-the-hadith-hadith-the-means-in.mdx"
+    },
+    {
+     "title": "Ruling on performing Hajj with unlawful money",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      387,
+      387
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/039-ruling-on-performing-hajj-with-unlawful-money.mdx"
+    },
+    {
+     "title": "Ruling on one who performs Hajj using their father's unlawful money",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      387,
+      388
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/040-ruling-on-one-who-performs-hajj-using-their-fathers-unlawful.mdx"
+    },
+    {
+     "title": "Ruling on an indebted person who performs Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      389,
+      390
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/041-ruling-on-an-indebted-person-who-performs-hajj.mdx"
+    },
+    {
+     "title": "When does Hajj become obligatory?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      391,
+      391
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/042-when-does-hajj-become-obligatory.mdx"
+    },
+    {
+     "title": "Paying one's debt before going for Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      392,
+      392
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/043-paying-ones-debt-before-going-for-hajj.mdx"
+    },
+    {
+     "title": "The Cost Of Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      392,
+      393
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/044-the-cost-of-hajj.mdx"
+    },
+    {
+     "title": "Ruling on taking loans to perform Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      393,
+      394
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/045-ruling-on-taking-loans-to-perform-hajj.mdx"
+    },
+    {
+     "title": "It is not a condition of Hajj that the pilgrim travels from their country with the intention of performing Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      395,
+      396
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/046-it-is-not-a-condition-of-hajj-that-the-pilgrim-travels-from.mdx"
+    },
+    {
+     "title": "The ruling on one who performs Hajj while leaving his wife alone",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      397,
+      397
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/047-the-ruling-on-one-who-performs-hajj-while-leaving-his-wife-a.mdx"
+    },
+    {
+     "title": "The ruling on performing Hajj on behalf of the deceased who passed away without performing Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      398,
+      403
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/048-the-ruling-on-performing-hajj-on-behalf-of-the-deceased-who.mdx"
+    },
+    {
+     "title": "Hajj by proxy can only be performed on behalf of the disabled or the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      403,
+      404
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/049-hajj-by-proxy-can-only-be-performed-on-behalf-of-the-disable.mdx"
+    },
+    {
+     "title": "The Ruling on performing Hajj on behalf of one who dies without bequeathing to have Hajj performed on their behalf",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      404,
+      404
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/050-the-ruling-on-performing-hajj-on-behalf-of-one-who-dies-with.mdx"
+    },
+    {
+     "title": "Ruling on performing Hajj on behalf of a person who has already performed the obligatory Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      405,
+      405
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/051-ruling-on-performing-hajj-on-behalf-of-a-person-who-has-alre.mdx"
+    },
+    {
+     "title": "Ruling on a person who vows to offer Hajj but dies without fulfilling it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      405,
+      406
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/052-ruling-on-a-person-who-vows-to-offer-hajj-but-dies-without-f.mdx"
+    },
+    {
+     "title": "Ruling on performing \\`Umrah on behalf of the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      406,
+      406
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/053-ruling-on-performing-umrah-on-behalf-of-the-deceased.mdx"
+    },
+    {
+     "title": "Authorization is permissible in \\`Umrah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      407,
+      407
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/054-authorization-is-permissible-in-umrah.mdx"
+    },
+    {
+     "title": "Performing Hajj on behalf of one's parents is better than authorizing someone else to perform it on their behalf",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      407,
+      408
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/055-performing-hajj-on-behalf-of-ones-parents-is-better-than-aut.mdx"
+    },
+    {
+     "title": "The mother is given precedence over the father when offering Hajj on behalf of either of them because she is worthier than the father",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      408,
+      410
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/056-the-mother-is-given-precedence-over-the-father-when-offering.mdx"
+    },
+    {
+     "title": "Permissibility of delegation for Hajj and ‘Umrah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      411,
+      411
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/057-permissibility-of-delegation-for-hajj-and-umrah.mdx"
+    },
+    {
+     "title": "Conditions for a delegated person",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      412,
+      412
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/058-conditions-for-a-delegated-person.mdx"
+    },
+    {
+     "title": "A deputy does not need to initiate Hajj from the town of his agent",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      412,
+      413
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/059-a-deputy-does-not-need-to-initiate-hajj-from-the-town-of-his.mdx"
+    },
+    {
+     "title": "There is no need to take the permission of the children to perform Hajj on behalf of their deceased father",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      413,
+      413
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/060-there-is-no-need-to-take-the-permission-of-the-children-to-p.mdx"
+    },
+    {
+     "title": "Perform Hajj on behalf of your mother even without her permission",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      414,
+      414
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/061-perform-hajj-on-behalf-of-your-mother-even-without-her-permi.mdx"
+    },
+    {
+     "title": "Performing Hajj on behalf of your brother from your own money removes the obligation from him",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      415,
+      416
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/062-performing-hajj-on-behalf-of-your-brother-from-your-own-mone.mdx"
+    },
+    {
+     "title": "Ruling on performing Hajj to repay a debt",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      417,
+      417
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/063-ruling-on-performing-hajj-to-repay-a-debt.mdx"
+    },
+    {
+     "title": "Ruling on performing Hajj on behalf of a reciter of the Qur'an in return for his dedicating the reward of his recitation to another person",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      417,
+      418
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/064-ruling-on-performing-hajj-on-behalf-of-a-reciter-of-the-qura.mdx"
+    },
+    {
+     "title": "Ruling on Performing Hajj and \\`Umrah on behalf of a group of people",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      418,
+      419
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/065-ruling-on-performing-hajj-and-umrah-on-behalf-of-a-group-of.mdx"
+    },
+    {
+     "title": "It is not permissible to perform one Hajj on behalf of both of your parents",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      419,
+      420
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/066-it-is-not-permissible-to-perform-one-hajj-on-behalf-of-both.mdx"
+    },
+    {
+     "title": "Ruling on delegating an impious man",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      420,
+      421
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/067-ruling-on-delegating-an-impious-man.mdx"
+    },
+    {
+     "title": "It is permissible for a woman to perform Hajj on behalf of a man and vice versa",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      421,
+      422
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/068-it-is-permissible-for-a-woman-to-perform-hajj-on-behalf-of-a.mdx"
+    },
+    {
+     "title": "Performing Hajj on behalf of others is not only for relatives",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      423,
+      424
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/069-performing-hajj-on-behalf-of-others-is-not-only-for-relative.mdx"
+    },
+    {
+     "title": "Prohibition of performing Hajj on behalf of the person who abandons Salah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      424,
+      426
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/070-prohibition-of-performing-hajj-on-behalf-of-the-person-who-a.mdx"
+    },
+    {
+     "title": "Ruling on giving Sadaqah and performing Hajj on behalf of someone who slaughters sacrifices to other than Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      426,
+      427
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/071-ruling-on-giving-sadaqah-and-performing-hajj-on-behalf-of-so.mdx"
+    },
+    {
+     "title": "Ruling on anyone who performs Hajj on behalf of a person who believes in Awliya'",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      427,
+      428
+     ],
+     "path": "004-the-book-of-manasik-of-hajj/072-ruling-on-anyone-who-performs-hajj-on-behalf-of-a-person-who.mdx"
+    }
+   ]
+  }
+ ]
+}

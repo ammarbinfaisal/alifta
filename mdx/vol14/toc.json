@@ -1,0 +1,1648 @@
+{
+ "volume": 14,
+ "source_pdf": "en_14_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 255,
+ "sections": [
+  {
+   "title": "Volume 14: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    1,
+    3
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r.mdx"
+  },
+  {
+   "title": "Chapter on Zakah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    4,
+    7
+   ],
+   "path": "002-chapter-on-zakah/index.mdx",
+   "children": [
+    {
+     "title": "Status of Zakah in Islam",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      7,
+      27
+     ],
+     "path": "002-chapter-on-zakah/001-status-of-zakah-in-islam.mdx"
+    },
+    {
+     "title": "The necessity of giving equal concern to Zakah like other pillars of Islam",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      28,
+      29
+     ],
+     "path": "002-chapter-on-zakah/002-the-necessity-of-giving-equal-concern-to-zakah-like-other-pi.mdx"
+    },
+    {
+     "title": "Zakah is the fifth pillar in Islam. It is not permissible to pay Zakat-ul-Fitr (obligatory charity paid before the Festival of Breaking the Fast) in the form of money.",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      29,
+      33
+     ],
+     "path": "002-chapter-on-zakah/003-zakah-is-the-fifth-pillar-in-islam-it-is-not-permissible-to.mdx"
+    },
+    {
+     "title": "nisab is a condition for the obligation of Zakah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      33,
+      34
+     ],
+     "path": "002-chapter-on-zakah/004-nisab-is-a-condition-for-the-obligation-of-zakah.mdx"
+    },
+    {
+     "title": "if the remainder, after discounting daily sustenance reaches the Nisab, Zakah is due",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      34,
+      34
+     ],
+     "path": "002-chapter-on-zakah/005-if-the-remainder-after-discounting-daily-sustenance-reaches.mdx"
+    },
+    {
+     "title": "Whenever a Hawl is completed, Zakah is due",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      34,
+      35
+     ],
+     "path": "002-chapter-on-zakah/006-whenever-a-hawl-is-completed-zakah-is-due.mdx"
+    },
+    {
+     "title": "how to calculate a hawl",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      35,
+      36
+     ],
+     "path": "002-chapter-on-zakah/007-how-to-calculate-a-hawl.mdx"
+    },
+    {
+     "title": "Ruling on Zakah on the money of charity",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      37,
+      37
+     ],
+     "path": "002-chapter-on-zakah/008-ruling-on-zakah-on-the-money-of-charity.mdx"
+    },
+    {
+     "title": "Ruling on Zakah on property of charitable funds",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      37,
+      38
+     ],
+     "path": "002-chapter-on-zakah/009-ruling-on-zakah-on-property-of-charitable-funds.mdx"
+    },
+    {
+     "title": "No Zakah is due on money collected for cooperation in goodness",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      38,
+      38
+     ],
+     "path": "002-chapter-on-zakah/010-no-zakah-is-due-on-money-collected-for-cooperation-in-goodne.mdx"
+    },
+    {
+     "title": "No Zakah is due on money before possession",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      39,
+      40
+     ],
+     "path": "002-chapter-on-zakah/011-no-zakah-is-due-on-money-before-possession.mdx"
+    },
+    {
+     "title": "Ruling on Zakah due on the money assigned in compensation for expropriating real estate",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      41,
+      41
+     ],
+     "path": "002-chapter-on-zakah/012-ruling-on-zakah-due-on-the-money-assigned-in-compensation-fo.mdx"
+    },
+    {
+     "title": "Ruling on zakah on bequeathed wealth",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      41,
+      42
+     ],
+     "path": "002-chapter-on-zakah/013-ruling-on-zakah-on-bequeathed-wealth.mdx"
+    },
+    {
+     "title": "Ruling on zakah on unsettled debts",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      42,
+      47
+     ],
+     "path": "002-chapter-on-zakah/014-ruling-on-zakah-on-unsettled-debts.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah on a deffered debt that is repaid in installments",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      47,
+      48
+     ],
+     "path": "002-chapter-on-zakah/015-ruling-on-paying-zakah-on-a-deffered-debt-that-is-repaid-in.mdx"
+    },
+    {
+     "title": "Scholarly opinions on debt as an impediment to the payment of Zakah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      49,
+      50
+     ],
+     "path": "002-chapter-on-zakah/016-scholarly-opinions-on-debt-as-an-impediment-to-the-payment-o.mdx"
+    },
+    {
+     "title": "Debts do not prevent the payment of Zakah even if it exceeds the available money",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      50,
+      52
+     ],
+     "path": "002-chapter-on-zakah/017-debts-do-not-prevent-the-payment-of-zakah-even-if-it-exceeds.mdx"
+    },
+    {
+     "title": "A creditor should pay Zakah on his money if it is lent to a solvent person and the debtor is to pay the Zakah due on the loan if it remains for a year in his hands",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      53,
+      54
+     ],
+     "path": "002-chapter-on-zakah/018-a-creditor-should-pay-zakah-on-his-money-if-it-is-lent-to-a.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Zakah due on cattle",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    55,
+    55
+   ],
+   "path": "003-chapter-on-zakah-due-on-cattle/index.mdx",
+   "children": [
+    {
+     "title": "No Zakah is due on cattle unless they graze most of the year",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      55,
+      57
+     ],
+     "path": "003-chapter-on-zakah-due-on-cattle/001-no-zakah-is-due-on-cattle-unless-they-graze-most-of-the-year.mdx"
+    },
+    {
+     "title": "Ruling on calculating all kinds of cattle collectively so as to complete the Nisab",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      58,
+      59
+     ],
+     "path": "003-chapter-on-zakah-due-on-cattle/002-ruling-on-calculating-all-kinds-of-cattle-collectively-so-as.mdx"
+    },
+    {
+     "title": "Rulings on mixing cattle",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      59,
+      60
+     ],
+     "path": "003-chapter-on-zakah-due-on-cattle/003-rulings-on-mixing-cattle.mdx"
+    },
+    {
+     "title": "Zakah is due on cattle kept for trade even if they are provided with fodder",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      61,
+      62
+     ],
+     "path": "003-chapter-on-zakah-due-on-cattle/004-zakah-is-due-on-cattle-kept-for-trade-even-if-they-are-provi.mdx"
+    },
+    {
+     "title": "Ruling on deciding a specific value as the Zakah due on cattle by the governor",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      63,
+      63
+     ],
+     "path": "003-chapter-on-zakah-due-on-cattle/005-ruling-on-deciding-a-specific-value-as-the-zakah-due-on-catt.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter of Zakah on grains and fruit",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    64,
+    64
+   ],
+   "path": "004-chapter-of-zakah-on-grains-and-fruit/index.mdx",
+   "children": [
+    {
+     "title": "Ruling on zakah on fruit and vegetables",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      64,
+      68
+     ],
+     "path": "004-chapter-of-zakah-on-grains-and-fruit/001-ruling-on-zakah-on-fruit-and-vegetables.mdx"
+    },
+    {
+     "title": "Zakah is obligatory on crops and fruits that can be measured, saved and used immediately or later",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      68,
+      69
+     ],
+     "path": "004-chapter-of-zakah-on-grains-and-fruit/002-zakah-is-obligatory-on-crops-and-fruits-that-can-be-measured.mdx"
+    },
+    {
+     "title": "Ruling on Zakah on figs and olives",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      70,
+      70
+     ],
+     "path": "004-chapter-of-zakah-on-grains-and-fruit/003-ruling-on-zakah-on-figs-and-olives.mdx"
+    },
+    {
+     "title": "Ruling on Zakah on onions",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      71,
+      72
+     ],
+     "path": "004-chapter-of-zakah-on-grains-and-fruit/004-ruling-on-zakah-on-onions.mdx"
+    },
+    {
+     "title": "Conditions for the obligation of paying Zakah on farm crops",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      73,
+      73
+     ],
+     "path": "004-chapter-of-zakah-on-grains-and-fruit/005-conditions-for-the-obligation-of-paying-zakah-on-farm-crops.mdx"
+    },
+    {
+     "title": "One tenth on land that is irrigated by rain and rivers and half a tenth on machine-irrigated land",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      73,
+      74
+     ],
+     "path": "004-chapter-of-zakah-on-grains-and-fruit/006-one-tenth-on-land-that-is-irrigated-by-rain-and-rivers-and-h.mdx"
+    },
+    {
+     "title": "No Zakah due on grains bought for consumption",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      74,
+      75
+     ],
+     "path": "004-chapter-of-zakah-on-grains-and-fruit/007-no-zakah-due-on-grains-bought-for-consumption.mdx"
+    },
+    {
+     "title": "The true reference for defining the Nisab is the Sa\\` used by the Prophet (peace be upon him)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      75,
+      76
+     ],
+     "path": "004-chapter-of-zakah-on-grains-and-fruit/008-the-true-reference-for-defining-the-nisab-is-the-sa-used-by.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Zakah on gold and silver",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    77,
+    77
+   ],
+   "path": "005-chapter-on-zakah-on-gold-and-silver/index.mdx",
+   "children": [
+    {
+     "title": "The Nisab of gold and silver",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      77,
+      77
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/001-the-nisab-of-gold-and-silver/index.mdx",
+     "children": [
+      {
+       "title": "An important notice:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        77,
+        81
+       ],
+       "path": "005-chapter-on-zakah-on-gold-and-silver/001-the-nisab-of-gold-and-silver/001-an-important-notice.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Nisab in gold and silver",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      82,
+      83
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/002-nisab-in-gold-and-silver.mdx"
+    },
+    {
+     "title": "Zakah on silver and gold jewelry",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      84,
+      84
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/003-zakah-on-silver-and-gold-jewelry/index.mdx",
+     "children": [
+      {
+       "title": "A controversial issue",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        84,
+        92
+       ],
+       "path": "005-chapter-on-zakah-on-gold-and-silver/003-zakah-on-silver-and-gold-jewelry/001-a-controversial-issue.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Controversial Issues judged according to evidence",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      93,
+      97
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/004-controversial-issues-judged-according-to-evidence.mdx"
+    },
+    {
+     "title": "Obligation of paying Zakah on jewelry that is worn, intended to be worn, or borrowed",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      97,
+      98
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/005-obligation-of-paying-zakah-on-jewelry-that-is-worn-intended.mdx"
+    },
+    {
+     "title": "The most authentic view is that Zakah is due on gold and silver jewelry",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      99,
+      103
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/006-the-most-authentic-view-is-that-zakah-is-due-on-gold-and-sil.mdx"
+    },
+    {
+     "title": "The Hadith of <Hadith>No Zakah is due on jewelry</Hadith> is a weak Hadith",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      103,
+      110
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/007-the-hadith-of-hadith-no-zakah-is-due-on-jewelry-hadith-is-a.mdx"
+    },
+    {
+     "title": "Obligation of giving Zakah on jewelry when knowing it is obligatory",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      110,
+      114
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/008-obligation-of-giving-zakah-on-jewelry-when-knowing-it-is-obl.mdx"
+    },
+    {
+     "title": "Ruling on Zakah on jewelry regarding a person who knows it is obligatory but does not pay it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      114,
+      115
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/009-ruling-on-zakah-on-jewelry-regarding-a-person-who-knows-it-i.mdx"
+    },
+    {
+     "title": "It is obligatory to complete the Zakah on jewelry if what is paid is less than the obligatory amount",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      115,
+      116
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/010-it-is-obligatory-to-complete-the-zakah-on-jewelry-if-what-is.mdx"
+    },
+    {
+     "title": "Ruling on Zakah on silver currency that it is not paid for twenty years",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      116,
+      117
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/011-ruling-on-zakah-on-silver-currency-that-it-is-not-paid-for-t.mdx"
+    },
+    {
+     "title": "It is not obligatory to pay Zakah on jewelry from the jewelry itself",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      117,
+      118
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/012-it-is-not-obligatory-to-pay-zakah-on-jewelry-from-the-jewelr.mdx"
+    },
+    {
+     "title": "Paying Zakah on jewelry is due on the owner",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      118,
+      119
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/013-paying-zakah-on-jewelry-is-due-on-the-owner.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah on gold after selling it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      119,
+      120
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/014-ruling-on-paying-zakah-on-gold-after-selling-it.mdx"
+    },
+    {
+     "title": "Way of paying Zakah on gold embedded with gemstones",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      120,
+      121
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/015-way-of-paying-zakah-on-gold-embedded-with-gemstones.mdx"
+    },
+    {
+     "title": "The due Zakah on precious metals",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      121,
+      124
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/016-the-due-zakah-on-precious-metals.mdx"
+    },
+    {
+     "title": "The Nisab of paper money",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      125,
+      125
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/017-the-nisab-of-paper-money.mdx"
+    },
+    {
+     "title": "Zakah is obligatory on the money saved for marriage",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      126,
+      128
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/018-zakah-is-obligatory-on-the-money-saved-for-marriage.mdx"
+    },
+    {
+     "title": "Ruling on Zakah on money saved for land purchase or house construction",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      128,
+      133
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/019-ruling-on-zakah-on-money-saved-for-land-purchase-or-house-co.mdx"
+    },
+    {
+     "title": "Zakah on salaries needs some detail",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      134,
+      135
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/020-zakah-on-salaries-needs-some-detail.mdx"
+    },
+    {
+     "title": "Zakah is due on wealth that remains in your possession for one year",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      136,
+      137
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/021-zakah-is-due-on-wealth-that-remains-in-your-possession-for-o.mdx"
+    },
+    {
+     "title": "How could an employee and others with steady income count the Hawl?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      138,
+      143
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/022-how-could-an-employee-and-others-with-steady-income-count-th.mdx"
+    },
+    {
+     "title": "Permissibility of paying Zakah before the completion of a Hawl",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      143,
+      145
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/023-permissibility-of-paying-zakah-before-the-completion-of-a-ha.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah on monthly remuneration",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      146,
+      147
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/024-ruling-on-paying-zakah-on-monthly-remuneration.mdx"
+    },
+    {
+     "title": "The profit takes the rule of the original money regarding the elapse of a full lunar year unless it is received via interest",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      147,
+      149
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/025-the-profit-takes-the-rule-of-the-original-money-regarding-th.mdx"
+    },
+    {
+     "title": "Hawl of debt",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      150,
+      151
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/026-hawl-of-debt.mdx"
+    },
+    {
+     "title": "Zakah is due on money that reaches the Nisab and a Hawl has passed from the date of its possession",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      152,
+      152
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/027-zakah-is-due-on-money-that-reaches-the-nisab-and-a-hawl-has.mdx"
+    },
+    {
+     "title": "Money deposited in an Islamic bank is subject to the same rules as any other money",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      153,
+      153
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/028-money-deposited-in-an-islamic-bank-is-subject-to-the-same-ru.mdx"
+    },
+    {
+     "title": "Ruling on dealing with usurious banks and Zakah due thereon",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      153,
+      154
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/029-ruling-on-dealing-with-usurious-banks-and-zakah-due-thereon.mdx"
+    },
+    {
+     "title": "Ruling on zakah on Arabic and foreign currencies collected as a hobby",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      155,
+      155
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/030-ruling-on-zakah-on-arabic-and-foreign-currencies-collected-a.mdx"
+    },
+    {
+     "title": "Ruling on the Zakah on gold pens",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      155,
+      156
+     ],
+     "path": "005-chapter-on-zakah-on-gold-and-silver/031-ruling-on-the-zakah-on-gold-pens.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Zakah on commercial commodities",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    157,
+    157
+   ],
+   "path": "006-chapter-on-zakah-on-commercial-commodities/index.mdx",
+   "children": [
+    {
+     "title": "conditions for the obligation of Zakah on commercial commodities",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      157,
+      159
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/001-conditions-for-the-obligation-of-zakah-on-commercial-commodi.mdx"
+    },
+    {
+     "title": "zakah on land intended for sale",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      159,
+      161
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/002-zakah-on-land-intended-for-sale.mdx"
+    },
+    {
+     "title": "The Maliki opinion on the Zakah due on commercial commodities is Da‘if",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      162,
+      163
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/003-the-maliki-opinion-on-the-zakah-due-on-commercial-commoditie.mdx"
+    },
+    {
+     "title": "Ruling on zakah due on land left for time of need",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      164,
+      164
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/004-ruling-on-zakah-due-on-land-left-for-time-of-need.mdx"
+    },
+    {
+     "title": "No Zakah on land bought to be built on for residency or rent",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      164,
+      165
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/005-no-zakah-on-land-bought-to-be-built-on-for-residency-or-rent.mdx"
+    },
+    {
+     "title": "Ruling on Zakah on land whose owner is undecided about selling",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      166,
+      168
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/006-ruling-on-zakah-on-land-whose-owner-is-undecided-about-selli.mdx"
+    },
+    {
+     "title": "How to pay Zakah on land prepared for sale and rent",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      168,
+      169
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/007-how-to-pay-zakah-on-land-prepared-for-sale-and-rent.mdx"
+    },
+    {
+     "title": "Ruling on zakah on agricultural land",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      170,
+      170
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/008-ruling-on-zakah-on-agricultural-land.mdx"
+    },
+    {
+     "title": "land that is owned by people has two conditions under which Zakah is due",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      171,
+      172
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/009-land-that-is-owned-by-people-has-two-conditions-under-which.mdx"
+    },
+    {
+     "title": "no Zakah on buildings prepared for residence",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      172,
+      173
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/010-no-zakah-on-buildings-prepared-for-residence.mdx"
+    },
+    {
+     "title": "Obligation of Zakah is on the income from houses, buildings, and shops, prepared for rent after the passing of a Hawl",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      173,
+      176
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/011-obligation-of-zakah-is-on-the-income-from-houses-buildings-a.mdx"
+    },
+    {
+     "title": "If the investment yield is spent before keeping it for a Hawl, no Zakah is due on it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      177,
+      180
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/012-if-the-investment-yield-is-spent-before-keeping-it-for-a-haw.mdx"
+    },
+    {
+     "title": "Ruling on zakah paid on trucks used for transportation",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      181,
+      181
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/013-ruling-on-zakah-paid-on-trucks-used-for-transportation.mdx"
+    },
+    {
+     "title": "Ruling on Zakah on artesian drills and agricultural plows",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      182,
+      182
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/014-ruling-on-zakah-on-artesian-drills-and-agricultural-plows.mdx"
+    },
+    {
+     "title": "no Zakah is due on equipment used in shops",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      183,
+      183
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/015-no-zakah-is-due-on-equipment-used-in-shops.mdx"
+    },
+    {
+     "title": "How to pay zakah due on merchandise, such as textiles",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      184,
+      184
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/016-how-to-pay-zakah-due-on-merchandise-such-as-textiles.mdx"
+    },
+    {
+     "title": "How to pay the Zakah due on animal product, dairy, agricultural produce, and industrial projects",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      184,
+      187
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/017-how-to-pay-the-zakah-due-on-animal-product-dairy-agricultura.mdx"
+    },
+    {
+     "title": "How a merchant, who has stock in a warehouse, credits and debts, and money in a bank, pays Zakah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      187,
+      189
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/018-how-a-merchant-who-has-stock-in-a-warehouse-credits-and-debt.mdx"
+    },
+    {
+     "title": "Zakah on land shareholding",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      189,
+      190
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/019-zakah-on-land-shareholding.mdx"
+    },
+    {
+     "title": "zakah on company shares",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      190,
+      192
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/020-zakah-on-company-shares.mdx"
+    },
+    {
+     "title": "Zakah on shares in an electricity company",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      193,
+      194
+     ],
+     "path": "006-chapter-on-zakah-on-commercial-commodities/021-zakah-on-shares-in-an-electricity-company.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Zakat-ul-Fitr",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    195,
+    195
+   ],
+   "path": "007-chapter-on-zakat-ul-fitr/index.mdx",
+   "children": [
+    {
+     "title": "Zakat-ul-Fitr is obligatory on every Muslim",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      195,
+      198
+     ],
+     "path": "007-chapter-on-zakat-ul-fitr/001-zakat-ul-fitr-is-obligatory-on-every-muslim.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakat-ul-Fitr on behalf of one's sister",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      198,
+      199
+     ],
+     "path": "007-chapter-on-zakat-ul-fitr/002-ruling-on-paying-zakat-ul-fitr-on-behalf-of-ones-sister.mdx"
+    },
+    {
+     "title": "Zakat-ul Fitr as one Sa\\` of the staple food",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      200,
+      203
+     ],
+     "path": "007-chapter-on-zakat-ul-fitr/003-zakat-ul-fitr-as-one-sa-of-the-staple-food.mdx"
+    },
+    {
+     "title": "Giving Zakat-ul-Fitr from dried foodstuff using measures is better than weighing",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      204,
+      205
+     ],
+     "path": "007-chapter-on-zakat-ul-fitr/004-giving-zakat-ul-fitr-from-dried-foodstuff-using-measures-is.mdx"
+    },
+    {
+     "title": "Ruling on giving Zakat-ul-Fitr from types other than those that were stipulated",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      206,
+      207
+     ],
+     "path": "007-chapter-on-zakat-ul-fitr/005-ruling-on-giving-zakat-ul-fitr-from-types-other-than-those-t.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakat-ul-Fitr in cash",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      208,
+      213
+     ],
+     "path": "007-chapter-on-zakat-ul-fitr/006-ruling-on-paying-zakat-ul-fitr-in-cash.mdx"
+    },
+    {
+     "title": "Desirability of distributing Zakat-ul-Fitr among the poor people of the village",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      214,
+      215
+     ],
+     "path": "007-chapter-on-zakat-ul-fitr/007-desirability-of-distributing-zakat-ul-fitr-among-the-poor-pe.mdx"
+    },
+    {
+     "title": "Allah has legislated Zakat-ul-Fitr as a means to help the poor and the needy",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      215,
+      216
+     ],
+     "path": "007-chapter-on-zakat-ul-fitr/008-allah-has-legislated-zakat-ul-fitr-as-a-means-to-help-the-po.mdx"
+    },
+    {
+     "title": "The time for paying Zakat-ul-Fitr",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      216,
+      216
+     ],
+     "path": "007-chapter-on-zakat-ul-fitr/009-the-time-for-paying-zakat-ul-fitr.mdx"
+    },
+    {
+     "title": "Ruling on the person who forgets to pay Zakat-ul-Fitr before \\`Eid Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      216,
+      218
+     ],
+     "path": "007-chapter-on-zakat-ul-fitr/010-ruling-on-the-person-who-forgets-to-pay-zakat-ul-fitr-before.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Paying Zakah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    219,
+    219
+   ],
+   "path": "008-chapter-on-paying-zakah/index.mdx",
+   "children": [
+    {
+     "title": "It is obligatory to hasten to pay Zakah and seek the help of trustworthy people in finding its due recipients",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      219,
+      221
+     ],
+     "path": "008-chapter-on-paying-zakah/001-it-is-obligatory-to-hasten-to-pay-zakah-and-seek-the-help-of.mdx"
+    },
+    {
+     "title": "The Ruling on Delaying Zakah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      222,
+      225
+     ],
+     "path": "008-chapter-on-paying-zakah/002-the-ruling-on-delaying-zakah.mdx"
+    },
+    {
+     "title": "The ruling on delaying Zakah on commercial commodities due to the lack of ready cash",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      226,
+      226
+     ],
+     "path": "008-chapter-on-paying-zakah/003-the-ruling-on-delaying-zakah-on-commercial-commodities-due-t.mdx"
+    },
+    {
+     "title": "Ruling on the one who does not pay Zakah out of denying the obligation, misery or neglect",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      226,
+      228
+     ],
+     "path": "008-chapter-on-paying-zakah/004-ruling-on-the-one-who-does-not-pay-zakah-out-of-denying-the.mdx"
+    },
+    {
+     "title": "Advice to those who do not pay Zakah as legislated in Islam",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      229,
+      238
+     ],
+     "path": "008-chapter-on-paying-zakah/005-advice-to-those-who-do-not-pay-zakah-as-legislated-in-islam.mdx"
+    },
+    {
+     "title": "Whoever fails to pay Zakah is required to pay it for the past years",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      238,
+      238
+     ],
+     "path": "008-chapter-on-paying-zakah/006-whoever-fails-to-pay-zakah-is-required-to-pay-it-for-the-pas.mdx"
+    },
+    {
+     "title": "Being ignorant of the obligation of Zakah does not exempt one from paying it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      239,
+      239
+     ],
+     "path": "008-chapter-on-paying-zakah/007-being-ignorant-of-the-obligation-of-zakah-does-not-exempt-on.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah on the wealth of orphans",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      240,
+      240
+     ],
+     "path": "008-chapter-on-paying-zakah/008-ruling-on-paying-zakah-on-the-wealth-of-orphans.mdx"
+    },
+    {
+     "title": "Paying Zakah on the property of a child",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      241,
+      241
+     ],
+     "path": "008-chapter-on-paying-zakah/009-paying-zakah-on-the-property-of-a-child.mdx"
+    },
+    {
+     "title": "Ruling on a husband paying Zakah on his wife’s wealth",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      241,
+      242
+     ],
+     "path": "008-chapter-on-paying-zakah/010-ruling-on-a-husband-paying-zakah-on-his-wifes-wealth.mdx"
+    },
+    {
+     "title": "Ruling on sending Zakah from one country to another",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      243,
+      245
+     ],
+     "path": "008-chapter-on-paying-zakah/011-ruling-on-sending-zakah-from-one-country-to-another.mdx"
+    },
+    {
+     "title": "Ruling on buying food articles and goods out of the money of Zakah and distributing them in the right places",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      246,
+      247
+     ],
+     "path": "008-chapter-on-paying-zakah/012-ruling-on-buying-food-articles-and-goods-out-of-the-money-of.mdx"
+    },
+    {
+     "title": "There is no harm in accepting Zakah and spending it for the disabled poor who have none to spend on them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      248,
+      248
+     ],
+     "path": "008-chapter-on-paying-zakah/013-there-is-no-harm-in-accepting-zakah-and-spending-it-for-the.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah on commercial commodities",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      249,
+      250
+     ],
+     "path": "008-chapter-on-paying-zakah/014-ruling-on-paying-zakah-on-commercial-commodities.mdx"
+    },
+    {
+     "title": "Paying Zakah on commercial commodities from them is permissible but it is better to pay it in banknotes",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      251,
+      252
+     ],
+     "path": "008-chapter-on-paying-zakah/015-paying-zakah-on-commercial-commodities-from-them-is-permissi.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah in the form of commodities on both commodities and banknotes",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      253,
+      253
+     ],
+     "path": "008-chapter-on-paying-zakah/016-ruling-on-paying-zakah-in-the-form-of-commodities-on-both-co.mdx"
+    },
+    {
+     "title": "Giving Zakah to Charitable Associations",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      254,
+      254
+     ],
+     "path": "008-chapter-on-paying-zakah/017-giving-zakah-to-charitable-associations.mdx"
+    },
+    {
+     "title": "A legal attorney must distribute Zakah as directed by his authorizer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      254,
+      257
+     ],
+     "path": "008-chapter-on-paying-zakah/018-a-legal-attorney-must-distribute-zakah-as-directed-by-his-au.mdx"
+    },
+    {
+     "title": "Ruling on giving a fee to the Zakah distributor",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      258,
+      259
+     ],
+     "path": "008-chapter-on-paying-zakah/019-ruling-on-giving-a-fee-to-the-zakah-distributor.mdx"
+    },
+    {
+     "title": "Ruling on offering Du\\`a' when distributing Sadaqah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      260,
+      260
+     ],
+     "path": "008-chapter-on-paying-zakah/020-ruling-on-offering-du-a-when-distributing-sadaqah.mdx"
+    },
+    {
+     "title": "Ruling on Zakah that is paid to the department of Zakah and income tax",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      260,
+      261
+     ],
+     "path": "008-chapter-on-paying-zakah/021-ruling-on-zakah-that-is-paid-to-the-department-of-zakah-and.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Categories of Zakah Recipients",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    262,
+    262
+   ],
+   "path": "009-chapter-on-categories-of-zakah-recipients/index.mdx",
+   "children": [
+    {
+     "title": "The eight categories of Zakah recipients are mentioned in the Ayah for pointing out the category, but not for order",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      262,
+      265
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/001-the-eight-categories-of-zakah-recipients-are-mentioned-in-th.mdx"
+    },
+    {
+     "title": "Difference between Al-Miskin and Al-Faqir",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      265,
+      266
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/002-difference-between-al-miskin-and-al-faqir.mdx"
+    },
+    {
+     "title": "Ruling on giving Zakah to one with a fixed income",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      266,
+      267
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/003-ruling-on-giving-zakah-to-one-with-a-fixed-income.mdx"
+    },
+    {
+     "title": "The poor receive what suffices them for a full year and if Zakah is given unknowingly to a well-off person, it is not obligatory to give it once again",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      267,
+      269
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/004-the-poor-receive-what-suffices-them-for-a-full-year-and-if-z.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah to a poor person who has someone who fulfill his basic needs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      269,
+      269
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/005-ruling-on-paying-zakah-to-a-poor-person-who-has-someone-who.mdx"
+    },
+    {
+     "title": "It is permissible to give Zakah to the poor wife married to a rich husband who does not spend on her",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      269,
+      270
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/006-it-is-permissible-to-give-zakah-to-the-poor-wife-married-to.mdx"
+    },
+    {
+     "title": "Creditors who have not received their moneys are not forbidden from receiving Zakah if they are poor",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      271,
+      272
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/007-creditors-who-have-not-received-their-moneys-are-not-forbidd.mdx"
+    },
+    {
+     "title": "Ruling on giving Zakah to a poor Muslim who commits some sins",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      273,
+      274
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/008-ruling-on-giving-zakah-to-a-poor-muslim-who-commits-some-sin.mdx"
+    },
+    {
+     "title": "Ruling on Paying Zakah to a man having difficulty in meeting marriage expenses",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      275,
+      275
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/009-ruling-on-paying-zakah-to-a-man-having-difficulty-in-meeting.mdx"
+    },
+    {
+     "title": "Ruling on repaying an insolvent's debts from Zakah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      276,
+      279
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/010-ruling-on-repaying-an-insolvents-debts-from-zakah.mdx"
+    },
+    {
+     "title": "Ruling on waiving the debt of a person who is unable to pay it and counting it as part of Zakah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      280,
+      282
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/011-ruling-on-waiving-the-debt-of-a-person-who-is-unable-to-pay.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah to those stricken by famine in Somalia",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      283,
+      284
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/012-ruling-on-paying-zakah-to-those-stricken-by-famine-in-somali.mdx"
+    },
+    {
+     "title": "Muslims in Bosnia and Herzegovina are amongst the most eligible to receive Zakah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      285,
+      289
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/013-muslims-in-bosnia-and-herzegovina-are-amongst-the-most-eligi.mdx"
+    },
+    {
+     "title": "A Call to the Muslim Ummah, both governments and peoples",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      290,
+      293
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/014-a-call-to-the-muslim-ummah-both-governments-and-peoples.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah for building Masjids",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      294,
+      297
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/015-ruling-on-paying-zakah-for-building-masjids.mdx"
+    },
+    {
+     "title": "Academic courses is not one of the categories of Zakah recipients",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      298,
+      298
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/016-academic-courses-is-not-one-of-the-categories-of-zakah-recip.mdx"
+    },
+    {
+     "title": "Printing the Mus-haf is not one of the categories of Zakah recipients",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      299,
+      300
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/017-printing-the-mus-haf-is-not-one-of-the-categories-of-zakah-r.mdx"
+    },
+    {
+     "title": "The wayfarer is among those entitled to receive Zakah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      301,
+      301
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/018-the-wayfarer-is-among-those-entitled-to-receive-zakah.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah to siblings, aunts, uncles and the other relatives",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      301,
+      303
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/019-ruling-on-paying-zakah-to-siblings-aunts-uncles-and-the-othe.mdx"
+    },
+    {
+     "title": "The ruling on giving Zakah to one's mother",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      303,
+      305
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/020-the-ruling-on-giving-zakah-to-ones-mother.mdx"
+    },
+    {
+     "title": "The ruling on paying Zakah to grandmothers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      306,
+      307
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/021-the-ruling-on-paying-zakah-to-grandmothers.mdx"
+    },
+    {
+     "title": "Zakah money should be given to poor relatives who are not ascendants or descendants",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      308,
+      309
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/022-zakah-money-should-be-given-to-poor-relatives-who-are-not-as.mdx"
+    },
+    {
+     "title": "Ruling on giving Zakah to one's brothers on whom one is obliged to spend, and the ruling on repaying the debts of one's parents or one's sons out of the money of Zakah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      310,
+      311
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/023-ruling-on-giving-zakah-to-ones-brothers-on-whom-one-is-oblig.mdx"
+    },
+    {
+     "title": "Ruling on paying Zakah to Al-Al-Bayt (the Prophet's family)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      311,
+      312
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/024-ruling-on-paying-zakah-to-al-al-bayt-the-prophets-family.mdx"
+    },
+    {
+     "title": "Ruling on giving Sadaqah to Ahl-ul-Bayt",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      313,
+      314
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/025-ruling-on-giving-sadaqah-to-ahl-ul-bayt.mdx"
+    },
+    {
+     "title": "Ruling on Ahl-ul-Bayt benefiting from social insurance",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      315,
+      315
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/026-ruling-on-ahl-ul-bayt-benefiting-from-social-insurance.mdx"
+    },
+    {
+     "title": "Ruling on giving Zakah money to one family",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      316,
+      316
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/027-ruling-on-giving-zakah-money-to-one-family.mdx"
+    },
+    {
+     "title": "Ruling on giving the indebted Zakah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      316,
+      317
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/028-ruling-on-giving-the-indebted-zakah.mdx"
+    },
+    {
+     "title": "Zakah should not be given to a Kafir unless he is of Al-Mu'allafati Qulubuhum",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      317,
+      318
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/029-zakah-should-not-be-given-to-a-kafir-unless-he-is-of-al-mual.mdx"
+    },
+    {
+     "title": "Annual donations from the country",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      318,
+      319
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/030-annual-donations-from-the-country.mdx"
+    },
+    {
+     "title": "Ruling on begging",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      319,
+      320
+     ],
+     "path": "009-chapter-on-categories-of-zakah-recipients/031-ruling-on-begging.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on voluntary Sadaqah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    321,
+    321
+   ],
+   "path": "010-chapter-on-voluntary-sadaqah/index.mdx",
+   "children": [
+    {
+     "title": "Encouragement to look after Muslims; individuals or groups",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      321,
+      327
+     ],
+     "path": "010-chapter-on-voluntary-sadaqah/001-encouragement-to-look-after-muslims-individuals-or-groups.mdx"
+    },
+    {
+     "title": "Caring for the orphans and needy in Islam",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      328,
+      333
+     ],
+     "path": "010-chapter-on-voluntary-sadaqah/002-caring-for-the-orphans-and-needy-in-islam.mdx"
+    },
+    {
+     "title": "Obligation on a proxy to spend money received from donors on what it is specified for",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      334,
+      334
+     ],
+     "path": "010-chapter-on-voluntary-sadaqah/003-obligation-on-a-proxy-to-spend-money-received-from-donors-on.mdx"
+    },
+    {
+     "title": "It is prescribed for a Muslim to pay Sadqah often, even if it is a small amount",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      335,
+      336
+     ],
+     "path": "010-chapter-on-voluntary-sadaqah/004-it-is-prescribed-for-a-muslim-to-pay-sadqah-often-even-if-it.mdx"
+    }
+   ]
+  }
+ ]
+}

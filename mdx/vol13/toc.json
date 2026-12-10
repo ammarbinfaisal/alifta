@@ -1,0 +1,3024 @@
+{
+ "volume": 13,
+ "source_pdf": "en_13_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 364,
+ "sections": [
+  {
+   "title": "Volume 13: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    1,
+    6
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/index.mdx",
+   "children": [
+    {
+     "title": "What is the religious ruling of the 'Eid prayer?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      7,
+      8
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/001-what-is-the-religious-ruling-of-the-eid-prayer.mdx"
+    },
+    {
+     "title": "The 'Eid Prayer is not obligatory to be established in the desert or while one is traveling",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      8,
+      9
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/002-the-eid-prayer-is-not-obligatory-to-be-established-in-the-de.mdx"
+    },
+    {
+     "title": "Establishing 'Eid prayer in the stadium",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      10,
+      11
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/003-establishing-eid-prayer-in-the-stadium.mdx"
+    },
+    {
+     "title": "Minimum Number of People Needed for Establishing the \\`Eid Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      12,
+      12
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/004-minimum-number-of-people-needed-for-establishing-the-eid-pra/index.mdx",
+     "children": [
+      {
+       "title": "What happens if 'Eid was on a Friday?",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        12,
+        13
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/004-minimum-number-of-people-needed-for-establishing-the-eid-pra/001-what-happens-if-eid-was-on-a-friday.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Acts prescribed for comers to ‘Eid Musalla",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      13,
+      14
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-acts-prescribed-for-comers-to-eid-musalla.mdx"
+    },
+    {
+     "title": "Ruling on offering Tahiyyat-ul-Masjid before Salat-ul-\\`Eid",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      15,
+      16
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/006-ruling-on-offering-tahiyyat-ul-masjid-before-salat-ul-eid.mdx"
+    },
+    {
+     "title": "Takbir (saying: \"Allahu Akbar [Allah is the Greatest]\") during the days of Dhul-Hijjah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      17,
+      19
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/007-takbir-saying-allahu-akbar-allah-is-the-greatest-during-the.mdx"
+    },
+    {
+     "title": "Clarification and explanation of the ruling on reciting Takbir in groups before \\`Eid Prayers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      20,
+      24
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/008-clarification-and-explanation-of-the-ruling-on-reciting-takb.mdx"
+    },
+    {
+     "title": "Congratulations on \\`Eid",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      25,
+      25
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/009-congratulations-on-eid.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Eclipse Prayer",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    26,
+    26
+   ],
+   "path": "002-eclipse-prayer/index.mdx",
+   "children": [
+    {
+     "title": "Ruling on the eclipse prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      26,
+      29
+     ],
+     "path": "002-eclipse-prayer/001-ruling-on-the-eclipse-prayer.mdx"
+    },
+    {
+     "title": "Salat-ul-Kusuf is prescribed when one sees an eclipse, not when one hears news of an eclipse from the astronomers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      30,
+      34
+     ],
+     "path": "002-eclipse-prayer/002-salat-ul-kusuf-is-prescribed-when-one-sees-an-eclipse-not-wh.mdx"
+    },
+    {
+     "title": "How should Salat-ul-Kusuf be done?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      34,
+      37
+     ],
+     "path": "002-eclipse-prayer/003-how-should-salat-ul-kusuf-be-done.mdx"
+    },
+    {
+     "title": "The announcement for the Solar Eclipse Prayer is to call out \"Al-Salah Jami\\`ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      38,
+      38
+     ],
+     "path": "002-eclipse-prayer/004-the-announcement-for-the-solar-eclipse-prayer-is-to-call-out.mdx"
+    },
+    {
+     "title": "The ruling on offering the Eclipse Prayer during the times when it is forbidden to offer Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      39,
+      43
+     ],
+     "path": "002-eclipse-prayer/005-the-ruling-on-offering-the-eclipse-prayer-during-the-times-w.mdx"
+    },
+    {
+     "title": "Salat-ul-Kusuf (Prayer on a solar eclipse) is not to be repeated even if the Kusuf has not cleared away",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      43,
+      44
+     ],
+     "path": "002-eclipse-prayer/006-salat-ul-kusuf-prayer-on-a-solar-eclipse-is-not-to-be-repeat.mdx"
+    },
+    {
+     "title": "Khutbah after Salat-ul-Kusuf is Sunnah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      44,
+      44
+     ],
+     "path": "002-eclipse-prayer/007-khutbah-after-salat-ul-kusuf-is-sunnah.mdx"
+    },
+    {
+     "title": "Ruling on offering Salat-ul-Kusuf during earthquakes and the like",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      45,
+      46
+     ],
+     "path": "002-eclipse-prayer/008-ruling-on-offering-salat-ul-kusuf-during-earthquakes-and-the.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Salat-ul-Istisqa",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    47,
+    47
+   ],
+   "path": "003-salat-ul-istisqa/index.mdx",
+   "children": [
+    {
+     "title": "Comment on a symposium on Salat-ul-Istisqa'",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      47,
+      64
+     ],
+     "path": "003-salat-ul-istisqa/001-comment-on-a-symposium-on-salat-ul-istisqa.mdx"
+    },
+    {
+     "title": "Permissibility of offering Salat-ul-Istisqa' for others",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      65,
+      65
+     ],
+     "path": "003-salat-ul-istisqa/002-permissibility-of-offering-salat-ul-istisqa-for-others.mdx"
+    },
+    {
+     "title": "Ruling on Salat-ul-Istisqa' for a traveler",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      66,
+      67
+     ],
+     "path": "003-salat-ul-istisqa/003-ruling-on-salat-ul-istisqa-for-a-traveler.mdx"
+    },
+    {
+     "title": "Ruling on Tasmiyah in each Rak\\`ah of Salat-ul-Istisqa' and what is to be said in between the two Sujuds",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      67,
+      68
+     ],
+     "path": "003-salat-ul-istisqa/004-ruling-on-tasmiyah-in-each-rak-ah-of-salat-ul-istisqa-and-wh.mdx"
+    },
+    {
+     "title": "Encouragement to Fear Allah and keep away from sins and disobedience",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      69,
+      73
+     ],
+     "path": "003-salat-ul-istisqa/005-encouragement-to-fear-allah-and-keep-away-from-sins-and-diso.mdx"
+    },
+    {
+     "title": "Advice on the Day of Salat-ul-Istighatha",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      74,
+      82
+     ],
+     "path": "003-salat-ul-istisqa/006-advice-on-the-day-of-salat-ul-istighatha.mdx"
+    },
+    {
+     "title": "Turning one's garment backwards should be during the sermon when the Imam inverts his garment",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      83,
+      84
+     ],
+     "path": "003-salat-ul-istisqa/007-turning-ones-garment-backwards-should-be-during-the-sermon-w.mdx"
+    },
+    {
+     "title": "The ruling on turning a cloak inside out for woman during the Salat-ul-Istisqa' (Prayer for rain)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      84,
+      84
+     ],
+     "path": "003-salat-ul-istisqa/008-the-ruling-on-turning-a-cloak-inside-out-for-woman-during-th.mdx"
+    },
+    {
+     "title": "The ruling on performing Salat-ul-Istisqa' if the ruler does not give orders to perform it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      85,
+      85
+     ],
+     "path": "003-salat-ul-istisqa/009-the-ruling-on-performing-salat-ul-istisqa-if-the-ruler-does.mdx"
+    },
+    {
+     "title": "What should the Muslim say upon rainfall and thundering",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      86,
+      86
+     ],
+     "path": "003-salat-ul-istisqa/010-what-should-the-muslim-say-upon-rainfall-and-thundering.mdx"
+    },
+    {
+     "title": "Ascribing the rainfall to the presence of many seas",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      86,
+      88
+     ],
+     "path": "003-salat-ul-istisqa/011-ascribing-the-rainfall-to-the-presence-of-many-seas.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Funerals",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    89,
+    89
+   ],
+   "path": "004-chapter-on-funerals/index.mdx",
+   "children": [
+    {
+     "title": "Wishing and praying for death is impermissible",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      89,
+      92
+     ],
+     "path": "004-chapter-on-funerals/001-wishing-and-praying-for-death-is-impermissible.mdx"
+    },
+    {
+     "title": "How to encourage a dying person to utter, \"La Ilaha Illa Allah\"",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      93,
+      93
+     ],
+     "path": "004-chapter-on-funerals/002-how-to-encourage-a-dying-person-to-utter-la-ilaha-illa-allah.mdx"
+    },
+    {
+     "title": "The ruling on reciting Surah-Ya-Sin for a dying person",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      93,
+      94
+     ],
+     "path": "004-chapter-on-funerals/003-the-ruling-on-reciting-surah-ya-sin-for-a-dying-person.mdx"
+    },
+    {
+     "title": "Ruling on Talqin (encouraging a dying person to say: “La ilaha illa Allah” i.e. there is no god worthy of worship except Allah) for a disbeliever",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      94,
+      94
+     ],
+     "path": "004-chapter-on-funerals/004-ruling-on-talqin-encouraging-a-dying-person-to-say-la-ilaha.mdx"
+    },
+    {
+     "title": "The ruling on putting a Mus-haf (copy of the Qur'an) on the deceased's stomach",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      94,
+      95
+     ],
+     "path": "004-chapter-on-funerals/005-the-ruling-on-putting-a-mus-haf-copy-of-the-quran-on-the-dec.mdx"
+    },
+    {
+     "title": "The ruling on reciting the Qur'an over the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      95,
+      97
+     ],
+     "path": "004-chapter-on-funerals/006-the-ruling-on-reciting-the-quran-over-the-dead.mdx"
+    },
+    {
+     "title": "The ruling on applying henna (a plant that produces a reddish-orange dye) to a deceased or dying woman's hands",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      98,
+      98
+     ],
+     "path": "004-chapter-on-funerals/007-the-ruling-on-applying-henna-a-plant-that-produces-a-reddish.mdx"
+    },
+    {
+     "title": "Some Bid\\`ah (Innovations in religion) said at the deathbed",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      98,
+      100
+     ],
+     "path": "004-chapter-on-funerals/008-some-bid-ah-innovations-in-religion-said-at-the-deathbed.mdx"
+    },
+    {
+     "title": "It is preferred to move the dying person toward the direction of the Qiblah (direction faced for Prayer towards the Ka\\`bah)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      101,
+      101
+     ],
+     "path": "004-chapter-on-funerals/009-it-is-preferred-to-move-the-dying-person-toward-the-directio.mdx"
+    },
+    {
+     "title": "How to direct the dying person towards the Qiblah (direction faced for Prayer towards the Ka\\`bah)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      101,
+      101
+     ],
+     "path": "004-chapter-on-funerals/010-how-to-direct-the-dying-person-towards-the-qiblah-direction.mdx"
+    },
+    {
+     "title": "The ruling on kissing the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      101,
+      102
+     ],
+     "path": "004-chapter-on-funerals/011-the-ruling-on-kissing-the-dead.mdx"
+    },
+    {
+     "title": "Washing the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      103,
+      103
+     ],
+     "path": "004-chapter-on-funerals/012-washing-the-dead.mdx"
+    },
+    {
+     "title": "One who abandons prayer should not be washed and no funeral prayer is to be offered on him and should not be buried in the Muslim graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      103,
+      106
+     ],
+     "path": "004-chapter-on-funerals/013-one-who-abandons-prayer-should-not-be-washed-and-no-funeral.mdx"
+    },
+    {
+     "title": "The ruling on asking about the condition of the dead person before washing his body",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      106,
+      107
+     ],
+     "path": "004-chapter-on-funerals/014-the-ruling-on-asking-about-the-condition-of-the-dead-person.mdx"
+    },
+    {
+     "title": "Who is the most deserving person to wash the deceased?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      107,
+      107
+     ],
+     "path": "004-chapter-on-funerals/015-who-is-the-most-deserving-person-to-wash-the-deceased.mdx"
+    },
+    {
+     "title": "A spouse may wash his marriage partner after death",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      107,
+      108
+     ],
+     "path": "004-chapter-on-funerals/016-a-spouse-may-wash-his-marriage-partner-after-death.mdx"
+    },
+    {
+     "title": "The ruling on a man washing his wife or young daughter",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      108,
+      109
+     ],
+     "path": "004-chapter-on-funerals/017-the-ruling-on-a-man-washing-his-wife-or-young-daughter.mdx"
+    },
+    {
+     "title": "The marriage relationship does not end upon death",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      109,
+      110
+     ],
+     "path": "004-chapter-on-funerals/018-the-marriage-relationship-does-not-end-upon-death.mdx"
+    },
+    {
+     "title": "It is permissible for a husband to wash a woman whom he divorced as a revocable divorce",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      110,
+      110
+     ],
+     "path": "004-chapter-on-funerals/019-it-is-permissible-for-a-husband-to-wash-a-woman-whom-he-divo.mdx"
+    },
+    {
+     "title": "The number of people who may wash the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      110,
+      110
+     ],
+     "path": "004-chapter-on-funerals/020-the-number-of-people-who-may-wash-the-dead.mdx"
+    },
+    {
+     "title": "The things used when washing the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      111,
+      112
+     ],
+     "path": "004-chapter-on-funerals/021-the-things-used-when-washing-the-dead.mdx"
+    },
+    {
+     "title": "Ruling on using Sidr when washing the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      113,
+      113
+     ],
+     "path": "004-chapter-on-funerals/022-ruling-on-using-sidr-when-washing-the-dead.mdx"
+    },
+    {
+     "title": "Ruling on trimming the mustache and nails and shaving the armpit and pubic hair of the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      114,
+      114
+     ],
+     "path": "004-chapter-on-funerals/023-ruling-on-trimming-the-mustache-and-nails-and-shaving-the-ar.mdx"
+    },
+    {
+     "title": "Ruling on removing the gold teeth from the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      114,
+      115
+     ],
+     "path": "004-chapter-on-funerals/024-ruling-on-removing-the-gold-teeth-from-the-deceased.mdx"
+    },
+    {
+     "title": "Applying fragrant oils to the body of the deceased and enshrouding it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      115,
+      115
+     ],
+     "path": "004-chapter-on-funerals/025-applying-fragrant-oils-to-the-body-of-the-deceased-and-enshr.mdx"
+    },
+    {
+     "title": "Ruling on cleaning the deceased's teeth with Miswak",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      115,
+      115
+     ],
+     "path": "004-chapter-on-funerals/026-ruling-on-cleaning-the-deceaseds-teeth-with-miswak.mdx"
+    },
+    {
+     "title": "Ruling on washing the deceased more than seven times",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      116,
+      116
+     ],
+     "path": "004-chapter-on-funerals/027-ruling-on-washing-the-deceased-more-than-seven-times.mdx"
+    },
+    {
+     "title": "Urging women to take part in washing the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      116,
+      118
+     ],
+     "path": "004-chapter-on-funerals/028-urging-women-to-take-part-in-washing-the-dead.mdx"
+    },
+    {
+     "title": "Ruling on holding training courses to learn how to wash the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      118,
+      118
+     ],
+     "path": "004-chapter-on-funerals/029-ruling-on-holding-training-courses-to-learn-how-to-wash-the.mdx"
+    },
+    {
+     "title": "Ruling on taking photographs of the washing of the deceased as a reminder or for learning",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      119,
+      120
+     ],
+     "path": "004-chapter-on-funerals/030-ruling-on-taking-photographs-of-the-washing-of-the-deceased.mdx"
+    },
+    {
+     "title": "Washing the dead Muhrim",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      120,
+      121
+     ],
+     "path": "004-chapter-on-funerals/031-washing-the-dead-muhrim.mdx"
+    },
+    {
+     "title": "Ruling on washing a person wounded in a battle and dies after it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      121,
+      121
+     ],
+     "path": "004-chapter-on-funerals/032-ruling-on-washing-a-person-wounded-in-a-battle-and-dies-afte.mdx"
+    },
+    {
+     "title": "The oppressed is to be washed and offered Funeral Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      121,
+      122
+     ],
+     "path": "004-chapter-on-funerals/033-the-oppressed-is-to-be-washed-and-offered-funeral-prayer.mdx"
+    },
+    {
+     "title": "Ruling on washing and offering the Funeral Prayer for a person who commits suicide",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      122,
+      122
+     ],
+     "path": "004-chapter-on-funerals/034-ruling-on-washing-and-offering-the-funeral-prayer-for-a-pers.mdx"
+    },
+    {
+     "title": "The manner of washing the dead in an accident when the body is disfigured",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      123,
+      123
+     ],
+     "path": "004-chapter-on-funerals/035-the-manner-of-washing-the-dead-in-an-accident-when-the-body.mdx"
+    },
+    {
+     "title": "The person who washes the dead is allowed to tell people about the good signs but should not disclose the bad ones",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      123,
+      123
+     ],
+     "path": "004-chapter-on-funerals/036-the-person-who-washes-the-dead-is-allowed-to-tell-people-abo.mdx"
+    },
+    {
+     "title": "Examining the authenticity of the following report: \"Whoever washes a Muslim and conceals his defects...\"",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      124,
+      124
+     ],
+     "path": "004-chapter-on-funerals/037-examining-the-authenticity-of-the-following-report-whoever-w.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Shroud",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    125,
+    125
+   ],
+   "path": "005-shroud/index.mdx",
+   "children": [
+    {
+     "title": "Ways of shrouding the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      125,
+      127
+     ],
+     "path": "005-shroud/001-ways-of-shrouding-the-dead.mdx"
+    },
+    {
+     "title": "Way of shrouding Muhrim woman",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      128,
+      128
+     ],
+     "path": "005-shroud/002-way-of-shrouding-muhrim-woman.mdx"
+    },
+    {
+     "title": "Knots of the shroud",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      128,
+      128
+     ],
+     "path": "005-shroud/003-knots-of-the-shroud.mdx"
+    },
+    {
+     "title": "Ruling on wrapping the dead who has wounds in a plastic bag",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      128,
+      129
+     ],
+     "path": "005-shroud/004-ruling-on-wrapping-the-dead-who-has-wounds-in-a-plastic-bag.mdx"
+    },
+    {
+     "title": "Should a shroud be changed or washed if blood leaks from the deceased body after being shrouded",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      129,
+      129
+     ],
+     "path": "005-shroud/005-should-a-shroud-be-changed-or-washed-if-blood-leaks-from-the.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Offering Salah (prayer) over the deceased",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    130,
+    130
+   ],
+   "path": "006-offering-salah-prayer-over-the-deceased/index.mdx",
+   "children": [
+    {
+     "title": "Offering funeral prayer is prescribed for men and women",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      130,
+      135
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/001-offering-funeral-prayer-is-prescribed-for-men-and-women.mdx"
+    },
+    {
+     "title": "The degree of authenticity of the following Hadith: Women have no share in the funeral",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      135,
+      136
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/002-the-degree-of-authenticity-of-the-following-hadith-women-hav.mdx"
+    },
+    {
+     "title": "One receives a Qirat of reward for every funeral",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      136,
+      137
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/003-one-receives-a-qirat-of-reward-for-every-funeral.mdx"
+    },
+    {
+     "title": "The Imam of the Masjid has a greater right to lead the Funeral Prayer than the guardian of the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      137,
+      137
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/004-the-imam-of-the-masjid-has-a-greater-right-to-lead-the-funer.mdx"
+    },
+    {
+     "title": "The ruling on traveling to offer Funeral Prayer for the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      138,
+      138
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/005-the-ruling-on-traveling-to-offer-funeral-prayer-for-the-dece.mdx"
+    },
+    {
+     "title": "The preference of having a larger congregation to perform the Funeral Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      138,
+      138
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/006-the-preference-of-having-a-larger-congregation-to-perform-th.mdx"
+    },
+    {
+     "title": "The ruling on having many rows in the Funeral Prayer even if they are incomplete",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      139,
+      139
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/007-the-ruling-on-having-many-rows-in-the-funeral-prayer-even-if.mdx"
+    },
+    {
+     "title": "The position of the Imam during Funeral Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      139,
+      140
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/008-the-position-of-the-imam-during-funeral-prayer.mdx"
+    },
+    {
+     "title": "The manner of performing the funeral prayer for the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      140,
+      142
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/009-the-manner-of-performing-the-funeral-prayer-for-the-deceased.mdx"
+    },
+    {
+     "title": "Ruling on reciting Al-Fatihah (the opening chapter of the Glorious Qur'an, Surah number I) in the Funeral Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      143,
+      143
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/010-ruling-on-reciting-al-fatihah-the-opening-chapter-of-the-glo.mdx"
+    },
+    {
+     "title": "Ruling on reciting Al-Fatihah (the opening chapter of the Glorious Qur'an, Surah number I) out loud sometimes in the Funeral Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      143,
+      144
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/011-ruling-on-reciting-al-fatihah-the-opening-chapter-of-the-glo.mdx"
+    },
+    {
+     "title": "The ruling on reciting a Surah after Al-Fatihah (the opening chapter of the Glorious Qur'an, Surah number I) in the Funeral Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      144,
+      144
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/012-the-ruling-on-reciting-a-surah-after-al-fatihah-the-opening.mdx"
+    },
+    {
+     "title": "The ruling on invoking peace and blessings on the Prophet (peace be upon him) during the Funeral Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      144,
+      144
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/013-the-ruling-on-invoking-peace-and-blessings-on-the-prophet-pe.mdx"
+    },
+    {
+     "title": "The formula of Du\\`a' for the deceased during the Funeral Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      145,
+      146
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/014-the-formula-of-du-a-for-the-deceased-during-the-funeral-pray.mdx"
+    },
+    {
+     "title": "The way of supplicating during Funeral Prayer for a deceased person whose gender is unknown",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      146,
+      146
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/015-the-way-of-supplicating-during-funeral-prayer-for-a-deceased.mdx"
+    },
+    {
+     "title": "Du\\`a' made during the Funeral Prayer for a child",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      146,
+      147
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/016-du-a-made-during-the-funeral-prayer-for-a-child.mdx"
+    },
+    {
+     "title": "Nothing is authentically reported regarding reciting anything after the fourth Takbirah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      147,
+      147
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/017-nothing-is-authentically-reported-regarding-reciting-anythin.mdx"
+    },
+    {
+     "title": "Ruling on exceeding the four Takbirs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      147,
+      148
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/018-ruling-on-exceeding-the-four-takbirs.mdx"
+    },
+    {
+     "title": "Ruling on raising the hands on pronouncing Takbir in the Funeral Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      148,
+      148
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/019-ruling-on-raising-the-hands-on-pronouncing-takbir-in-the-fun.mdx"
+    },
+    {
+     "title": "It is an act of the Sunnah for the person who misses some of Takbir during the Funeral Prayer to make up for them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      148,
+      150
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/020-it-is-an-act-of-the-sunnah-for-the-person-who-misses-some-of.mdx"
+    },
+    {
+     "title": "Worshippers who join the Imam while offering the Funeral Prayer thinking it is an obligatory Salah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      150,
+      151
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/021-worshippers-who-join-the-imam-while-offering-the-funeral-pra.mdx"
+    },
+    {
+     "title": "The priority of the Funeral Prayer over the obligatory Salah in this case",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      151,
+      151
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/022-the-priority-of-the-funeral-prayer-over-the-obligatory-salah.mdx"
+    },
+    {
+     "title": "What should a person do when he offers the obligatory Salah in a Masjid and offers Funeral Prayer in another Masjid?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      152,
+      153
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/023-what-should-a-person-do-when-he-offers-the-obligatory-salah.mdx"
+    },
+    {
+     "title": "The ruling on offering the Funeral Prayer after the burial",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      153,
+      153
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/024-the-ruling-on-offering-the-funeral-prayer-after-the-burial.mdx"
+    },
+    {
+     "title": "The time limit for offering the Funeral Prayer on the deceased person after burial",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      154,
+      154
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/025-the-time-limit-for-offering-the-funeral-prayer-on-the-deceas.mdx"
+    },
+    {
+     "title": "Ruling on offering the Funeral Prayer over a deceased person more than once",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      154,
+      156
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/026-ruling-on-offering-the-funeral-prayer-over-a-deceased-person.mdx"
+    },
+    {
+     "title": "Ruling on offering Salah by graves at the forbidden time",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      156,
+      157
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/027-ruling-on-offering-salah-by-graves-at-the-forbidden-time.mdx"
+    },
+    {
+     "title": "Ruling on offering Funeral Prayer at the place where the body is washed",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      157,
+      157
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/028-ruling-on-offering-funeral-prayer-at-the-place-where-the-bod.mdx"
+    },
+    {
+     "title": "Ruling on offering Salat-ul-Gha'ib (Funeral Prayer in absentia)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      158,
+      160
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/029-ruling-on-offering-salat-ul-ghaib-funeral-prayer-in-absentia.mdx"
+    },
+    {
+     "title": "How to offer Salat-ul-Gha'ib",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      160,
+      160
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/030-how-to-offer-salat-ul-ghaib.mdx"
+    },
+    {
+     "title": "Ruling on Offering Funeral Prayer over a hypocrite",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      160,
+      161
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/031-ruling-on-offering-funeral-prayer-over-a-hypocrite.mdx"
+    },
+    {
+     "title": "Funeral Prayer offered for those practicing Bid\\`ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      161,
+      161
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/032-funeral-prayer-offered-for-those-practicing-bid-ah.mdx"
+    },
+    {
+     "title": "The ruling on offering Funeral Prayers on a person who committed suicide",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      162,
+      162
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/033-the-ruling-on-offering-funeral-prayers-on-a-person-who-commi.mdx"
+    },
+    {
+     "title": "Impermissibility of offering Funeral Prayers for martyrs who died in battle",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      162,
+      163
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/034-impermissibility-of-offering-funeral-prayers-for-martyrs-who.mdx"
+    },
+    {
+     "title": "Avoiding offering Funeral Prayer on the debtor is an abrogated ruling",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      163,
+      164
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/035-avoiding-offering-funeral-prayer-on-the-debtor-is-an-abrogat.mdx"
+    },
+    {
+     "title": "The ruling on offering the Funeral Prayer for a fetus",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      164,
+      164
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/036-the-ruling-on-offering-the-funeral-prayer-for-a-fetus.mdx"
+    },
+    {
+     "title": "Offering the Funeral Prayer in a Musalla or in a Masjid",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      164,
+      165
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/037-offering-the-funeral-prayer-in-a-musalla-or-in-a-masjid.mdx"
+    },
+    {
+     "title": "The ruling on putting the deceased person in a room till the Funeral Prayer is offered on him",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      165,
+      165
+     ],
+     "path": "006-offering-salah-prayer-over-the-deceased/038-the-ruling-on-putting-the-deceased-person-in-a-room-till-the.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Carrying the deceased and burying him",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    166,
+    166
+   ],
+   "path": "007-carrying-the-deceased-and-burying-him/index.mdx",
+   "children": [
+    {
+     "title": "The ruling on burying Baha'ys in Muslim cemeteries",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      166,
+      171
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/001-the-ruling-on-burying-bahays-in-muslim-cemeteries.mdx"
+    },
+    {
+     "title": "Ruling on burying amputated limbs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      172,
+      172
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/002-ruling-on-burying-amputated-limbs.mdx"
+    },
+    {
+     "title": "A word concerning following the funeral procession",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      173,
+      176
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/003-a-word-concerning-following-the-funeral-procession.mdx"
+    },
+    {
+     "title": "Accompanying the deceased to the grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      177,
+      177
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/004-accompanying-the-deceased-to-the-grave.mdx"
+    },
+    {
+     "title": "Sunnah of attending the funeral is not to sit until the deceased is put underground",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      177,
+      178
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/005-sunnah-of-attending-the-funeral-is-not-to-sit-until-the-dece.mdx"
+    },
+    {
+     "title": "Meaning of the Hadith of Um \\`Atiyyah: We were forbidden to follow the funeral procession",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      178,
+      179
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/006-meaning-of-the-hadith-of-um-atiyyah-we-were-forbidden-to-fol.mdx"
+    },
+    {
+     "title": "Obtaining the reward of two Qirats for those who follow the funeral procession and offer Salah for it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      179,
+      180
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/007-obtaining-the-reward-of-two-qirats-for-those-who-follow-the.mdx"
+    },
+    {
+     "title": "The Sunnah is to hasten with a funeral",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      180,
+      180
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/008-the-sunnah-is-to-hasten-with-a-funeral.mdx"
+    },
+    {
+     "title": "How can we reconcile between the Hadith on forbidding offering Funeral Prayer and burial during the three hours and the Hadith on the haste in burial?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      181,
+      182
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/009-how-can-we-reconcile-between-the-hadith-on-forbidding-offeri.mdx"
+    },
+    {
+     "title": "What is meant by hastening in the funeral",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      182,
+      182
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/010-what-is-meant-by-hastening-in-the-funeral.mdx"
+    },
+    {
+     "title": "Ruling on delaying the funeral while the body is in the morgue refrigerator for several months",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      183,
+      183
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/011-ruling-on-delaying-the-funeral-while-the-body-is-in-the-morg.mdx"
+    },
+    {
+     "title": "Warning against the Bida\\` observed in funerals",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      184,
+      186
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/012-warning-against-the-bida-observed-in-funerals.mdx"
+    },
+    {
+     "title": "Inscribing the word of Tawhid on graves is impermissible",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      186,
+      186
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/013-inscribing-the-word-of-tawhid-on-graves-is-impermissible.mdx"
+    },
+    {
+     "title": "Ruling on entering with the Funeral from Al-Rahmah gate in Al-Masjid Al-Nabawy",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      187,
+      187
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/014-ruling-on-entering-with-the-funeral-from-al-rahmah-gate-in-a.mdx"
+    },
+    {
+     "title": "Standing for the Funeral is an act of the Sunnah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      187,
+      188
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/015-standing-for-the-funeral-is-an-act-of-the-sunnah.mdx"
+    },
+    {
+     "title": "The ruling on standing up when seeing the funeral procession of a non-Muslim",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      188,
+      188
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/016-the-ruling-on-standing-up-when-seeing-the-funeral-procession.mdx"
+    },
+    {
+     "title": "The depth of the grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      189,
+      189
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/017-the-depth-of-the-grave.mdx"
+    },
+    {
+     "title": "A Lahd is better than a Shaq",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      189,
+      189
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/018-a-lahd-is-better-than-a-shaq.mdx"
+    },
+    {
+     "title": "The manner of placing a deceased person in the grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      189,
+      190
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/019-the-manner-of-placing-a-deceased-person-in-the-grave.mdx"
+    },
+    {
+     "title": "The Manner of burial in the mountainous land",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      190,
+      190
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/020-the-manner-of-burial-in-the-mountainous-land.mdx"
+    },
+    {
+     "title": "Using rocks, boards or wood if there is no adobe",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      190,
+      191
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/021-using-rocks-boards-or-wood-if-there-is-no-adobe.mdx"
+    },
+    {
+     "title": "The ruling on covering the grave of a woman after burial",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      191,
+      191
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/022-the-ruling-on-covering-the-grave-of-a-woman-after-burial.mdx"
+    },
+    {
+     "title": "Placing a woman in the grave is not restricted to Mahrams",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      191,
+      192
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/023-placing-a-woman-in-the-grave-is-not-restricted-to-mahrams.mdx"
+    },
+    {
+     "title": "The ruling on moving the dead person in the grave towards the Qiblah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      192,
+      193
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/024-the-ruling-on-moving-the-dead-person-in-the-grave-towards-th.mdx"
+    },
+    {
+     "title": "Ruling on uncovering the face of the dead when they are placed in the grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      193,
+      195
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/025-ruling-on-uncovering-the-face-of-the-dead-when-they-are-plac.mdx"
+    },
+    {
+     "title": "Ruling on untying knots in the grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      195,
+      195
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/026-ruling-on-untying-knots-in-the-grave.mdx"
+    },
+    {
+     "title": "Ruling on pronouncing Adhan and Iqamah inside the grave when burying the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      195,
+      196
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/027-ruling-on-pronouncing-adhan-and-iqamah-inside-the-grave-when.mdx"
+    },
+    {
+     "title": "What is to be said while burying the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      196,
+      197
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/028-what-is-to-be-said-while-burying-the-dead.mdx"
+    },
+    {
+     "title": "Reciting the Qur'an over the dust of grave and then throwing it on the shroud of the deceased is an abhorred Bid\\`ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      197,
+      197
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/029-reciting-the-quran-over-the-dust-of-grave-and-then-throwing.mdx"
+    },
+    {
+     "title": "Ruling on putting pebbles on the grave and spraying it with water",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      198,
+      198
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/030-ruling-on-putting-pebbles-on-the-grave-and-spraying-it-with.mdx"
+    },
+    {
+     "title": "Ruling on moving a gravestone from an old grave to a new one",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      198,
+      199
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/031-ruling-on-moving-a-gravestone-from-an-old-grave-to-a-new-one.mdx"
+    },
+    {
+     "title": "Ruling on putting one pillar on a woman’s grave and two on a man’s grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      199,
+      199
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/032-ruling-on-putting-one-pillar-on-a-womans-grave-and-two-on-a.mdx"
+    },
+    {
+     "title": "Ruling on marking graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      199,
+      200
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/033-ruling-on-marking-graves.mdx"
+    },
+    {
+     "title": "The ruling on numbering graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      200,
+      200
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/034-the-ruling-on-numbering-graves.mdx"
+    },
+    {
+     "title": "It is unlawful to put palm-leaves or fresh cactus on the grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      201,
+      202
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/035-it-is-unlawful-to-put-palm-leaves-or-fresh-cactus-on-the-gra.mdx"
+    },
+    {
+     "title": "Some Bid\\`ahs of burying the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      202,
+      203
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/036-some-bid-ahs-of-burying-the-dead.mdx"
+    },
+    {
+     "title": "a tree growing on a grave is not evidence of the righteousness of the occupant",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      204,
+      204
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/037-a-tree-growing-on-a-grave-is-not-evidence-of-the-righteousne.mdx"
+    },
+    {
+     "title": "Ruling on supplicating to Allah for the dead after burying them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      204,
+      205
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/038-ruling-on-supplicating-to-allah-for-the-dead-after-burying-t.mdx"
+    },
+    {
+     "title": "Supplication of steadfastness for the deceased is to be offered after finishing the burial",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      206,
+      206
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/039-supplication-of-steadfastness-for-the-deceased-is-to-be-offe.mdx"
+    },
+    {
+     "title": "Making Talqin after the burial is Bida\\`ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      206,
+      206
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/040-making-talqin-after-the-burial-is-bida-ah.mdx"
+    },
+    {
+     "title": "A suspicion concerning Talqin after burial and the answer to it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      207,
+      207
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/041-a-suspicion-concerning-talqin-after-burial-and-the-answer-to.mdx"
+    },
+    {
+     "title": "The ruling on giving Sadaqah on behalf of a deceased person during the burial",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      207,
+      208
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/042-the-ruling-on-giving-sadaqah-on-behalf-of-a-deceased-person.mdx"
+    },
+    {
+     "title": "It is better to raise graves above the surface of the earth by approximately one span",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      208,
+      209
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/043-it-is-better-to-raise-graves-above-the-surface-of-the-earth.mdx"
+    },
+    {
+     "title": "The ruling on preaching at the graveside",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      209,
+      210
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/044-the-ruling-on-preaching-at-the-graveside.mdx"
+    },
+    {
+     "title": "There is nothing harm in bringing cool water for people to drink at the grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      210,
+      211
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/045-there-is-nothing-harm-in-bringing-cool-water-for-people-to-d.mdx"
+    },
+    {
+     "title": "The best of deceased people (entombed together) should be placed in the front towards the Qiblah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      212,
+      212
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/046-the-best-of-deceased-people-entombed-together-should-be-plac.mdx"
+    },
+    {
+     "title": "The ruling on burying a dead man and a dead woman together in one grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      212,
+      212
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/047-the-ruling-on-burying-a-dead-man-and-a-dead-woman-together-i.mdx"
+    },
+    {
+     "title": "The ruling on specifying some parts of the graveyard for dead women",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      212,
+      213
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/048-the-ruling-on-specifying-some-parts-of-the-graveyard-for-dea.mdx"
+    },
+    {
+     "title": "It is permissible to bury the dead at night",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      213,
+      214
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/049-it-is-permissible-to-bury-the-dead-at-night.mdx"
+    },
+    {
+     "title": "The times at which burial of the dead is forbidden",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      214,
+      215
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/050-the-times-at-which-burial-of-the-dead-is-forbidden.mdx"
+    },
+    {
+     "title": "There is no difference between burial of the dead in Makkah or in any other place",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      215,
+      216
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/051-there-is-no-difference-between-burial-of-the-dead-in-makkah.mdx"
+    },
+    {
+     "title": "Burying a person in a Muslim country where he dies is an act of Sunnah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      217,
+      218
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/052-burying-a-person-in-a-muslim-country-where-he-dies-is-an-act.mdx"
+    },
+    {
+     "title": "The dead body of a non-Muslim should not be buried in the Arabian Peninsula, but rather it should be moved to another land",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      218,
+      219
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/053-the-dead-body-of-a-non-muslim-should-not-be-buried-in-the-ar.mdx"
+    },
+    {
+     "title": "The ruling on executing the will of a deceased person that he be buried in a town other than the one where he dies",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      219,
+      220
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/054-the-ruling-on-executing-the-will-of-a-deceased-person-that-h.mdx"
+    },
+    {
+     "title": "ruling on building over graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      220,
+      222
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/055-ruling-on-building-over-graves.mdx"
+    },
+    {
+     "title": "The legal way of restoring a grave when it is ruined",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      223,
+      225
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/056-the-legal-way-of-restoring-a-grave-when-it-is-ruined.mdx"
+    },
+    {
+     "title": "It is not permissible to bury the dead in a Masjids (mosques)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      226,
+      228
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/057-it-is-not-permissible-to-bury-the-dead-in-a-masjids-mosques.mdx"
+    },
+    {
+     "title": "Burying the dead in Masjids is a means to polytheism",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      229,
+      231
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/058-burying-the-dead-in-masjids-is-a-means-to-polytheism.mdx"
+    },
+    {
+     "title": "The ruling on building Masjids near graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      232,
+      232
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/059-the-ruling-on-building-masjids-near-graves.mdx"
+    },
+    {
+     "title": "The ruling on offering Salah in Masjids that contain graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      233,
+      233
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/060-the-ruling-on-offering-salah-in-masjids-that-contain-graves.mdx"
+    },
+    {
+     "title": "The ruling on offering Salah in Masjids which contain graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      233,
+      236
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/061-the-ruling-on-offering-salah-in-masjids-which-contain-graves.mdx"
+    },
+    {
+     "title": "Prayer in a Masjid that includes one grave is equal to prayer in another that includes two or more graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      236,
+      238
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/062-prayer-in-a-masjid-that-includes-one-grave-is-equal-to-praye.mdx"
+    },
+    {
+     "title": "It is impermissible to offer Salah in a Masjid that contains a grave even if it be the only Masjid in town",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      239,
+      239
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/063-it-is-impermissible-to-offer-salah-in-a-masjid-that-contains.mdx"
+    },
+    {
+     "title": "The Prophet (peace be upon him) and his two Companions were not buried in the house of \\`Aisha",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      240,
+      242
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/064-the-prophet-peace-be-upon-him-and-his-two-companions-were-no.mdx"
+    },
+    {
+     "title": "A reply to the suspicion raised by those who permit Salah in Masjids containing graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      242,
+      242
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/065-a-reply-to-the-suspicion-raised-by-those-who-permit-salah-in.mdx"
+    },
+    {
+     "title": "Ruling on turning a Musalla into a graveyard",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      243,
+      243
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/066-ruling-on-turning-a-musalla-into-a-graveyard.mdx"
+    },
+    {
+     "title": "Ruling on inscribing on graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      243,
+      244
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/067-ruling-on-inscribing-on-graves.mdx"
+    },
+    {
+     "title": "Ruling on writing the Du‘a’ of entering graveyards on the gate",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      244,
+      244
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/068-ruling-on-writing-the-du-a-of-entering-graveyards-on-the-gat.mdx"
+    },
+    {
+     "title": "The ruling on lighting up the graves and the roads between them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      244,
+      245
+     ],
+     "path": "007-carrying-the-deceased-and-burying-him/069-the-ruling-on-lighting-up-the-graves-and-the-roads-between-t.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Dedicating good deeds to the deceased",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    246,
+    246
+   ],
+   "path": "008-dedicating-good-deeds-to-the-deceased/index.mdx",
+   "children": [
+    {
+     "title": "The deeds permissible and impermissible to be dedicated to the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      246,
+      251
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/001-the-deeds-permissible-and-impermissible-to-be-dedicated-to-t.mdx"
+    },
+    {
+     "title": "The evidence on specifying certain deeds, to the exclusion of others, for the benefit of the deceased person",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      251,
+      251
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/002-the-evidence-on-specifying-certain-deeds-to-the-exclusion-of.mdx"
+    },
+    {
+     "title": "The ruling on giving out charity and performing Hajj on behalf of a person who was used to slaughtering animals for other than Allah (Exalted be He)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      252,
+      253
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/003-the-ruling-on-giving-out-charity-and-performing-hajj-on-beha.mdx"
+    },
+    {
+     "title": "Parents' dinner",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      253,
+      254
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/004-parents-dinner.mdx"
+    },
+    {
+     "title": "Determining a fixed time to feed the poor on behalf of the dead is an abhorred Bid\\`ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      254,
+      255
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/005-determining-a-fixed-time-to-feed-the-poor-on-behalf-of-the-d.mdx"
+    },
+    {
+     "title": "Slaughtering for one's father and grandfather every year",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      255,
+      257
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/006-slaughtering-for-ones-father-and-grandfather-every-year.mdx"
+    },
+    {
+     "title": "Dedicating the reward of Tawaf to others is impermissible",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      258,
+      258
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/007-dedicating-the-reward-of-tawaf-to-others-is-impermissible.mdx"
+    },
+    {
+     "title": "Ruling on performing Tawaf and reciting the whole Qur'an on behalf of the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      258,
+      259
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/008-ruling-on-performing-tawaf-and-reciting-the-whole-quran-on-b.mdx"
+    },
+    {
+     "title": "Salah or recitation of the Qur'an may not be dedicated to anyone",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      259,
+      259
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/009-salah-or-recitation-of-the-quran-may-not-be-dedicated-to-any.mdx"
+    },
+    {
+     "title": "Ruling on offering Salah on behalf of dead parents",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      260,
+      260
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/010-ruling-on-offering-salah-on-behalf-of-dead-parents.mdx"
+    },
+    {
+     "title": "Dedicating the reward of reciting the Qur’an to others",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      261,
+      263
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/011-dedicating-the-reward-of-reciting-the-quran-to-others.mdx"
+    },
+    {
+     "title": "Ruling on charging a fee for reciting Qur'an over the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      263,
+      265
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/012-ruling-on-charging-a-fee-for-reciting-quran-over-the-dead.mdx"
+    },
+    {
+     "title": "Ruling on dedicating the reward of doing good deeds to the living or the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      266,
+      269
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/013-ruling-on-dedicating-the-reward-of-doing-good-deeds-to-the-l.mdx"
+    },
+    {
+     "title": "Ruling on reciting Qur'an on behalf of a deceased at their house",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      269,
+      270
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/014-ruling-on-reciting-quran-on-behalf-of-a-deceased-at-their-ho.mdx"
+    },
+    {
+     "title": "Bringing famous Qur'an reciters to recite for the deceased is a Bid\\`ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      271,
+      273
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/015-bringing-famous-quran-reciters-to-recite-for-the-deceased-is.mdx"
+    },
+    {
+     "title": "Ruling on reciting Al-Fatihah in behalf of a deceased and slaughtering cattle for them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      273,
+      276
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/016-ruling-on-reciting-al-fatihah-in-behalf-of-a-deceased-and-sl.mdx"
+    },
+    {
+     "title": "There is no evidence on the desirability of reciting Qur'an on behalf of the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      276,
+      277
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/017-there-is-no-evidence-on-the-desirability-of-reciting-quran-o.mdx"
+    },
+    {
+     "title": "Ruling on dedicating the reward of reciting the Qur’an to the soul of the Messenger (peace be upon him)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      278,
+      279
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/018-ruling-on-dedicating-the-reward-of-reciting-the-quran-to-the.mdx"
+    },
+    {
+     "title": "Ruling on reciting al-Fatihah (Opening of the Book) for all the dead and the living after performing Salah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      279,
+      280
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/019-ruling-on-reciting-al-fatihah-opening-of-the-book-for-all-th.mdx"
+    },
+    {
+     "title": "The Ruling on making up missed Prayers on behalf of the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      280,
+      281
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/020-the-ruling-on-making-up-missed-prayers-on-behalf-of-the-dece.mdx"
+    },
+    {
+     "title": "The deceased person takes the advantage of the Mushaf if he makes it Waqf",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      281,
+      282
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/021-the-deceased-person-takes-the-advantage-of-the-mushaf-if-he.mdx"
+    },
+    {
+     "title": "Visiting graves is of three kinds",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      283,
+      287
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/022-visiting-graves-is-of-three-kinds.mdx"
+    },
+    {
+     "title": "The ruling on Tawassul in the name of the dead and visiting graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      287,
+      290
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/023-the-ruling-on-tawassul-in-the-name-of-the-dead-and-visiting.mdx"
+    },
+    {
+     "title": "It is not permissible to seek Tabarruk from the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      291,
+      292
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/024-it-is-not-permissible-to-seek-tabarruk-from-the-dead.mdx"
+    },
+    {
+     "title": "The legal way of visiting graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      292,
+      295
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/025-the-legal-way-of-visiting-graves.mdx"
+    },
+    {
+     "title": "The so-called Hadith: \"Anyone who visits the members of my household after my death will receive the reward of performing Hajj seventy times\"",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      296,
+      298
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/026-the-so-called-hadith-anyone-who-visits-the-members-of-my-hou.mdx"
+    },
+    {
+     "title": "Ruling on visiting the grave of Al-Husayn (may Allah be pleased with him) and its exact location",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      298,
+      301
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/027-ruling-on-visiting-the-grave-of-al-husayn-may-allah-be-pleas.mdx"
+    },
+    {
+     "title": "Du\\`a' by the graves is impermissible",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      301,
+      302
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/028-du-a-by-the-graves-is-impermissible.mdx"
+    },
+    {
+     "title": "It is impermissible to seek help from the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      303,
+      305
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/029-it-is-impermissible-to-seek-help-from-the-dead.mdx"
+    },
+    {
+     "title": "Ruling on slaughtering animals by graves and calling the deceased persons therein",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      305,
+      308
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/030-ruling-on-slaughtering-animals-by-graves-and-calling-the-dec.mdx"
+    },
+    {
+     "title": "Benefit regarding visiting, building and plastering graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      308,
+      318
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/031-benefit-regarding-visiting-building-and-plastering-graves.mdx"
+    },
+    {
+     "title": "Ruling on staying by the grave reciting extolments and Adhkar for three days",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      318,
+      322
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/032-ruling-on-staying-by-the-grave-reciting-extolments-and-adhka.mdx"
+    },
+    {
+     "title": "Bid\\`ahs in visiting graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      322,
+      323
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/033-bid-ahs-in-visiting-graves.mdx"
+    },
+    {
+     "title": "Ruling on women visiting graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      323,
+      330
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/034-ruling-on-women-visiting-graves.mdx"
+    },
+    {
+     "title": "The answer to the question about the Hadith wherein the Prophet (peace be upon him) taught \\`Aisha the Du\\`a' (supplication) to be said when visiting graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      331,
+      331
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/035-the-answer-to-the-question-about-the-hadith-wherein-the-prop.mdx"
+    },
+    {
+     "title": "The answer to the question about the Hadith wherein the Prophet said: <Hadith>Fear Allah and be patient</Hadith>",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      331,
+      332
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/036-the-answer-to-the-question-about-the-hadith-wherein-the-prop.mdx"
+    },
+    {
+     "title": "Women should not greet the deceased even when passing by the fence of the graves or through them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      332,
+      332
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/037-women-should-not-greet-the-deceased-even-when-passing-by-the.mdx"
+    },
+    {
+     "title": "The ruling on women visiting the grave of the Prophet (peace be upon him)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      333,
+      333
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/038-the-ruling-on-women-visiting-the-grave-of-the-prophet-peace.mdx"
+    },
+    {
+     "title": "It is better for whoever passes by a graveyard wall to greet the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      333,
+      334
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/039-it-is-better-for-whoever-passes-by-a-graveyard-wall-to-greet.mdx"
+    },
+    {
+     "title": "It is sufficient to greet the dead once when first entering the graveyard",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      335,
+      335
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/040-it-is-sufficient-to-greet-the-dead-once-when-first-entering.mdx"
+    },
+    {
+     "title": "What is mentioned regarding whether the deceased knows his or her visitors",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      335,
+      336
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/041-what-is-mentioned-regarding-whether-the-deceased-knows-his-o.mdx"
+    },
+    {
+     "title": "The deceased’s knowledge of the acts of living beings",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      336,
+      336
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/042-the-deceaseds-knowledge-of-the-acts-of-living-beings.mdx"
+    },
+    {
+     "title": "Ruling on specifying Friday for visiting graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      336,
+      336
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/043-ruling-on-specifying-friday-for-visiting-graves.mdx"
+    },
+    {
+     "title": "Ruling on visiting the graves on the Two \\`Eids",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      337,
+      337
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/044-ruling-on-visiting-the-graves-on-the-two-eids.mdx"
+    },
+    {
+     "title": "Ruling on visiting the graves of Kafirs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      337,
+      337
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/045-ruling-on-visiting-the-graves-of-kafirs.mdx"
+    },
+    {
+     "title": "Ruling on raising the hands when making Du\\`a' to the dead at a grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      337,
+      338
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/046-ruling-on-raising-the-hands-when-making-du-a-to-the-dead-at.mdx"
+    },
+    {
+     "title": "Ruling on facing the grave when supplicating for the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      338,
+      338
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/047-ruling-on-facing-the-grave-when-supplicating-for-the-dead.mdx"
+    },
+    {
+     "title": "It is permissible to stand or sit down at the grave to supplicate to Allah for the deceased?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      339,
+      340
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/048-it-is-permissible-to-stand-or-sit-down-at-the-grave-to-suppl.mdx"
+    },
+    {
+     "title": "Ruling on congregational Du\\`a' when visiting graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      340,
+      340
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/049-ruling-on-congregational-du-a-when-visiting-graves.mdx"
+    },
+    {
+     "title": "Ruling on reciting Surah Al-Fatihah for the dead at their graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      340,
+      341
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/050-ruling-on-reciting-surah-al-fatihah-for-the-dead-at-their-gr.mdx"
+    },
+    {
+     "title": "Ruling on reciting Al-Fatihah over the graves of Awliya'",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      342,
+      347
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/051-ruling-on-reciting-al-fatihah-over-the-graves-of-awliya.mdx"
+    },
+    {
+     "title": "The degree of authenticity of stories circulated on the horrors of the grave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      347,
+      347
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/052-the-degree-of-authenticity-of-stories-circulated-on-the-horr.mdx"
+    },
+    {
+     "title": "Ruling on quoting as support stories on the horrors of the graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      347,
+      348
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/053-ruling-on-quoting-as-support-stories-on-the-horrors-of-the-g.mdx"
+    },
+    {
+     "title": "Ruling on accompanying some disobedient people while visiting the graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      348,
+      348
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/054-ruling-on-accompanying-some-disobedient-people-while-visitin.mdx"
+    },
+    {
+     "title": "Hearing a dead person regretting in his grave dues that have not been fulfilled",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      348,
+      349
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/055-hearing-a-dead-person-regretting-in-his-grave-dues-that-have.mdx"
+    },
+    {
+     "title": "Sanctity of the dead and graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      350,
+      354
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/056-sanctity-of-the-dead-and-graves.mdx"
+    },
+    {
+     "title": "It is impermissible to wear shoes and walk between graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      355,
+      355
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/057-it-is-impermissible-to-wear-shoes-and-walk-between-graves.mdx"
+    },
+    {
+     "title": "Ruling on living in a cemetery",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      356,
+      356
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/058-ruling-on-living-in-a-cemetery.mdx"
+    },
+    {
+     "title": "It is impermissible to park cars on the graves",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      356,
+      358
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/059-it-is-impermissible-to-park-cars-on-the-graves.mdx"
+    },
+    {
+     "title": "The grave can be dug up when necessary",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      358,
+      358
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/060-the-grave-can-be-dug-up-when-necessary.mdx"
+    },
+    {
+     "title": "Digging up a grave for a reason",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      359,
+      359
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/061-digging-up-a-grave-for-a-reason.mdx"
+    },
+    {
+     "title": "A grave existing in the mosque should be exhumed if it was built later",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      360,
+      361
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/062-a-grave-existing-in-the-mosque-should-be-exhumed-if-it-was-b.mdx"
+    },
+    {
+     "title": "Ruling on cutting down harmful trees away from graveyards",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      361,
+      362
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/063-ruling-on-cutting-down-harmful-trees-away-from-graveyards.mdx"
+    },
+    {
+     "title": "Ruling on moving the bones of the decomposed bodies",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      362,
+      362
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/064-ruling-on-moving-the-bones-of-the-decomposed-bodies.mdx"
+    },
+    {
+     "title": "Ruling on breaking the bones of the dead body of a Kafir",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      363,
+      363
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/065-ruling-on-breaking-the-bones-of-the-dead-body-of-a-kafir.mdx"
+    },
+    {
+     "title": "Breaking the bones of the dead does not necessitate Qisas",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      363,
+      363
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/066-breaking-the-bones-of-the-dead-does-not-necessitate-qisas.mdx"
+    },
+    {
+     "title": "Ruling on transplantation from clinically dead persons",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      363,
+      364
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/067-ruling-on-transplantation-from-clinically-dead-persons.mdx"
+    },
+    {
+     "title": "It is not permissible to execute a will to donate the organs of the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      364,
+      365
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/068-it-is-not-permissible-to-execute-a-will-to-donate-the-organs.mdx"
+    },
+    {
+     "title": "Ruling on buying cadavers for anatomy",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      365,
+      365
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/069-ruling-on-buying-cadavers-for-anatomy.mdx"
+    },
+    {
+     "title": "Ruling on dissecting a corpse for educational purposes",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      365,
+      366
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/070-ruling-on-dissecting-a-corpse-for-educational-purposes.mdx"
+    },
+    {
+     "title": "A clinically dead person is not judged dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      366,
+      367
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/071-a-clinically-dead-person-is-not-judged-dead.mdx"
+    },
+    {
+     "title": "Ruling on dissecting the dead body to examine the cause of the murder",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      367,
+      367
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/072-ruling-on-dissecting-the-dead-body-to-examine-the-cause-of-t.mdx"
+    },
+    {
+     "title": "Ruling on attending condolences gatherings",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      368,
+      371
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/073-ruling-on-attending-condolences-gatherings.mdx"
+    },
+    {
+     "title": "Ruling on going to offer condolences where there is a Bid\\`ah being practiced",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      371,
+      372
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/074-ruling-on-going-to-offer-condolences-where-there-is-a-bid-ah.mdx"
+    },
+    {
+     "title": "There is no harm in receiving people offering condolences",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      373,
+      373
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/075-there-is-no-harm-in-receiving-people-offering-condolences.mdx"
+    },
+    {
+     "title": "Ruling on gathering the bereaved family in one row so as to offer them condolences",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      373,
+      374
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/076-ruling-on-gathering-the-bereaved-family-in-one-row-so-as-to.mdx"
+    },
+    {
+     "title": "Ruling on kissing and hugging the bereaved",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      374,
+      374
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/077-ruling-on-kissing-and-hugging-the-bereaved.mdx"
+    },
+    {
+     "title": "condolence on the death of a sinner",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      374,
+      375
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/078-condolence-on-the-death-of-a-sinner.mdx"
+    },
+    {
+     "title": "Ruling on travelling to offer condolences",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      376,
+      378
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/079-ruling-on-travelling-to-offer-condolences.mdx"
+    },
+    {
+     "title": "The number of days for offering condolences is not limited",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      379,
+      380
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/080-the-number-of-days-for-offering-condolences-is-not-limited.mdx"
+    },
+    {
+     "title": "Lawful words for offering condolences",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      380,
+      381
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/081-lawful-words-for-offering-condolences.mdx"
+    },
+    {
+     "title": "Ruling on holding mourning ceremonies",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      381,
+      382
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/082-ruling-on-holding-mourning-ceremonies.mdx"
+    },
+    {
+     "title": "Ruling on a bereaved family sitting to receive condolences for three days",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      382,
+      382
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/083-ruling-on-a-bereaved-family-sitting-to-receive-condolences-f.mdx"
+    },
+    {
+     "title": "gathering in the house of the deceased to eat, drink, and recite Qur’an is Bid‘ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      383,
+      385
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/084-gathering-in-the-house-of-the-deceased-to-eat-drink-and-reci.mdx"
+    },
+    {
+     "title": "Ruling on holding a banquet for the people who gather to offer condolences",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      385,
+      386
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/085-ruling-on-holding-a-banquet-for-the-people-who-gather-to-off.mdx"
+    },
+    {
+     "title": "Preparing food for the bereaved family",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      386,
+      387
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/086-preparing-food-for-the-bereaved-family.mdx"
+    },
+    {
+     "title": "The deceased's family is not to make food for people",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      387,
+      387
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/087-the-deceaseds-family-is-not-to-make-food-for-people.mdx"
+    },
+    {
+     "title": "Ruling on the deceased family inviting others to eat from the food that is made for them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      387,
+      387
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/088-ruling-on-the-deceased-family-inviting-others-to-eat-from-th.mdx"
+    },
+    {
+     "title": "Ruling on sending animals for the deceased's family to slaughter",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      388,
+      388
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/089-ruling-on-sending-animals-for-the-deceaseds-family-to-slaugh.mdx"
+    },
+    {
+     "title": "Ruling on paying money to the deceased's family",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      389,
+      389
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/090-ruling-on-paying-money-to-the-deceaseds-family.mdx"
+    },
+    {
+     "title": "Ruling on holding banquets from the estate of the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      390,
+      390
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/091-ruling-on-holding-banquets-from-the-estate-of-the-deceased.mdx"
+    },
+    {
+     "title": "Ruling on celebrations held after a person's death",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      391,
+      392
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/092-ruling-on-celebrations-held-after-a-persons-death.mdx"
+    },
+    {
+     "title": "Ruling on extravagant funerals",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      392,
+      393
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/093-ruling-on-extravagant-funerals.mdx"
+    },
+    {
+     "title": "Marking the passage of forty days or a year after the death of a person is baseless in the purified Shari\\`ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      394,
+      395
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/094-marking-the-passage-of-forty-days-or-a-year-after-the-death.mdx"
+    },
+    {
+     "title": "Some acts of Bid\\`ah (rejected innovation in religion) when offering condolences",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      395,
+      397
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/095-some-acts-of-bid-ah-rejected-innovation-in-religion-when-off.mdx"
+    },
+    {
+     "title": "Celebrations held for the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      398,
+      398
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/096-celebrations-held-for-the-deceased.mdx"
+    },
+    {
+     "title": "The fortieth day commemoration is a Pharaonic custom",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      398,
+      400
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/097-the-fortieth-day-commemoration-is-a-pharaonic-custom.mdx"
+    },
+    {
+     "title": "A note on some funeral-related matters",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      401,
+      407
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/098-a-note-on-some-funeral-related-matters.mdx"
+    },
+    {
+     "title": "Ruling on publishing obituaries in newspapers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      408,
+      408
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/099-ruling-on-publishing-obituaries-in-newspapers.mdx"
+    },
+    {
+     "title": "Ruling on saying: \"Gone to the final abode\"",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      408,
+      409
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/100-ruling-on-saying-gone-to-the-final-abode.mdx"
+    },
+    {
+     "title": "Ruling on saying: \"O (you) the one in (complete) rest and satisfaction!\"",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      409,
+      409
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/101-ruling-on-saying-o-you-the-one-in-complete-rest-and-satisfac.mdx"
+    },
+    {
+     "title": "Ruling on the deceased's family asking people to absolve the dead of all blame or to forgive him",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      409,
+      409
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/102-ruling-on-the-deceaseds-family-asking-people-to-absolve-the.mdx"
+    },
+    {
+     "title": "Ruling on distributing papers indicating places of Funeral Prayer and offering condolences",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      410,
+      410
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/103-ruling-on-distributing-papers-indicating-places-of-funeral-p.mdx"
+    },
+    {
+     "title": "Ruling on poems that eulogize the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      410,
+      410
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/104-ruling-on-poems-that-eulogize-the-dead.mdx"
+    },
+    {
+     "title": "A letter of consolation",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      410,
+      412
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/105-a-letter-of-consolation.mdx"
+    },
+    {
+     "title": "Ruling on patience, gratitude, and contentment in affliction",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      413,
+      413
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/106-ruling-on-patience-gratitude-and-contentment-in-affliction.mdx"
+    },
+    {
+     "title": "Ruling on wailing over the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      413,
+      415
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/107-ruling-on-wailing-over-the-deceased.mdx"
+    },
+    {
+     "title": "Ruling on the one who made a will not to wail upon his death, but the mourners did",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      415,
+      416
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/108-ruling-on-the-one-who-made-a-will-not-to-wail-upon-his-death.mdx"
+    },
+    {
+     "title": "There is no harm in a person's eyes shedding tears and his heart feeling sad",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      416,
+      416
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/109-there-is-no-harm-in-a-persons-eyes-shedding-tears-and-his-he.mdx"
+    },
+    {
+     "title": "The deceased person receives torment for wailing",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      416,
+      416
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/110-the-deceased-person-receives-torment-for-wailing.mdx"
+    },
+    {
+     "title": "Reconciling the Hadith that states: <Hadith>The deceased is punished because of the lamentation of his family</Hadith> and Allah's Saying (Exalted be He): <Quran>and no bearer of burdens shall bear the burden of another.</Quran>",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      417,
+      419
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/111-reconciling-the-hadith-that-states-hadith-the-deceased-is-pu.mdx"
+    },
+    {
+     "title": "It is impermissible to refer to the deceased as \"the late forgiven or pardoned\"",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      420,
+      423
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/112-it-is-impermissible-to-refer-to-the-deceased-as-the-late-for.mdx"
+    },
+    {
+     "title": "Some of the Bid\\`ahs (rejected innovations in religion) of funerals",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      423,
+      424
+     ],
+     "path": "008-dedicating-good-deeds-to-the-deceased/113-some-of-the-bid-ahs-rejected-innovations-in-religion-of-fune.mdx"
+    }
+   ]
+  }
+ ]
+}

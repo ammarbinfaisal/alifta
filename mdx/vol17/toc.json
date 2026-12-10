@@ -1,0 +1,2792 @@
+{
+ "volume": 17,
+ "source_pdf": "en_17_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 394,
+ "sections": [
+  {
+   "title": "Volume 17: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    null,
+    null
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r.mdx"
+  },
+  {
+   "title": "Chapter on Miqats",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    1,
+    7
+   ],
+   "path": "002-chapter-on-miqats/index.mdx",
+   "children": [
+    {
+     "title": "1- Temporal and spatial Miqats of Hajj",
+     "level": 2,
+     "number": 1,
+     "book_pages": [
+      7,
+      8
+     ],
+     "path": "002-chapter-on-miqats/001-1-temporal-and-spatial-miqats-of-hajj.mdx"
+    },
+    {
+     "title": "The ruling on one who goes past the Miqat without intending Ihram",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      8,
+      12
+     ],
+     "path": "002-chapter-on-miqats/002-the-ruling-on-one-who-goes-past-the-miqat-without-intending.mdx"
+    },
+    {
+     "title": "The ruling on passing the Miqat more than once without assuming Ihram",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      12,
+      13
+     ],
+     "path": "002-chapter-on-miqats/003-the-ruling-on-passing-the-miqat-more-than-once-without-assum.mdx"
+    },
+    {
+     "title": "4- One who travels to Makkah for business or visiting their relatives is not required to assume Ihram",
+     "level": 2,
+     "number": 4,
+     "book_pages": [
+      13,
+      14
+     ],
+     "path": "002-chapter-on-miqats/004-4-one-who-travels-to-makkah-for-business-or-visiting-their-r.mdx"
+    },
+    {
+     "title": "Ruling on frequent traveling to Al-Ta'if and Jeddah for business without observing Ihram for those intending to offer Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      14,
+      15
+     ],
+     "path": "002-chapter-on-miqats/005-ruling-on-frequent-traveling-to-al-taif-and-jeddah-for-busin.mdx"
+    },
+    {
+     "title": "The ruling on the person who intends to perform \\`Umrah on behalf of his father and then performs his own \\`Umrah before reaching the Miqat",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      15,
+      17
+     ],
+     "path": "002-chapter-on-miqats/006-the-ruling-on-the-person-who-intends-to-perform-umrah-on-beh.mdx"
+    },
+    {
+     "title": "7- Assuming the state of Ihram for those who reside inside the Miqat",
+     "level": 2,
+     "number": 7,
+     "book_pages": [
+      17,
+      17
+     ],
+     "path": "002-chapter-on-miqats/007-7-assuming-the-state-of-ihram-for-those-who-reside-inside-th.mdx"
+    },
+    {
+     "title": "The ruling on someone who decides to perform Hajj or \\`Umrah after passing the Miqat",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      18,
+      20
+     ],
+     "path": "002-chapter-on-miqats/008-the-ruling-on-someone-who-decides-to-perform-hajj-or-umrah-a.mdx"
+    },
+    {
+     "title": "9- Ruling on assuming Ihram from the Sacred Masjid",
+     "level": 2,
+     "number": 9,
+     "book_pages": [
+      20,
+      20
+     ],
+     "path": "002-chapter-on-miqats/009-9-ruling-on-assuming-ihram-from-the-sacred-masjid.mdx"
+    },
+    {
+     "title": "10- The Prescribed Miqat for pilgrims of Africa",
+     "level": 2,
+     "number": 10,
+     "book_pages": [
+      21,
+      21
+     ],
+     "path": "002-chapter-on-miqats/010-10-the-prescribed-miqat-for-pilgrims-of-africa.mdx"
+    },
+    {
+     "title": "11- The mistake in making Jeddah a Miqat for pilgrims coming by air and sea",
+     "level": 2,
+     "number": 11,
+     "book_pages": [
+      23,
+      29
+     ],
+     "path": "002-chapter-on-miqats/011-11-the-mistake-in-making-jeddah-a-miqat-for-pilgrims-coming.mdx"
+    },
+    {
+     "title": "Refuting the claim that Jeddah is the prescribed Miqat for all pilgrims coming to Makkah for Hajj or \\`Umrah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      30,
+      33
+     ],
+     "path": "002-chapter-on-miqats/012-refuting-the-claim-that-jeddah-is-the-prescribed-miqat-for-a.mdx"
+    },
+    {
+     "title": "13- Jeddah is not a Miqat",
+     "level": 2,
+     "number": 13,
+     "book_pages": [
+      34,
+      35
+     ],
+     "path": "002-chapter-on-miqats/013-13-jeddah-is-not-a-miqat.mdx"
+    },
+    {
+     "title": "14- The prescribed Miqat for pilgrims coming from Sudan",
+     "level": 2,
+     "number": 14,
+     "book_pages": [
+      35,
+      35
+     ],
+     "path": "002-chapter-on-miqats/014-14-the-prescribed-miqat-for-pilgrims-coming-from-sudan.mdx"
+    },
+    {
+     "title": "15- The ruling on those who tell pilgrims to stay three days in Jeddah and then enter into the state of Ihram",
+     "level": 2,
+     "number": 15,
+     "book_pages": [
+      35,
+      36
+     ],
+     "path": "002-chapter-on-miqats/015-15-the-ruling-on-those-who-tell-pilgrims-to-stay-three-days.mdx"
+    },
+    {
+     "title": "16- A commentary on H.E. Shaykh \\`Abdullah Kanun about considering it permissible for the people of Morocco to postpone Ihram till Jeddah",
+     "level": 2,
+     "number": 16,
+     "book_pages": [
+      37,
+      39
+     ],
+     "path": "002-chapter-on-miqats/016-16-a-commentary-on-h-e-shaykh-abdullah-kanun-about-consideri.mdx"
+    },
+    {
+     "title": "The ruling on someone who goes past the Miqat due to forgetfulness",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      40,
+      40
+     ],
+     "path": "002-chapter-on-miqats/017-the-ruling-on-someone-who-goes-past-the-miqat-due-to-forgetf.mdx"
+    },
+    {
+     "title": "18- The ruling on chanting Talbiyah some time before reaching the Miqat as a precautionary measure",
+     "level": 2,
+     "number": 18,
+     "book_pages": [
+      40,
+      40
+     ],
+     "path": "002-chapter-on-miqats/018-18-the-ruling-on-chanting-talbiyah-some-time-before-reaching.mdx"
+    },
+    {
+     "title": "Whoever does pass not by Miqat and cannot recognize the parallel site of it should assume Ihram when he is at least 80 km from Makkah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      40,
+      42
+     ],
+     "path": "002-chapter-on-miqats/019-whoever-does-pass-not-by-miqat-and-cannot-recognize-the-para.mdx"
+    },
+    {
+     "title": "20- The ruling on someone who travels to Jeddah with the intention of performing \\`Umrah",
+     "level": 2,
+     "number": 20,
+     "book_pages": [
+      42,
+      44
+     ],
+     "path": "002-chapter-on-miqats/020-20-the-ruling-on-someone-who-travels-to-jeddah-with-the-inte.mdx"
+    },
+    {
+     "title": "21- Entering the state of Ihram on a plane",
+     "level": 2,
+     "number": 21,
+     "book_pages": [
+      44,
+      45
+     ],
+     "path": "002-chapter-on-miqats/021-21-entering-the-state-of-ihram-on-a-plane.mdx"
+    },
+    {
+     "title": "22- The report of His Eminence on the statement of the Council of the Islamic Fiqh Assembly on the person who entered the state of Ihram before reaching Al-Miqat as well as the person who was parallel to Al-Miqat without having the necessary things for Ihram",
+     "level": 2,
+     "number": 22,
+     "book_pages": [
+      46,
+      49
+     ],
+     "path": "002-chapter-on-miqats/022-22-the-report-of-his-eminence-on-the-statement-of-the-counci.mdx"
+    },
+    {
+     "title": "23- staying in Jeddah after entering the state of Ihram",
+     "level": 2,
+     "number": 23,
+     "book_pages": [
+      50,
+      50
+     ],
+     "path": "002-chapter-on-miqats/023-23-staying-in-jeddah-after-entering-the-state-of-ihram.mdx"
+    },
+    {
+     "title": "24- Ruling on intending Ihram from a close residence to the Miqat",
+     "level": 2,
+     "number": 24,
+     "book_pages": [
+      51,
+      52
+     ],
+     "path": "002-chapter-on-miqats/024-24-ruling-on-intending-ihram-from-a-close-residence-to-the-m.mdx"
+    },
+    {
+     "title": "25- The ruling on traveling for work and staying somewhere away from the Miqat while having the intention to perform Hajj when possible",
+     "level": 2,
+     "number": 25,
+     "book_pages": [
+      53,
+      53
+     ],
+     "path": "002-chapter-on-miqats/025-25-the-ruling-on-traveling-for-work-and-staying-somewhere-aw.mdx"
+    },
+    {
+     "title": "26- Ruling on a student who intends Hajj from a city outside the Miqat whose family lives in Jeddah",
+     "level": 2,
+     "number": 26,
+     "book_pages": [
+      54,
+      54
+     ],
+     "path": "002-chapter-on-miqats/026-26-ruling-on-a-student-who-intends-hajj-from-a-city-outside.mdx"
+    }
+   ]
+  },
+  {
+   "title": "The Book of Ihram",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    55,
+    55
+   ],
+   "path": "003-the-book-of-ihram/index.mdx",
+   "children": [
+    {
+     "title": "27- There is nothing wrong with washing the Ihram",
+     "level": 2,
+     "number": 27,
+     "book_pages": [
+      55,
+      57
+     ],
+     "path": "003-the-book-of-ihram/001-27-there-is-nothing-wrong-with-washing-the-ihram.mdx"
+    },
+    {
+     "title": "28- Blood-stained Ihram",
+     "level": 2,
+     "number": 28,
+     "book_pages": [
+      57,
+      58
+     ],
+     "path": "003-the-book-of-ihram/002-28-blood-stained-ihram.mdx"
+    },
+    {
+     "title": "29- Ruling on feeling that something comes out from you during Ihram",
+     "level": 2,
+     "number": 29,
+     "book_pages": [
+      58,
+      59
+     ],
+     "path": "003-the-book-of-ihram/003-29-ruling-on-feeling-that-something-comes-out-from-you-durin.mdx"
+    },
+    {
+     "title": "30- It is permissible for women to enter the state of Ihram in any clothing provided that Fitnah is unlikely",
+     "level": 2,
+     "number": 30,
+     "book_pages": [
+      59,
+      60
+     ],
+     "path": "003-the-book-of-ihram/004-30-it-is-permissible-for-women-to-enter-the-state-of-ihram-i.mdx"
+    },
+    {
+     "title": "31- The ruling on using tablets that prevent menstruation",
+     "level": 2,
+     "number": 31,
+     "book_pages": [
+      60,
+      61
+     ],
+     "path": "003-the-book-of-ihram/005-31-the-ruling-on-using-tablets-that-prevent-menstruation.mdx"
+    },
+    {
+     "title": "32- Ruling on entering the state of Ihram while menstruating or in postpartum period",
+     "level": 2,
+     "number": 32,
+     "book_pages": [
+      61,
+      66
+     ],
+     "path": "003-the-book-of-ihram/006-32-ruling-on-entering-the-state-of-ihram-while-menstruating.mdx"
+    },
+    {
+     "title": "33- Woman's Salah and Hajj in her postpartum period",
+     "level": 2,
+     "number": 33,
+     "book_pages": [
+      66,
+      66
+     ],
+     "path": "003-the-book-of-ihram/007-33-womans-salah-and-hajj-in-her-postpartum-period.mdx"
+    },
+    {
+     "title": "34- A menstruating woman or a woman who has just given birth reading books containing Du\\`a' while performing Hajj rituals",
+     "level": 2,
+     "number": 34,
+     "book_pages": [
+      66,
+      67
+     ],
+     "path": "003-the-book-of-ihram/008-34-a-menstruating-woman-or-a-woman-who-has-just-given-birth.mdx"
+    },
+    {
+     "title": "35- Offering two Rak\\`ahs before assuming the state of Ihram",
+     "level": 2,
+     "number": 35,
+     "book_pages": [
+      67,
+      68
+     ],
+     "path": "003-the-book-of-ihram/009-35-offering-two-rak-ahs-before-assuming-the-state-of-ihram.mdx"
+    },
+    {
+     "title": "36 - Scholars' disagreement regarding the desirability of the two Rak\\`ahs of Ihram",
+     "level": 2,
+     "number": 36,
+     "book_pages": [
+      68,
+      69
+     ],
+     "path": "003-the-book-of-ihram/010-36-scholars-disagreement-regarding-the-desirability-of-the-t.mdx"
+    },
+    {
+     "title": "37- The ruling on a menstruating woman offering the two Rak\\`ahs of Ihram or touching the Mus-haf",
+     "level": 2,
+     "number": 37,
+     "book_pages": [
+      69,
+      70
+     ],
+     "path": "003-the-book-of-ihram/011-37-the-ruling-on-a-menstruating-woman-offering-the-two-rak-a.mdx"
+    },
+    {
+     "title": "Intention is made in the heart",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      71,
+      72
+     ],
+     "path": "003-the-book-of-ihram/012-intention-is-made-in-the-heart.mdx"
+    },
+    {
+     "title": "39- Child's intention as a prerequisite for Hajj",
+     "level": 2,
+     "number": 39,
+     "book_pages": [
+      72,
+      73
+     ],
+     "path": "003-the-book-of-ihram/013-39-childs-intention-as-a-prerequisite-for-hajj.mdx"
+    },
+    {
+     "title": "40- Stipulating a condition on forming the intention for Ihram",
+     "level": 2,
+     "number": 40,
+     "book_pages": [
+      73,
+      74
+     ],
+     "path": "003-the-book-of-ihram/014-40-stipulating-a-condition-on-forming-the-intention-for-ihra.mdx"
+    },
+    {
+     "title": "41- Uttering the intention to perform Hajj or \\`Umrah out loud",
+     "level": 2,
+     "number": 41,
+     "book_pages": [
+      74,
+      75
+     ],
+     "path": "003-the-book-of-ihram/015-41-uttering-the-intention-to-perform-hajj-or-umrah-out-loud.mdx"
+    },
+    {
+     "title": "42- Talbiyah is a stressed Sunnah and nothing is required of a pilgrim who forgets it",
+     "level": 2,
+     "number": 42,
+     "book_pages": [
+      75,
+      76
+     ],
+     "path": "003-the-book-of-ihram/016-42-talbiyah-is-a-stressed-sunnah-and-nothing-is-required-of.mdx"
+    },
+    {
+     "title": "43 - Delaying Talbiyah until one ends Ihram",
+     "level": 2,
+     "number": 43,
+     "book_pages": [
+      76,
+      77
+     ],
+     "path": "003-the-book-of-ihram/017-43-delaying-talbiyah-until-one-ends-ihram.mdx"
+    },
+    {
+     "title": "44 - Talbiyah for Tamattu\\` while intending to make \\`Umrah only",
+     "level": 2,
+     "number": 44,
+     "book_pages": [
+      77,
+      78
+     ],
+     "path": "003-the-book-of-ihram/018-44-talbiyah-for-tamattu-while-intending-to-make-umrah-only.mdx"
+    },
+    {
+     "title": "45- Is it permissible for someone who intends to perform their own Hajj to change their intention into performing it on behalf of one of their relatives?",
+     "level": 2,
+     "number": 45,
+     "book_pages": [
+      78,
+      79
+     ],
+     "path": "003-the-book-of-ihram/019-45-is-it-permissible-for-someone-who-intends-to-perform-thei.mdx"
+    },
+    {
+     "title": "46- The ruling on forgetting the name of the person on whose behalf Hajj is performed",
+     "level": 2,
+     "number": 46,
+     "book_pages": [
+      79,
+      80
+     ],
+     "path": "003-the-book-of-ihram/020-46-the-ruling-on-forgetting-the-name-of-the-person-on-whose.mdx"
+    },
+    {
+     "title": "47- The ruling on a pilgrim who could not offer Hady because he lost his money",
+     "level": 2,
+     "number": 47,
+     "book_pages": [
+      81,
+      81
+     ],
+     "path": "003-the-book-of-ihram/021-47-the-ruling-on-a-pilgrim-who-could-not-offer-hady-because.mdx"
+    },
+    {
+     "title": "48- Changing from Ifrad Hajj to Qiran Hajj",
+     "level": 2,
+     "number": 48,
+     "book_pages": [
+      81,
+      83
+     ],
+     "path": "003-the-book-of-ihram/022-48-changing-from-ifrad-hajj-to-qiran-hajj.mdx"
+    },
+    {
+     "title": "49- Tamattu\\` Hajj is preferable for those who have no Hady with them",
+     "level": 2,
+     "number": 49,
+     "book_pages": [
+      83,
+      84
+     ],
+     "path": "003-the-book-of-ihram/023-49-tamattu-hajj-is-preferable-for-those-who-have-no-hady-wit.mdx"
+    },
+    {
+     "title": "50- The people of Makkah can perform Qiran Hajj or Tamauttu\\` Hajj",
+     "level": 2,
+     "number": 50,
+     "book_pages": [
+      84,
+      85
+     ],
+     "path": "003-the-book-of-ihram/024-50-the-people-of-makkah-can-perform-qiran-hajj-or-tamauttu-h.mdx"
+    },
+    {
+     "title": "51- It is incorrect to claim that Ifrad Hajj has been abrogated",
+     "level": 2,
+     "number": 51,
+     "book_pages": [
+      85,
+      86
+     ],
+     "path": "003-the-book-of-ihram/025-51-it-is-incorrect-to-claim-that-ifrad-hajj-has-been-abrogat.mdx"
+    },
+    {
+     "title": "52- Ruling on Tahalul",
+     "level": 2,
+     "number": 52,
+     "book_pages": [
+      86,
+      86
+     ],
+     "path": "003-the-book-of-ihram/026-52-ruling-on-tahalul.mdx"
+    },
+    {
+     "title": "53 - Directing Ihram of Ifrad Hajj for \\`Umrah",
+     "level": 2,
+     "number": 53,
+     "book_pages": [
+      86,
+      87
+     ],
+     "path": "003-the-book-of-ihram/027-53-directing-ihram-of-ifrad-hajj-for-umrah.mdx"
+    },
+    {
+     "title": "54- It is better for whoever comes without Hady to change Hajj to \\`Umrah",
+     "level": 2,
+     "number": 54,
+     "book_pages": [
+      87,
+      88
+     ],
+     "path": "003-the-book-of-ihram/028-54-it-is-better-for-whoever-comes-without-hady-to-change-haj.mdx"
+    },
+    {
+     "title": "55- Qiran Hajj can not be changed into Ifrad Hajj",
+     "level": 2,
+     "number": 55,
+     "book_pages": [
+      88,
+      89
+     ],
+     "path": "003-the-book-of-ihram/029-55-qiran-hajj-can-not-be-changed-into-ifrad-hajj.mdx"
+    },
+    {
+     "title": "56- The ruling on someone who intends to perform Tamattu\\` Hajj then changed their mind and intended to perform Ifrad Hajj",
+     "level": 2,
+     "number": 56,
+     "book_pages": [
+      89,
+      90
+     ],
+     "path": "003-the-book-of-ihram/030-56-the-ruling-on-someone-who-intends-to-perform-tamattu-hajj.mdx"
+    },
+    {
+     "title": "57- Pilgrims who make Tahalul from \\`Umrah after having intended to perform Qiran Hajj",
+     "level": 2,
+     "number": 57,
+     "book_pages": [
+      90,
+      91
+     ],
+     "path": "003-the-book-of-ihram/031-57-pilgrims-who-make-tahalul-from-umrah-after-having-intende.mdx"
+    },
+    {
+     "title": "58- Ihram for Tamattu\\` Hajj has a limited period",
+     "level": 2,
+     "number": 58,
+     "book_pages": [
+      91,
+      93
+     ],
+     "path": "003-the-book-of-ihram/032-58-ihram-for-tamattu-hajj-has-a-limited-period.mdx"
+    },
+    {
+     "title": "59- Pilgrims performing Tamattu\\` Hajj are required to offer Fidyah",
+     "level": 2,
+     "number": 59,
+     "book_pages": [
+      93,
+      94
+     ],
+     "path": "003-the-book-of-ihram/033-59-pilgrims-performing-tamattu-hajj-are-required-to-offer-fi.mdx"
+    },
+    {
+     "title": "60- Ruling on a person who performed \\`Umrah at the end of Shawwal then returned with the intention of performing Ifrad Hajj",
+     "level": 2,
+     "number": 60,
+     "book_pages": [
+      96,
+      96
+     ],
+     "path": "003-the-book-of-ihram/034-60-ruling-on-a-person-who-performed-umrah-at-the-end-of-shaw.mdx"
+    },
+    {
+     "title": "61- Ruling on Tamattu\\` Hajj of one who returns to their homeland",
+     "level": 2,
+     "number": 61,
+     "book_pages": [
+      96,
+      98
+     ],
+     "path": "003-the-book-of-ihram/035-61-ruling-on-tamattu-hajj-of-one-who-returns-to-their-homela.mdx"
+    },
+    {
+     "title": "62- A person who performs Tamattu\\` Hajj may go to Jeddah and the similar cities and remain in Tamattu\\` Hajj",
+     "level": 2,
+     "number": 62,
+     "book_pages": [
+      98,
+      104
+     ],
+     "path": "003-the-book-of-ihram/036-62-a-person-who-performs-tamattu-hajj-may-go-to-jeddah-and-t.mdx"
+    },
+    {
+     "title": "63-Traveling to Madinah does not remove the obligation of offering Hady from the pilgrim performing Tamattu\\` Hajj",
+     "level": 2,
+     "number": 63,
+     "book_pages": [
+      104,
+      106
+     ],
+     "path": "003-the-book-of-ihram/037-63-traveling-to-madinah-does-not-remove-the-obligation-of-of.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the Violations of Ihram",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    107,
+    107
+   ],
+   "path": "004-chapter-on-the-violations-of-ihram/index.mdx",
+   "children": [
+    {
+     "title": "64-Nine violations for a Muhrim to avoid",
+     "level": 2,
+     "number": 64,
+     "book_pages": [
+      107,
+      109
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/001-64-nine-violations-for-a-muhrim-to-avoid.mdx"
+    },
+    {
+     "title": "Ruling on knowingly removing hair after entering Ihram",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      109,
+      110
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/002-ruling-on-knowingly-removing-hair-after-entering-ihram.mdx"
+    },
+    {
+     "title": "Ruling on combing hair",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      110,
+      113
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/003-ruling-on-combing-hair.mdx"
+    },
+    {
+     "title": "67-Ruling on hair falling from the head of a Muhrim",
+     "level": 2,
+     "number": 67,
+     "book_pages": [
+      113,
+      113
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/004-67-ruling-on-hair-falling-from-the-head-of-a-muhrim.mdx"
+    },
+    {
+     "title": "68-Ruling on a Muhrim removing dry skin",
+     "level": 2,
+     "number": 68,
+     "book_pages": [
+      114,
+      114
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/005-68-ruling-on-a-muhrim-removing-dry-skin.mdx"
+    },
+    {
+     "title": "69. criteria for a man in Ihram to be covering his head",
+     "level": 2,
+     "number": 69,
+     "book_pages": [
+      115,
+      116
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/006-69-criteria-for-a-man-in-ihram-to-be-covering-his-head.mdx"
+    },
+    {
+     "title": "70. Ruling on a Muhrim wearing a mask",
+     "level": 2,
+     "number": 70,
+     "book_pages": [
+      117,
+      117
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/007-70-ruling-on-a-muhrim-wearing-a-mask.mdx"
+    },
+    {
+     "title": "71. determining the Makhit among the Muhrim clothes",
+     "level": 2,
+     "number": 71,
+     "book_pages": [
+      117,
+      119
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/008-71-determining-the-makhit-among-the-muhrim-clothes.mdx"
+    },
+    {
+     "title": "72. Permissibility of sewing the Ihram garment if it is torn",
+     "level": 2,
+     "number": 72,
+     "book_pages": [
+      119,
+      122
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/009-72-permissibility-of-sewing-the-ihram-garment-if-it-is-torn.mdx"
+    },
+    {
+     "title": "73. Ruling on staying at ‘Arafah wearing Makhit",
+     "level": 2,
+     "number": 73,
+     "book_pages": [
+      122,
+      123
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/010-73-ruling-on-staying-at-arafah-wearing-makhit.mdx"
+    },
+    {
+     "title": "74. Ruling on a man who traveled to carry out an urgent task and took off clothing for Ihram after he had assumed Ihram",
+     "level": 2,
+     "number": 74,
+     "book_pages": [
+      123,
+      124
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/011-74-ruling-on-a-man-who-traveled-to-carry-out-an-urgent-task.mdx"
+    },
+    {
+     "title": "75- There is no harm in wearing belts while in the state of Ihram",
+     "level": 2,
+     "number": 75,
+     "book_pages": [
+      124,
+      125
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/012-75-there-is-no-harm-in-wearing-belts-while-in-the-state-of-i.mdx"
+    },
+    {
+     "title": "76- The ruling on a Muhrim wearing a watch",
+     "level": 2,
+     "number": 76,
+     "book_pages": [
+      125,
+      125
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/013-76-the-ruling-on-a-muhrim-wearing-a-watch.mdx"
+    },
+    {
+     "title": "77- The ruling on applying perfumes to the clothing of a Muhrim",
+     "level": 2,
+     "number": 77,
+     "book_pages": [
+      125,
+      126
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/014-77-the-ruling-on-applying-perfumes-to-the-clothing-of-a-muhr.mdx"
+    },
+    {
+     "title": "78- The ruling on a Muhrim using soap",
+     "level": 2,
+     "number": 78,
+     "book_pages": [
+      126,
+      129
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/015-78-the-ruling-on-a-muhrim-using-soap.mdx"
+    },
+    {
+     "title": "79- The ruling on having sexual relations with one's spouse prior to first or minor Tahalul",
+     "level": 2,
+     "number": 79,
+     "book_pages": [
+      129,
+      129
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/016-79-the-ruling-on-having-sexual-relations-with-ones-spouse-pr.mdx"
+    },
+    {
+     "title": "80- The ruling on having sexual intercourse before Tawaf Al-Ifadah",
+     "level": 2,
+     "number": 80,
+     "book_pages": [
+      130,
+      138
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/017-80-the-ruling-on-having-sexual-intercourse-before-tawaf-al-i.mdx"
+    },
+    {
+     "title": "81- Ruling on Masturbating during Hajj",
+     "level": 2,
+     "number": 81,
+     "book_pages": [
+      138,
+      139
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/018-81-ruling-on-masturbating-during-hajj.mdx"
+    },
+    {
+     "title": "82- The ruling on women covering their faces and hands in Ihram",
+     "level": 2,
+     "number": 82,
+     "book_pages": [
+      140,
+      141
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/019-82-the-ruling-on-women-covering-their-faces-and-hands-in-ihr.mdx"
+    },
+    {
+     "title": "83- It is preferable for a woman in the state of Ihram to wear socks, but she is not permitted to wear gloves",
+     "level": 2,
+     "number": 83,
+     "book_pages": [
+      141,
+      143
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/020-83-it-is-preferable-for-a-woman-in-the-state-of-ihram-to-wea.mdx"
+    },
+    {
+     "title": "84-Debating and argumentation in Hajj create disputes and antagonism",
+     "level": 2,
+     "number": 84,
+     "book_pages": [
+      144,
+      147
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/021-84-debating-and-argumentation-in-hajj-create-disputes-and-an.mdx"
+    },
+    {
+     "title": "85- Guard your time against all that harms your religion and displeases your Lord",
+     "level": 2,
+     "number": 85,
+     "book_pages": [
+      148,
+      152
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/022-85-guard-your-time-against-all-that-harms-your-religion-and.mdx"
+    },
+    {
+     "title": "86- A pilgrim should avoid lying out on the streets",
+     "level": 2,
+     "number": 86,
+     "book_pages": [
+      153,
+      154
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/023-86-a-pilgrim-should-avoid-lying-out-on-the-streets.mdx"
+    },
+    {
+     "title": "87- Pilgrims should abide by the regulations laid down by the state",
+     "level": 2,
+     "number": 87,
+     "book_pages": [
+      155,
+      155
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/024-87-pilgrims-should-abide-by-the-regulations-laid-down-by-the.mdx"
+    },
+    {
+     "title": "88- Staging demonstrations during the season of Hajj in Makkah Al-Mukarramah under the pretext of denouncing Mushriks is a baseless Bid\\`ah",
+     "level": 2,
+     "number": 88,
+     "book_pages": [
+      156,
+      160
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/025-88-staging-demonstrations-during-the-season-of-hajj-in-makka.mdx"
+    },
+    {
+     "title": "Benefits of Hajj",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      161,
+      163
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/026-benefits-of-hajj.mdx"
+    },
+    {
+     "title": "90- The Hajj of a persistent sinner is valid but repentance is necessary",
+     "level": 2,
+     "number": 90,
+     "book_pages": [
+      163,
+      164
+     ],
+     "path": "004-chapter-on-the-violations-of-ihram/027-90-the-hajj-of-a-persistent-sinner-is-valid-but-repentance-i.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter of Fidyah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    165,
+    165
+   ],
+   "path": "005-chapter-of-fidyah/index.mdx",
+   "children": [
+    {
+     "title": "91- Ruling on committing violations of the same type",
+     "level": 2,
+     "number": 91,
+     "book_pages": [
+      165,
+      168
+     ],
+     "path": "005-chapter-of-fidyah/001-91-ruling-on-committing-violations-of-the-same-type.mdx"
+    },
+    {
+     "title": "Ruling on neglecting to assume Ihram from the Miqat",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      168,
+      169
+     ],
+     "path": "005-chapter-of-fidyah/002-ruling-on-neglecting-to-assume-ihram-from-the-miqat.mdx"
+    },
+    {
+     "title": "93. Ruling on a woman who assumed Ihram to perform \\`Umrah and then her period started, so she traveled home without performing the \\`Umrah",
+     "level": 2,
+     "number": 93,
+     "book_pages": [
+      169,
+      170
+     ],
+     "path": "005-chapter-of-fidyah/003-93-ruling-on-a-woman-who-assumed-ihram-to-perform-umrah-and.mdx"
+    },
+    {
+     "title": "94- Fidyah for giving up some obligations",
+     "level": 2,
+     "number": 94,
+     "book_pages": [
+      171,
+      178
+     ],
+     "path": "005-chapter-of-fidyah/004-94-fidyah-for-giving-up-some-obligations.mdx"
+    },
+    {
+     "title": "A person who leaves \\`Arafah before sunset should sacrifice an animal and repent to Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      178,
+      178
+     ],
+     "path": "005-chapter-of-fidyah/005-a-person-who-leaves-arafah-before-sunset-should-sacrifice-an.mdx"
+    },
+    {
+     "title": "Ruling on the sufficiency of giving one ransom for a person who violates a Wajib (obligatory) act or commits a forbidden act",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      179,
+      179
+     ],
+     "path": "005-chapter-of-fidyah/006-ruling-on-the-sufficiency-of-giving-one-ransom-for-a-person.mdx"
+    },
+    {
+     "title": "97- Ruling on those who returned home and had sexual intercourse with their wives without offering Tawaf-ul-Ifadah",
+     "level": 2,
+     "number": 97,
+     "book_pages": [
+      180,
+      180
+     ],
+     "path": "005-chapter-of-fidyah/007-97-ruling-on-those-who-returned-home-and-had-sexual-intercou.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on game in Al-Haram",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    181,
+    181
+   ],
+   "path": "006-chapter-on-game-in-al-haram/index.mdx",
+   "children": [
+    {
+     "title": "98- Discussion on the sanctity of Makkah and the status of Al-Bayt and the related Ayahs, Hadiths and reports",
+     "level": 2,
+     "number": 98,
+     "book_pages": [
+      181,
+      196
+     ],
+     "path": "006-chapter-on-game-in-al-haram/001-98-discussion-on-the-sanctity-of-makkah-and-the-status-of-al.mdx"
+    },
+    {
+     "title": "99- Sins are worse in Makkah",
+     "level": 2,
+     "number": 99,
+     "book_pages": [
+      197,
+      200
+     ],
+     "path": "006-chapter-on-game-in-al-haram/002-99-sins-are-worse-in-makkah.mdx"
+    },
+    {
+     "title": "100- \\`Arafah is not part of the Haram",
+     "level": 2,
+     "number": 100,
+     "book_pages": [
+      200,
+      201
+     ],
+     "path": "006-chapter-on-game-in-al-haram/003-100-arafah-is-not-part-of-the-haram.mdx"
+    },
+    {
+     "title": "Ruling on cutting down trees sown by humans in the Haram",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      201,
+      202
+     ],
+     "path": "006-chapter-on-game-in-al-haram/004-ruling-on-cutting-down-trees-sown-by-humans-in-the-haram.mdx"
+    },
+    {
+     "title": "102- Ruling on grazing sheep in the Haram",
+     "level": 2,
+     "number": 102,
+     "book_pages": [
+      202,
+      202
+     ],
+     "path": "006-chapter-on-game-in-al-haram/005-102-ruling-on-grazing-sheep-in-the-haram.mdx"
+    },
+    {
+     "title": "103- The special state of the pigeons of Makkah and Madinah",
+     "level": 2,
+     "number": 103,
+     "book_pages": [
+      202,
+      203
+     ],
+     "path": "006-chapter-on-game-in-al-haram/006-103-the-special-state-of-the-pigeons-of-makkah-and-madinah.mdx"
+    },
+    {
+     "title": "104. Ruling on killing grasshoppers in the Haram",
+     "level": 2,
+     "number": 104,
+     "book_pages": [
+      203,
+      203
+     ],
+     "path": "006-chapter-on-game-in-al-haram/007-104-ruling-on-killing-grasshoppers-in-the-haram.mdx"
+    },
+    {
+     "title": "105- Ruling on paying Fidyah for intentional killing of games",
+     "level": 2,
+     "number": 105,
+     "book_pages": [
+      203,
+      204
+     ],
+     "path": "006-chapter-on-game-in-al-haram/008-105-ruling-on-paying-fidyah-for-intentional-killing-of-games.mdx"
+    },
+    {
+     "title": "106- The Hadith reported by Al-Sa'b Ibn Jathamah (may Allah be pleased with him) that he gave a present to Allah's Messenger (peace be upon him)",
+     "level": 2,
+     "number": 106,
+     "book_pages": [
+      204,
+      206
+     ],
+     "path": "006-chapter-on-game-in-al-haram/009-106-the-hadith-reported-by-al-sab-ibn-jathamah-may-allah-be.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Entering Makkah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    207,
+    207
+   ],
+   "path": "007-chapter-on-entering-makkah/index.mdx",
+   "children": [
+    {
+     "title": "107- Observing Taharah (ritual purification) on assuming Ihram (clothing worn during the ritual state for Hajj and \\`Umrah) for Hajj or \\`Umrah",
+     "level": 2,
+     "number": 107,
+     "book_pages": [
+      207,
+      209
+     ],
+     "path": "007-chapter-on-entering-makkah/001-107-observing-taharah-ritual-purification-on-assuming-ihram.mdx"
+    },
+    {
+     "title": "108. It is Sunnah for a Muhrim to do Idtiba\\` during tawaf-ul-Qudum",
+     "level": 2,
+     "number": 108,
+     "book_pages": [
+      209,
+      211
+     ],
+     "path": "007-chapter-on-entering-makkah/002-108-it-is-sunnah-for-a-muhrim-to-do-idtiba-during-tawaf-ul-q.mdx"
+    },
+    {
+     "title": "109- Ruling on Ramal",
+     "level": 2,
+     "number": 109,
+     "book_pages": [
+      211,
+      212
+     ],
+     "path": "007-chapter-on-entering-makkah/003-109-ruling-on-ramal.mdx"
+    },
+    {
+     "title": "110- Permissibility of performing Tawaf and Sa\\`y on behalf of a child and its mother",
+     "level": 2,
+     "number": 110,
+     "book_pages": [
+      212,
+      212
+     ],
+     "path": "007-chapter-on-entering-makkah/004-110-permissibility-of-performing-tawaf-and-sa-y-on-behalf-of.mdx"
+    },
+    {
+     "title": "111- Performing Tawaf from the inside of Hijr Isma\\`il is invalid",
+     "level": 2,
+     "number": 111,
+     "book_pages": [
+      212,
+      213
+     ],
+     "path": "007-chapter-on-entering-makkah/005-111-performing-tawaf-from-the-inside-of-hijr-isma-il-is-inva.mdx"
+    },
+    {
+     "title": "112- Taharah as a Condition for the validity of Tawaf",
+     "level": 2,
+     "number": 112,
+     "book_pages": [
+      213,
+      215
+     ],
+     "path": "007-chapter-on-entering-makkah/006-112-taharah-as-a-condition-for-the-validity-of-tawaf.mdx"
+    },
+    {
+     "title": "113- Should a person who ceases his Tawaf for violating Wudu' (ablution) or for any other need resume and complete his Tawaf or restart a new Tawaf?",
+     "level": 2,
+     "number": 113,
+     "book_pages": [
+      216,
+      217
+     ],
+     "path": "007-chapter-on-entering-makkah/007-113-should-a-person-who-ceases-his-tawaf-for-violating-wudu.mdx"
+    },
+    {
+     "title": "114- Ruling on Tawaf of a person who is bleeding from an injury",
+     "level": 2,
+     "number": 114,
+     "book_pages": [
+      217,
+      217
+     ],
+     "path": "007-chapter-on-entering-makkah/008-114-ruling-on-tawaf-of-a-person-who-is-bleeding-from-an-inju.mdx"
+    },
+    {
+     "title": "115- The ruling on the Tawaf of a person who touches a non-Mahram woman",
+     "level": 2,
+     "number": 115,
+     "book_pages": [
+      218,
+      219
+     ],
+     "path": "007-chapter-on-entering-makkah/009-115-the-ruling-on-the-tawaf-of-a-person-who-touches-a-non-ma.mdx"
+    },
+    {
+     "title": "116- The ruling on touching (the Yemeni Corner) in Al-Ka\\`bah",
+     "level": 2,
+     "number": 116,
+     "book_pages": [
+      219,
+      222
+     ],
+     "path": "007-chapter-on-entering-makkah/010-116-the-ruling-on-touching-the-yemeni-corner-in-al-ka-bah.mdx"
+    },
+    {
+     "title": "117- Supplication during Tawaf",
+     "level": 2,
+     "number": 117,
+     "book_pages": [
+      222,
+      224
+     ],
+     "path": "007-chapter-on-entering-makkah/011-117-supplication-during-tawaf.mdx"
+    },
+    {
+     "title": "118- Ruling on Tawaf behind Maqam Ibrahim or the Zamzam Well",
+     "level": 2,
+     "number": 118,
+     "book_pages": [
+      224,
+      224
+     ],
+     "path": "007-chapter-on-entering-makkah/012-118-ruling-on-tawaf-behind-maqam-ibrahim-or-the-zamzam-well.mdx"
+    },
+    {
+     "title": "119- Perform more Tawaf and Salah",
+     "level": 2,
+     "number": 119,
+     "book_pages": [
+      224,
+      225
+     ],
+     "path": "007-chapter-on-entering-makkah/013-119-perform-more-tawaf-and-salah.mdx"
+    },
+    {
+     "title": "120- Ruling on doubting the number of rounds of Tawaf",
+     "level": 2,
+     "number": 120,
+     "book_pages": [
+      225,
+      226
+     ],
+     "path": "007-chapter-on-entering-makkah/014-120-ruling-on-doubting-the-number-of-rounds-of-tawaf.mdx"
+    },
+    {
+     "title": "121. The ruling on women's entrance into Makkah for Tawaf at times of congestion",
+     "level": 2,
+     "number": 121,
+     "book_pages": [
+      226,
+      227
+     ],
+     "path": "007-chapter-on-entering-makkah/015-121-the-ruling-on-womens-entrance-into-makkah-for-tawaf-at-t.mdx"
+    },
+    {
+     "title": "122. It is a permissible to perform two Rak\\`ahs after every Tawaf",
+     "level": 2,
+     "number": 122,
+     "book_pages": [
+      227,
+      228
+     ],
+     "path": "007-chapter-on-entering-makkah/016-122-it-is-a-permissible-to-perform-two-rak-ahs-after-every-t.mdx"
+    },
+    {
+     "title": "123- Offering two Rak'ahs after Tawaf behind Maqam Ibrahim is Sunnah, but not an obligation",
+     "level": 2,
+     "number": 123,
+     "book_pages": [
+      228,
+      229
+     ],
+     "path": "007-chapter-on-entering-makkah/017-123-offering-two-rakahs-after-tawaf-behind-maqam-ibrahim-is.mdx"
+    },
+    {
+     "title": "124. Drinking Zamzam water is a Sunnah",
+     "level": 2,
+     "number": 124,
+     "book_pages": [
+      229,
+      231
+     ],
+     "path": "007-chapter-on-entering-makkah/018-124-drinking-zamzam-water-is-a-sunnah.mdx"
+    },
+    {
+     "title": "125- How to perform Sa\\`y",
+     "level": 2,
+     "number": 125,
+     "book_pages": [
+      231,
+      231
+     ],
+     "path": "007-chapter-on-entering-makkah/019-125-how-to-perform-sa-y.mdx"
+    },
+    {
+     "title": "126. The ruling on the pilgrim who forgets some rounds of Sa\\`y",
+     "level": 2,
+     "number": 126,
+     "book_pages": [
+      231,
+      232
+     ],
+     "path": "007-chapter-on-entering-makkah/020-126-the-ruling-on-the-pilgrim-who-forgets-some-rounds-of-sa.mdx"
+    },
+    {
+     "title": "127. It is not a condition to perform the rounds of Sa\\`y in succession",
+     "level": 2,
+     "number": 127,
+     "book_pages": [
+      232,
+      232
+     ],
+     "path": "007-chapter-on-entering-makkah/021-127-it-is-not-a-condition-to-perform-the-rounds-of-sa-y-in-s.mdx"
+    },
+    {
+     "title": "128. The ruling on the person who started with Al-Marwah in Sa'y",
+     "level": 2,
+     "number": 128,
+     "book_pages": [
+      233,
+      233
+     ],
+     "path": "007-chapter-on-entering-makkah/022-128-the-ruling-on-the-person-who-started-with-al-marwah-in-s.mdx"
+    },
+    {
+     "title": "129. It is obligatory for the pilgrim to either shave or cut his hair short even if he intends to offer sacrifice",
+     "level": 2,
+     "number": 129,
+     "book_pages": [
+      233,
+      234
+     ],
+     "path": "007-chapter-on-entering-makkah/023-129-it-is-obligatory-for-the-pilgrim-to-either-shave-or-cut.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the manner of Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    235,
+    235
+   ],
+   "path": "008-chapter-on-the-manner-of-hajj-and-umrah/index.mdx",
+   "children": [
+    {
+     "title": "(1) Day of Tarwiyah (8th of Dhul-Hijjah)",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      235,
+      235
+     ],
+     "path": "008-chapter-on-the-manner-of-hajj-and-umrah/001-1-day-of-tarwiyah-8th-of-dhul-hijjah.mdx"
+    },
+    {
+     "title": "130- This is the way the Prophet (peace be upon him) performed Hajj",
+     "level": 2,
+     "number": 130,
+     "book_pages": [
+      235,
+      247
+     ],
+     "path": "008-chapter-on-the-manner-of-hajj-and-umrah/002-130-this-is-the-way-the-prophet-peace-be-upon-him-performed.mdx"
+    },
+    {
+     "title": "131. Pilgrims' activities on the 8th of Dhul-Hijjah",
+     "level": 2,
+     "number": 131,
+     "book_pages": [
+      248,
+      249
+     ],
+     "path": "008-chapter-on-the-manner-of-hajj-and-umrah/003-131-pilgrims-activities-on-the-8th-of-dhul-hijjah.mdx"
+    },
+    {
+     "title": "132- Ruling on not spending the night in Mina on the eighth night of Dhu-l-Hijjah",
+     "level": 2,
+     "number": 132,
+     "book_pages": [
+      249,
+      250
+     ],
+     "path": "008-chapter-on-the-manner-of-hajj-and-umrah/004-132-ruling-on-not-spending-the-night-in-mina-on-the-eighth-n.mdx"
+    },
+    {
+     "title": "133- The place of entering the state of Ihram on the day of Tarwiah",
+     "level": 2,
+     "number": 133,
+     "book_pages": [
+      250,
+      251
+     ],
+     "path": "008-chapter-on-the-manner-of-hajj-and-umrah/005-133-the-place-of-entering-the-state-of-ihram-on-the-day-of-t.mdx"
+    },
+    {
+     "title": "134- It is a Sunnah for a pilgrim to assume Ihram on the eighth day of Dhul-Hijjah before noon",
+     "level": 2,
+     "number": 134,
+     "book_pages": [
+      251,
+      252
+     ],
+     "path": "008-chapter-on-the-manner-of-hajj-and-umrah/006-134-it-is-a-sunnah-for-a-pilgrim-to-assume-ihram-on-the-eigh.mdx"
+    },
+    {
+     "title": "135- Combining and shortening of Salah by pilgrims",
+     "level": 2,
+     "number": 135,
+     "book_pages": [
+      252,
+      254
+     ],
+     "path": "008-chapter-on-the-manner-of-hajj-and-umrah/007-135-combining-and-shortening-of-salah-by-pilgrims.mdx"
+    },
+    {
+     "title": "136- The well-known established Sunnah is that all pilgrims should shorten Salah in Mina without combining",
+     "level": 2,
+     "number": 136,
+     "book_pages": [
+      254,
+      256
+     ],
+     "path": "008-chapter-on-the-manner-of-hajj-and-umrah/008-136-the-well-known-established-sunnah-is-that-all-pilgrims-s.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the manner of Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    257,
+    257
+   ],
+   "path": "009-chapter-on-the-manner-of-hajj-and-umrah/index.mdx",
+   "children": [
+    {
+     "title": "2- The Day of \\`Arafah",
+     "level": 3,
+     "number": 2,
+     "book_pages": [
+      257,
+      257
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/001-2-the-day-of-arafah.mdx"
+    },
+    {
+     "title": "137- The time when pilgrims head for \\`Arafat and leave it",
+     "level": 2,
+     "number": 137,
+     "book_pages": [
+      257,
+      258
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/002-137-the-time-when-pilgrims-head-for-arafat-and-leave-it.mdx"
+    },
+    {
+     "title": "The ruling on combining and shortening Salah on the Day of \\`Arafah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      258,
+      259
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/003-the-ruling-on-combining-and-shortening-salah-on-the-day-of-a.mdx"
+    },
+    {
+     "title": "139- Whoever misses staying in \\`Arafah in the daytime may do so at night",
+     "level": 2,
+     "number": 139,
+     "book_pages": [
+      259,
+      260
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/004-139-whoever-misses-staying-in-arafah-in-the-daytime-may-do-s.mdx"
+    },
+    {
+     "title": "140- Ruling on situating outside the borders of \\`Arafah",
+     "level": 2,
+     "number": 140,
+     "book_pages": [
+      261,
+      262
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/005-140-ruling-on-situating-outside-the-borders-of-arafah.mdx"
+    },
+    {
+     "title": "141- Ruling on leaving \\`Arafah before sunset",
+     "level": 2,
+     "number": 141,
+     "book_pages": [
+      263,
+      264
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/006-141-ruling-on-leaving-arafah-before-sunset.mdx"
+    },
+    {
+     "title": "142- It is better for pilgrims who arrive on the Day of \\`Arafah to perform Tamattu\\` Hajj",
+     "level": 2,
+     "number": 142,
+     "book_pages": [
+      265,
+      265
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/007-142-it-is-better-for-pilgrims-who-arrive-on-the-day-of-arafa.mdx"
+    },
+    {
+     "title": "143- Tahalul after \\`Umrah and Ihram for Hajj when a Mutamatti\\` runs out of time",
+     "level": 2,
+     "number": 143,
+     "book_pages": [
+      265,
+      266
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/008-143-tahalul-after-umrah-and-ihram-for-hajj-when-a-mutamatti.mdx"
+    },
+    {
+     "title": "144- Namirah is not part of \\`Arafah according to the preponderant scholarly opinion",
+     "level": 2,
+     "number": 144,
+     "book_pages": [
+      266,
+      267
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/009-144-namirah-is-not-part-of-arafah-according-to-the-preponder.mdx"
+    },
+    {
+     "title": "145- Location of standing at Mount Al-Rahmah",
+     "level": 2,
+     "number": 145,
+     "book_pages": [
+      267,
+      267
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/010-145-location-of-standing-at-mount-al-rahmah.mdx"
+    },
+    {
+     "title": "146- Ruling on standing in \\`Arafah one day before or after the ninth of Dhul-Hijjah",
+     "level": 2,
+     "number": 146,
+     "book_pages": [
+      267,
+      270
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/011-146-ruling-on-standing-in-arafah-one-day-before-or-after-the.mdx"
+    },
+    {
+     "title": "147- Standing in \\`Arafah must be with all the pilgrims not based on calculation.",
+     "level": 2,
+     "number": 147,
+     "book_pages": [
+      270,
+      271
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/012-147-standing-in-arafah-must-be-with-all-the-pilgrims-not-bas.mdx"
+    },
+    {
+     "title": "148- Making Du\\`a' in unison on \\`Arafah is baseless and it is safer to abandon it",
+     "level": 2,
+     "number": 148,
+     "book_pages": [
+      272,
+      275
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/013-148-making-du-a-in-unison-on-arafah-is-baseless-and-it-is-sa.mdx"
+    },
+    {
+     "title": "149- Start time for Du\\`a' while staying in \\`Arafah",
+     "level": 2,
+     "number": 149,
+     "book_pages": [
+      276,
+      276
+     ],
+     "path": "009-chapter-on-the-manner-of-hajj-and-umrah/014-149-start-time-for-du-a-while-staying-in-arafah.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Description of Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    277,
+    277
+   ],
+   "path": "010-chapter-on-description-of-hajj-and-umrah/index.mdx",
+   "children": [
+    {
+     "title": "(3) Spending the night in Muzdalifah",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      277,
+      277
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/001-3-spending-the-night-in-muzdalifah.mdx"
+    },
+    {
+     "title": "150- Staying overnight in Muzdalifah is an obligatory act and if a pilgrim abandons it, they should slaughter a sacrificial animal",
+     "level": 2,
+     "number": 150,
+     "book_pages": [
+      277,
+      278
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/002-150-staying-overnight-in-muzdalifah-is-an-obligatory-act-and.mdx"
+    },
+    {
+     "title": "151- Pilgrims who offer Maghrib and \\`Isha' Prayers at Muzdalifah and then depart have not fulfilled the obligation",
+     "level": 2,
+     "number": 151,
+     "book_pages": [
+      278,
+      280
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/003-151-pilgrims-who-offer-maghrib-and-isha-prayers-at-muzdalifa.mdx"
+    },
+    {
+     "title": "152. Combining and shortening Salah during Hajj",
+     "level": 2,
+     "number": 152,
+     "book_pages": [
+      280,
+      281
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/004-152-combining-and-shortening-salah-during-hajj.mdx"
+    },
+    {
+     "title": "153-It is an act of Sunnah to observe Witr whether residing, traveling or spending the night at Muzdalifah",
+     "level": 2,
+     "number": 153,
+     "book_pages": [
+      282,
+      283
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/005-153-it-is-an-act-of-sunnah-to-observe-witr-whether-residing.mdx"
+    },
+    {
+     "title": "154 - It is permissible to leave Muzdalifah in the last half of the night",
+     "level": 2,
+     "number": 154,
+     "book_pages": [
+      283,
+      286
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/006-154-it-is-permissible-to-leave-muzdalifah-in-the-last-half-o.mdx"
+    },
+    {
+     "title": "155- Ruling on spending the night outside Muzdalifah",
+     "level": 2,
+     "number": 155,
+     "book_pages": [
+      287,
+      287
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/007-155-ruling-on-spending-the-night-outside-muzdalifah.mdx"
+    },
+    {
+     "title": "156- It is Sunnah that pilgrims remain in Muzdalifah until early morning",
+     "level": 2,
+     "number": 156,
+     "book_pages": [
+      287,
+      288
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/008-156-it-is-sunnah-that-pilgrims-remain-in-muzdalifah-until-ea.mdx"
+    },
+    {
+     "title": "157- A boy who does not spend the night in Muzdalifah is liable to Hady",
+     "level": 2,
+     "number": 157,
+     "book_pages": [
+      288,
+      289
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/009-157-a-boy-who-does-not-spend-the-night-in-muzdalifah-is-liab.mdx"
+    },
+    {
+     "title": "158. How to stand at Al-Mash\\`ar-ul-Haram",
+     "level": 2,
+     "number": 158,
+     "book_pages": [
+      289,
+      289
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/010-158-how-to-stand-at-al-mash-ar-ul-haram.mdx"
+    },
+    {
+     "title": "159- Passing by Muzalifah without spending the night is not sufficient",
+     "level": 2,
+     "number": 159,
+     "book_pages": [
+      289,
+      290
+     ],
+     "path": "010-chapter-on-description-of-hajj-and-umrah/011-159-passing-by-muzalifah-without-spending-the-night-is-not-s.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the prescribed manner of Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    291,
+    291
+   ],
+   "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/index.mdx",
+   "children": [
+    {
+     "title": "4. Throwing the Jamrat",
+     "level": 3,
+     "number": 4,
+     "book_pages": [
+      291,
+      291
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/001-4-throwing-the-jamrat.mdx"
+    },
+    {
+     "title": "160. Jamrat-ul-\\`Aqabah is the one thrown at with seven pebbles on the Day of \\`Eid",
+     "level": 2,
+     "number": 160,
+     "book_pages": [
+      291,
+      291
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/002-160-jamrat-ul-aqabah-is-the-one-thrown-at-with-seven-pebbles.mdx"
+    },
+    {
+     "title": "161 - Beginning and end time of throwing pebbles at Jamrat and related issues",
+     "level": 2,
+     "number": 161,
+     "book_pages": [
+      291,
+      293
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/003-161-beginning-and-end-time-of-throwing-pebbles-at-jamrat-and.mdx"
+    },
+    {
+     "title": "162. Ruling on throwing at Jamrat-ul-\\`Aqabah after midnight on the Eve of \\`Eid",
+     "level": 2,
+     "number": 162,
+     "book_pages": [
+      293,
+      296
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/004-162-ruling-on-throwing-at-jamrat-ul-aqabah-after-midnight-on.mdx"
+    },
+    {
+     "title": "163. Ruling on throwing at Jamrat-ul-\\`Aqabah and performing Tawaf before midnight on the Eve of \\`Eid",
+     "level": 2,
+     "number": 163,
+     "book_pages": [
+      296,
+      297
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/005-163-ruling-on-throwing-at-jamrat-ul-aqabah-and-performing-ta.mdx"
+    },
+    {
+     "title": "164- Ruling on validity of stoning Jamrat if the throwing basin is full",
+     "level": 2,
+     "number": 164,
+     "book_pages": [
+      297,
+      298
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/006-164-ruling-on-validity-of-stoning-jamrat-if-the-throwing-bas.mdx"
+    },
+    {
+     "title": "165- Ruling on throwing the pebbles at the pillar without making sure that they have fallen into the basin",
+     "level": 2,
+     "number": 165,
+     "book_pages": [
+      298,
+      299
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/007-165-ruling-on-throwing-the-pebbles-at-the-pillar-without-mak.mdx"
+    },
+    {
+     "title": "166 - Ruling on throwing the pebbles in the afternoon",
+     "level": 2,
+     "number": 166,
+     "book_pages": [
+      299,
+      304
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/008-166-ruling-on-throwing-the-pebbles-in-the-afternoon.mdx"
+    },
+    {
+     "title": "167- Able pilgrims are not allowed to deputize another to stone the Jamrat on their behalf",
+     "level": 2,
+     "number": 167,
+     "book_pages": [
+      305,
+      305
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/009-167-able-pilgrims-are-not-allowed-to-deputize-another-to-sto.mdx"
+    },
+    {
+     "title": "168- Delegation in stoning the Jamrat is not permissible except with a legitimate excuse",
+     "level": 2,
+     "number": 168,
+     "book_pages": [
+      305,
+      308
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/010-168-delegation-in-stoning-the-jamrat-is-not-permissible-exce.mdx"
+    },
+    {
+     "title": "169- A proxy delegated to stone on someone else's behalf must first throw their own pebbles if performing their obligatory Hajj",
+     "level": 2,
+     "number": 169,
+     "book_pages": [
+      308,
+      309
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/011-169-a-proxy-delegated-to-stone-on-someone-elses-behalf-must.mdx"
+    },
+    {
+     "title": "170- Ruling on doubting whether the pebbles have landed in the throwing basin",
+     "level": 2,
+     "number": 170,
+     "book_pages": [
+      309,
+      310
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/012-170-ruling-on-doubting-whether-the-pebbles-have-landed-in-th.mdx"
+    },
+    {
+     "title": "171- Ruling on throwing pebbles taken from around the Jamrat",
+     "level": 2,
+     "number": 171,
+     "book_pages": [
+      310,
+      310
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/013-171-ruling-on-throwing-pebbles-taken-from-around-the-jamrat.mdx"
+    },
+    {
+     "title": "172- Lessons learned from stoning the Jamrat",
+     "level": 2,
+     "number": 172,
+     "book_pages": [
+      310,
+      313
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/014-172-lessons-learned-from-stoning-the-jamrat.mdx"
+    },
+    {
+     "title": "173- Shaving is better than shortening the hair",
+     "level": 2,
+     "number": 173,
+     "book_pages": [
+      313,
+      313
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/015-173-shaving-is-better-than-shortening-the-hair.mdx"
+    },
+    {
+     "title": "174- It is more perfect to evenly cut short all the head hair",
+     "level": 2,
+     "number": 174,
+     "book_pages": [
+      314,
+      315
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/016-174-it-is-more-perfect-to-evenly-cut-short-all-the-head-hair.mdx"
+    },
+    {
+     "title": "175- Place of shaving or shortening the hair",
+     "level": 2,
+     "number": 175,
+     "book_pages": [
+      315,
+      315
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/017-175-place-of-shaving-or-shortening-the-hair.mdx"
+    },
+    {
+     "title": "176- Ruling on Tahalul after stoning Jamrat-ul-\\`Aqabah",
+     "level": 2,
+     "number": 176,
+     "book_pages": [
+      315,
+      317
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/018-176-ruling-on-tahalul-after-stoning-jamrat-ul-aqabah/index.mdx",
+     "children": [
+      {
+       "title": "(5) Tawaf-ul-Ifadah",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        317,
+        317
+       ],
+       "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/018-176-ruling-on-tahalul-after-stoning-jamrat-ul-aqabah/001-5-tawaf-ul-ifadah.mdx"
+      }
+     ]
+    },
+    {
+     "title": "177- Ruling on pilgrims who do not complete Tawaf-ul-Ifadah",
+     "level": 2,
+     "number": 177,
+     "book_pages": [
+      317,
+      318
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/019-177-ruling-on-pilgrims-who-do-not-complete-tawaf-ul-ifadah.mdx"
+    },
+    {
+     "title": "178- Ruling on a pilgrim who ends Ihram after spending the night at Muzdalifah",
+     "level": 2,
+     "number": 178,
+     "book_pages": [
+      319,
+      323
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/020-178-ruling-on-a-pilgrim-who-ends-ihram-after-spending-the-ni.mdx"
+    },
+    {
+     "title": "179- Ruling on doubting the number of the rounds of Tawaf",
+     "level": 2,
+     "number": 179,
+     "book_pages": [
+      323,
+      324
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/021-179-ruling-on-doubting-the-number-of-the-rounds-of-tawaf.mdx"
+    },
+    {
+     "title": "180-Ruling on performing Tawaf-ul-Ifadah on the Day of \\`Arafah",
+     "level": 2,
+     "number": 180,
+     "book_pages": [
+      324,
+      325
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/022-180-ruling-on-performing-tawaf-ul-ifadah-on-the-day-of-arafa.mdx"
+    },
+    {
+     "title": "181- Ruling on wearing sewn clothes after stoning Jamrat-ul-\\`Aqabah, and shaving or shortening the hair",
+     "level": 2,
+     "number": 181,
+     "book_pages": [
+      326,
+      327
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/023-181-ruling-on-wearing-sewn-clothes-after-stoning-jamrat-ul-a.mdx"
+    },
+    {
+     "title": "182- Ruling on performing Tawaf while ritually impure",
+     "level": 2,
+     "number": 182,
+     "book_pages": [
+      328,
+      328
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/024-182-ruling-on-performing-tawaf-while-ritually-impure.mdx"
+    },
+    {
+     "title": "183- Menstruating women and postpartum mothers must make Tawaf-ul-Ifadah when they are purified",
+     "level": 2,
+     "number": 183,
+     "book_pages": [
+      328,
+      329
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/025-183-menstruating-women-and-postpartum-mothers-must-make-tawa.mdx"
+    },
+    {
+     "title": "184- Completing the rites of Hajj after Taharah from postpartum bleeding",
+     "level": 2,
+     "number": 184,
+     "book_pages": [
+      329,
+      332
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/026-184-completing-the-rites-of-hajj-after-taharah-from-postpart.mdx"
+    },
+    {
+     "title": "185- Ruling on combining Tawaf-ul-Ifadah with Tawaf-ul-Wada\\`",
+     "level": 2,
+     "number": 185,
+     "book_pages": [
+      332,
+      333
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/027-185-ruling-on-combining-tawaf-ul-ifadah-with-tawaf-ul-wada.mdx"
+    },
+    {
+     "title": "186- Tawaf-ul-Ifadah need not be performed on behalf of a pilgrim who dies before completing it",
+     "level": 2,
+     "number": 186,
+     "book_pages": [
+      333,
+      334
+     ],
+     "path": "011-chapter-on-the-prescribed-manner-of-hajj-and-umrah/028-186-tawaf-ul-ifadah-need-not-be-performed-on-behalf-of-a-pil.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the Description of Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    335,
+    335
+   ],
+   "path": "012-chapter-on-the-description-of-hajj-and-umrah/index.mdx",
+   "children": [
+    {
+     "title": "(6) Sa\\`y",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      335,
+      335
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/001-6-sa-y.mdx"
+    },
+    {
+     "title": "187- Ruling on Sa\\`y",
+     "level": 2,
+     "number": 187,
+     "book_pages": [
+      335,
+      335
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/002-187-ruling-on-sa-y.mdx"
+    },
+    {
+     "title": "188- Pilgrims who perform Ifrad or Qiran Hajj do not have to perform another Sa\\`y",
+     "level": 2,
+     "number": 188,
+     "book_pages": [
+      335,
+      336
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/003-188-pilgrims-who-perform-ifrad-or-qiran-hajj-do-not-have-to.mdx"
+    },
+    {
+     "title": "189- Ruling on performing Sa\\`y before Tawaf-ul-Ifadah",
+     "level": 2,
+     "number": 189,
+     "book_pages": [
+      336,
+      337
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/004-189-ruling-on-performing-sa-y-before-tawaf-ul-ifadah.mdx"
+    },
+    {
+     "title": "190. The Sunnah is to perform Tawaf first and then Sa\\`y",
+     "level": 2,
+     "number": 190,
+     "book_pages": [
+      337,
+      340
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/005-190-the-sunnah-is-to-perform-tawaf-first-and-then-sa-y.mdx"
+    },
+    {
+     "title": "191. Ruling on performing Hajj without Sa\\`y",
+     "level": 2,
+     "number": 191,
+     "book_pages": [
+      341,
+      341
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/006-191-ruling-on-performing-hajj-without-sa-y.mdx"
+    },
+    {
+     "title": "192 - Ruling on extra rounds of Sa\\`y",
+     "level": 2,
+     "number": 192,
+     "book_pages": [
+      341,
+      342
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/007-192-ruling-on-extra-rounds-of-sa-y.mdx"
+    },
+    {
+     "title": "193- Ruling on separating Tawaf and Sa\\`y by a long interval",
+     "level": 2,
+     "number": 193,
+     "book_pages": [
+      342,
+      343
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/008-193-ruling-on-separating-tawaf-and-sa-y-by-a-long-interval.mdx"
+    },
+    {
+     "title": "194- It is not a condition to perform the rounds of Sa\\`y successively",
+     "level": 2,
+     "number": 194,
+     "book_pages": [
+      343,
+      344
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/009-194-it-is-not-a-condition-to-perform-the-rounds-of-sa-y-succ.mdx"
+    },
+    {
+     "title": "195- Ruling on shortening the hair and wearing ordinary clothes before completing Sa\\`y",
+     "level": 2,
+     "number": 195,
+     "book_pages": [
+      344,
+      345
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/010-195-ruling-on-shortening-the-hair-and-wearing-ordinary-cloth.mdx"
+    },
+    {
+     "title": "196- Ruling on traveling before finishing Sa\\`y",
+     "level": 2,
+     "number": 196,
+     "book_pages": [
+      345,
+      346
+     ],
+     "path": "012-chapter-on-the-description-of-hajj-and-umrah/011-196-ruling-on-traveling-before-finishing-sa-y.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter: Description of Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    347,
+    347
+   ],
+   "path": "013-chapter-description-of-hajj-and-umrah/index.mdx",
+   "children": [
+    {
+     "title": "(7) Acts prescribed on the Day of Nahr",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      347,
+      347
+     ],
+     "path": "013-chapter-description-of-hajj-and-umrah/001-7-acts-prescribed-on-the-day-of-nahr.mdx"
+    },
+    {
+     "title": "197- The Sunnah is to do the rituals of the Day of Nahr in order",
+     "level": 2,
+     "number": 197,
+     "book_pages": [
+      347,
+      350
+     ],
+     "path": "013-chapter-description-of-hajj-and-umrah/002-197-the-sunnah-is-to-do-the-rituals-of-the-day-of-nahr-in-or.mdx"
+    },
+    {
+     "title": "198 - Ruling on pilgrims who shave their hair before Salat-ul-\\`Eid",
+     "level": 2,
+     "number": 198,
+     "book_pages": [
+      351,
+      351
+     ],
+     "path": "013-chapter-description-of-hajj-and-umrah/003-198-ruling-on-pilgrims-who-shave-their-hair-before-salat-ul.mdx"
+    },
+    {
+     "title": "199- Ruling on not cutting short all the hair",
+     "level": 2,
+     "number": 199,
+     "book_pages": [
+      352,
+      352
+     ],
+     "path": "013-chapter-description-of-hajj-and-umrah/004-199-ruling-on-not-cutting-short-all-the-hair.mdx"
+    },
+    {
+     "title": "200- Ruling on performing Tawaf-ul-Ifadah and Sa\\`y before stoning Jamrat-ul-\\`Aqabah",
+     "level": 2,
+     "number": 200,
+     "book_pages": [
+      352,
+      353
+     ],
+     "path": "013-chapter-description-of-hajj-and-umrah/005-200-ruling-on-performing-tawaf-ul-ifadah-and-sa-y-before-sto.mdx"
+    },
+    {
+     "title": "201- A pilgrim living at the closest point to Al-Hil may go to their habitation before Tawaf and Sa\\`y",
+     "level": 2,
+     "number": 201,
+     "book_pages": [
+      354,
+      354
+     ],
+     "path": "013-chapter-description-of-hajj-and-umrah/006-201-a-pilgrim-living-at-the-closest-point-to-al-hil-may-go-t.mdx"
+    },
+    {
+     "title": "The First Tahallul and the Second Tahallul",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      354,
+      357
+     ],
+     "path": "013-chapter-description-of-hajj-and-umrah/007-the-first-tahallul-and-the-second-tahallul.mdx"
+    },
+    {
+     "title": "203- When a wife is lawful to her husband during Hajj",
+     "level": 2,
+     "number": 203,
+     "book_pages": [
+      357,
+      358
+     ],
+     "path": "013-chapter-description-of-hajj-and-umrah/008-203-when-a-wife-is-lawful-to-her-husband-during-hajj.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the description of Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    359,
+    359
+   ],
+   "path": "014-chapter-on-the-description-of-hajj-and-umrah/index.mdx",
+   "children": [
+    {
+     "title": "(8) Spending the night in Mina during the days of Tashriq",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      359,
+      359
+     ],
+     "path": "014-chapter-on-the-description-of-hajj-and-umrah/001-8-spending-the-night-in-mina-during-the-days-of-tashriq.mdx"
+    },
+    {
+     "title": "204- Ruling on spending the night outside Mina during the Days of Tashriq",
+     "level": 2,
+     "number": 204,
+     "book_pages": [
+      359,
+      359
+     ],
+     "path": "014-chapter-on-the-description-of-hajj-and-umrah/002-204-ruling-on-spending-the-night-outside-mina-during-the-day.mdx"
+    },
+    {
+     "title": "205- Ruling on not spending the night in Mina for two or three days",
+     "level": 2,
+     "number": 205,
+     "book_pages": [
+      360,
+      361
+     ],
+     "path": "014-chapter-on-the-description-of-hajj-and-umrah/003-205-ruling-on-not-spending-the-night-in-mina-for-two-or-thre.mdx"
+    },
+    {
+     "title": "206- Ruling on leaving the staying at a night in Mina due to sickness",
+     "level": 2,
+     "number": 206,
+     "book_pages": [
+      361,
+      362
+     ],
+     "path": "014-chapter-on-the-description-of-hajj-and-umrah/004-206-ruling-on-leaving-the-staying-at-a-night-in-mina-due-to.mdx"
+    },
+    {
+     "title": "207-Ruling on a person who does not stay overnight in Mina for the lack of a place",
+     "level": 2,
+     "number": 207,
+     "book_pages": [
+      362,
+      364
+     ],
+     "path": "014-chapter-on-the-description-of-hajj-and-umrah/005-207-ruling-on-a-person-who-does-not-stay-overnight-in-mina-f.mdx"
+    },
+    {
+     "title": "208- Ruling on staying outside Mina by day during \\`Eid and Days of Tashriq (11th, 12th and 13th of Dhul-Hijjah)",
+     "level": 2,
+     "number": 208,
+     "book_pages": [
+      365,
+      366
+     ],
+     "path": "014-chapter-on-the-description-of-hajj-and-umrah/006-208-ruling-on-staying-outside-mina-by-day-during-eid-and-day.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the description of Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    367,
+    367
+   ],
+   "path": "015-chapter-on-the-description-of-hajj-and-umrah/index.mdx",
+   "children": [
+    {
+     "title": "209 - The ruling on throwing pebbles at night",
+     "level": 2,
+     "number": 209,
+     "book_pages": [
+      367,
+      369
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/001-209-the-ruling-on-throwing-pebbles-at-night.mdx"
+    },
+    {
+     "title": "The ruling on whoever does not throw pebbles on the 12th of Dhul-Hijjah and intends to leave",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      369,
+      369
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/002-the-ruling-on-whoever-does-not-throw-pebbles-on-the-12th-of.mdx"
+    },
+    {
+     "title": "211. Anyone who stays at Mina until the night of the 13th of Dhul-Hijjah should spend the night there and throw the pebbles",
+     "level": 2,
+     "number": 211,
+     "book_pages": [
+      370,
+      370
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/003-211-anyone-who-stays-at-mina-until-the-night-of-the-13th-of.mdx"
+    },
+    {
+     "title": "The ruling on whoever could not stone the Jamarat before the sunset of the 13th of Dhul-Hijjah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      371,
+      371
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/004-the-ruling-on-whoever-could-not-stone-the-jamarat-before-the.mdx"
+    },
+    {
+     "title": "The ruling on throwing pebbles before noon",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      372,
+      373
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/005-the-ruling-on-throwing-pebbles-before-noon.mdx"
+    },
+    {
+     "title": "214- The ruling on postponing throwing pebbles until the last day and throwing them all at once",
+     "level": 2,
+     "number": 214,
+     "book_pages": [
+      374,
+      377
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/006-214-the-ruling-on-postponing-throwing-pebbles-until-the-last.mdx"
+    },
+    {
+     "title": "215- The ruling on throwing pebbles without observing the order out of ignorance",
+     "level": 2,
+     "number": 215,
+     "book_pages": [
+      377,
+      378
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/007-215-the-ruling-on-throwing-pebbles-without-observing-the-ord.mdx"
+    },
+    {
+     "title": "216- Ruling on hitting the pillar",
+     "level": 2,
+     "number": 216,
+     "book_pages": [
+      378,
+      379
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/008-216-ruling-on-hitting-the-pillar.mdx"
+    },
+    {
+     "title": "217- Whoever neglects throwing pebbles in Hajj is required to offer a sacrificial animal",
+     "level": 2,
+     "number": 217,
+     "book_pages": [
+      379,
+      380
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/009-217-whoever-neglects-throwing-pebbles-in-hajj-is-required-to.mdx"
+    },
+    {
+     "title": "218. delegation in throwing the pebbles for those who have children with them",
+     "level": 2,
+     "number": 218,
+     "book_pages": [
+      380,
+      380
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/010-218-delegation-in-throwing-the-pebbles-for-those-who-have-ch.mdx"
+    },
+    {
+     "title": "219. Wisdom behind throwing at the Jamrat",
+     "level": 2,
+     "number": 219,
+     "book_pages": [
+      380,
+      382
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/011-219-wisdom-behind-throwing-at-the-jamrat.mdx"
+    },
+    {
+     "title": "220 - A call not to hasten in stoning Jamrat",
+     "level": 2,
+     "number": 220,
+     "book_pages": [
+      383,
+      384
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/012-220-a-call-not-to-hasten-in-stoning-jamrat.mdx"
+    },
+    {
+     "title": "221. meaning of the \"two days\" for those who are in haste",
+     "level": 2,
+     "number": 221,
+     "book_pages": [
+      385,
+      386
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/013-221-meaning-of-the-two-days-for-those-who-are-in-haste.mdx"
+    },
+    {
+     "title": "222- Time of departing from Mina",
+     "level": 2,
+     "number": 222,
+     "book_pages": [
+      386,
+      388
+     ],
+     "path": "015-chapter-on-the-description-of-hajj-and-umrah/014-222-time-of-departing-from-mina.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the description of Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    389,
+    389
+   ],
+   "path": "016-chapter-on-the-description-of-hajj-and-umrah/index.mdx",
+   "children": [
+    {
+     "title": "(10) Tawaf-ul-Wada\\`",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      389,
+      389
+     ],
+     "path": "016-chapter-on-the-description-of-hajj-and-umrah/001-10-tawaf-ul-wada.mdx"
+    },
+    {
+     "title": "223- Ruling on Tawaf-ul-Wada\\`",
+     "level": 2,
+     "number": 223,
+     "book_pages": [
+      389,
+      390
+     ],
+     "path": "016-chapter-on-the-description-of-hajj-and-umrah/002-223-ruling-on-tawaf-ul-wada.mdx"
+    },
+    {
+     "title": "224 - Tawaf-ul-Wada\\` (circumambulation around the Ka\\`bah on leaving Makkah) is special for someone who is traveling to his family",
+     "level": 2,
+     "number": 224,
+     "book_pages": [
+      390,
+      393
+     ],
+     "path": "016-chapter-on-the-description-of-hajj-and-umrah/003-224-tawaf-ul-wada-circumambulation-around-the-ka-bah-on-leav.mdx"
+    },
+    {
+     "title": "225- Whoever leaves out Tawaf-ul-Wada\\` has to offer sacrifice and to observe Tawbah and Istighfar",
+     "level": 2,
+     "number": 225,
+     "book_pages": [
+      393,
+      398
+     ],
+     "path": "016-chapter-on-the-description-of-hajj-and-umrah/004-225-whoever-leaves-out-tawaf-ul-wada-has-to-offer-sacrifice.mdx"
+    },
+    {
+     "title": "226- The ruling on those travel without completing Tawaf-ul-Wada\\`",
+     "level": 2,
+     "number": 226,
+     "book_pages": [
+      399,
+      400
+     ],
+     "path": "016-chapter-on-the-description-of-hajj-and-umrah/005-226-the-ruling-on-those-travel-without-completing-tawaf-ul-w.mdx"
+    },
+    {
+     "title": "227- The ruling on performing Tawaf-ul-Wada\\` by women who are in menstruation or postpartum periods",
+     "level": 2,
+     "number": 227,
+     "book_pages": [
+      400,
+      401
+     ],
+     "path": "016-chapter-on-the-description-of-hajj-and-umrah/006-227-the-ruling-on-performing-tawaf-ul-wada-by-women-who-are.mdx"
+    },
+    {
+     "title": "228- Slight delay in travel after performing Tawaf-ul-Wada\\` is pardoned",
+     "level": 2,
+     "number": 228,
+     "book_pages": [
+      401,
+      403
+     ],
+     "path": "016-chapter-on-the-description-of-hajj-and-umrah/007-228-slight-delay-in-travel-after-performing-tawaf-ul-wada-is.mdx"
+    },
+    {
+     "title": "229- Permissibility of delaying return following Tawaf-ul-Wada\\` until after Dhul-Hijjah",
+     "level": 2,
+     "number": 229,
+     "book_pages": [
+      403,
+      404
+     ],
+     "path": "016-chapter-on-the-description-of-hajj-and-umrah/008-229-permissibility-of-delaying-return-following-tawaf-ul-wad.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the manner of Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    405,
+    405
+   ],
+   "path": "017-chapter-on-the-manner-of-hajj-and-umrah/index.mdx",
+   "children": [
+    {
+     "title": "(11) The manner of visiting Al-Madinah",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      405,
+      405
+     ],
+     "path": "017-chapter-on-the-manner-of-hajj-and-umrah/001-11-the-manner-of-visiting-al-madinah.mdx"
+    },
+    {
+     "title": "230- Things to be done by those visiting Al-Madinah Al-Munawwarah",
+     "level": 2,
+     "number": 230,
+     "book_pages": [
+      405,
+      407
+     ],
+     "path": "017-chapter-on-the-manner-of-hajj-and-umrah/002-230-things-to-be-done-by-those-visiting-al-madinah-al-munaww.mdx"
+    },
+    {
+     "title": "231- The manner of greeting the Messenger of Allah (peace be upon him)",
+     "level": 2,
+     "number": 231,
+     "book_pages": [
+      408,
+      413
+     ],
+     "path": "017-chapter-on-the-manner-of-hajj-and-umrah/003-231-the-manner-of-greeting-the-messenger-of-allah-peace-be-u.mdx"
+    },
+    {
+     "title": "232- Visiting Al-Masjid Al-Nabawy is Sunnah",
+     "level": 2,
+     "number": 232,
+     "book_pages": [
+      413,
+      415
+     ],
+     "path": "017-chapter-on-the-manner-of-hajj-and-umrah/004-232-visiting-al-masjid-al-nabawy-is-sunnah.mdx"
+    },
+    {
+     "title": "233- Visiting the grave of the Prophet (peace be upon him)",
+     "level": 2,
+     "number": 233,
+     "book_pages": [
+      416,
+      420
+     ],
+     "path": "017-chapter-on-the-manner-of-hajj-and-umrah/005-233-visiting-the-grave-of-the-prophet-peace-be-upon-him.mdx"
+    },
+    {
+     "title": "The ruling on tracking places where the prophets stayed or prayed to build Masjids or offer Salah there",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      421,
+      424
+     ],
+     "path": "017-chapter-on-the-manner-of-hajj-and-umrah/006-the-ruling-on-tracking-places-where-the-prophets-stayed-or-p.mdx"
+    }
+   ]
+  },
+  {
+   "title": "A chapter on the prescribed manner of performing Hajj and \\`Umrah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    425,
+    425
+   ],
+   "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/index.mdx",
+   "children": [
+    {
+     "title": "(12) The prescribed manner for \\`Umrah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      425,
+      425
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/001-12-the-prescribed-manner-for-umrah.mdx"
+    },
+    {
+     "title": "235- The rites of \\`Umrah (Lesser Pilgrimage)",
+     "level": 2,
+     "number": 235,
+     "book_pages": [
+      425,
+      430
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/002-235-the-rites-of-umrah-lesser-pilgrimage.mdx"
+    },
+    {
+     "title": "236- Ramadan is the best time to perform \\`Umrah",
+     "level": 2,
+     "number": 236,
+     "book_pages": [
+      431,
+      432
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/003-236-ramadan-is-the-best-time-to-perform-umrah.mdx"
+    },
+    {
+     "title": "237. repetition of \\`Umrah in ramadan",
+     "level": 2,
+     "number": 237,
+     "book_pages": [
+      432,
+      433
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/004-237-repetition-of-umrah-in-ramadan.mdx"
+    },
+    {
+     "title": "238- \\`Umrah of the Messenger in Rajab",
+     "level": 2,
+     "number": 238,
+     "book_pages": [
+      433,
+      433
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/005-238-umrah-of-the-messenger-in-rajab.mdx"
+    },
+    {
+     "title": "239. Ruling on cutting the hair after \\`Umrah",
+     "level": 2,
+     "number": 239,
+     "book_pages": [
+      434,
+      434
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/006-239-ruling-on-cutting-the-hair-after-umrah.mdx"
+    },
+    {
+     "title": "240. Ruling on wearing Makhit after six rounds of Sa\\`y due to ignorance of the ruling",
+     "level": 2,
+     "number": 240,
+     "book_pages": [
+      434,
+      435
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/007-240-ruling-on-wearing-makhit-after-six-rounds-of-sa-y-due-to.mdx"
+    },
+    {
+     "title": "241. Ruling on someone who becomes tired before finishing the Tawaf",
+     "level": 2,
+     "number": 241,
+     "book_pages": [
+      435,
+      436
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/008-241-ruling-on-someone-who-becomes-tired-before-finishing-the.mdx"
+    },
+    {
+     "title": "242. Ruling on forgetting to shave or cut the hair during \\`Umrah",
+     "level": 2,
+     "number": 242,
+     "book_pages": [
+      436,
+      438
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/009-242-ruling-on-forgetting-to-shave-or-cut-the-hair-during-umr.mdx"
+    },
+    {
+     "title": "243. Ruling on a woman taking menstruation prevention pills to perform \\`Umrah",
+     "level": 2,
+     "number": 243,
+     "book_pages": [
+      438,
+      442
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/010-243-ruling-on-a-woman-taking-menstruation-prevention-pills-t.mdx"
+    },
+    {
+     "title": "244. Ruling on tawaf-ul-Wada\\` during \\`Umrah",
+     "level": 2,
+     "number": 244,
+     "book_pages": [
+      442,
+      443
+     ],
+     "path": "018-a-chapter-on-the-prescribed-manner-of-performing-hajj-and-um/011-244-ruling-on-tawaf-ul-wada-during-umrah.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Missing Hajj and Ihsar",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    443,
+    443
+   ],
+   "path": "019-missing-hajj-and-ihsar.mdx"
+  }
+ ]
+}

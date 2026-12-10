@@ -1,0 +1,962 @@
+{
+ "volume": 20,
+ "source_pdf": "en_20_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 131,
+ "sections": [
+  {
+   "title": "Volume 20: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    1,
+    3
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r.mdx"
+  },
+  {
+   "title": "Book of Waqf",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    4,
+    4
+   ],
+   "path": "002-book-of-waqf/index.mdx",
+   "children": [
+    {
+     "title": "Ruling on transferring a Waqf (endowment) building if it has collapsed and is no longer fit for residence",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      4,
+      7
+     ],
+     "path": "002-book-of-waqf/001-ruling-on-transferring-a-waqf-endowment-building-if-it-has-c.mdx"
+    },
+    {
+     "title": "2. Ruling on transferring a Waqf if it is no longer beneficial",
+     "level": 2,
+     "number": 2,
+     "book_pages": [
+      8,
+      9
+     ],
+     "path": "002-book-of-waqf/002-2-ruling-on-transferring-a-waqf-if-it-is-no-longer-beneficia.mdx"
+    },
+    {
+     "title": "3. Ruling on transferring a Masjid if it is no longer of service",
+     "level": 2,
+     "number": 3,
+     "book_pages": [
+      10,
+      12
+     ],
+     "path": "002-book-of-waqf/003-3-ruling-on-transferring-a-masjid-if-it-is-no-longer-of-serv.mdx"
+    },
+    {
+     "title": "Ruling on spending the money donated to improve another aspect in the Masjid than the one specified",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      13,
+      13
+     ],
+     "path": "002-book-of-waqf/004-ruling-on-spending-the-money-donated-to-improve-another-aspe.mdx"
+    },
+    {
+     "title": "Ruling on transferring donations for one Masjid to another",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      14,
+      15
+     ],
+     "path": "002-book-of-waqf/005-ruling-on-transferring-donations-for-one-masjid-to-another.mdx"
+    },
+    {
+     "title": "Ruling on moving mus-hafs from one masjid to another if there is a need to do so",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      15,
+      15
+     ],
+     "path": "002-book-of-waqf/006-ruling-on-moving-mus-hafs-from-one-masjid-to-another-if-ther.mdx"
+    },
+    {
+     "title": "7- The ruling on Waqf for sons not daughters",
+     "level": 2,
+     "number": 7,
+     "book_pages": [
+      16,
+      17
+     ],
+     "path": "002-book-of-waqf/007-7-the-ruling-on-waqf-for-sons-not-daughters.mdx"
+    },
+    {
+     "title": "8- The soundest opinion is that daughters' children should not be deprived of Waqf",
+     "level": 2,
+     "number": 8,
+     "book_pages": [
+      18,
+      19
+     ],
+     "path": "002-book-of-waqf/008-8-the-soundest-opinion-is-that-daughters-children-should-not.mdx"
+    },
+    {
+     "title": "Ruling on receiving a fee for drawing water out of a well that is dedicated as Waqf",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      19,
+      20
+     ],
+     "path": "002-book-of-waqf/009-ruling-on-receiving-a-fee-for-drawing-water-out-of-a-well-th.mdx"
+    },
+    {
+     "title": "Permissibility of exchanging Waqf camels for cars",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      20,
+      20
+     ],
+     "path": "002-book-of-waqf/010-permissibility-of-exchanging-waqf-camels-for-cars.mdx"
+    },
+    {
+     "title": "11- The ruling on investing the property of Waqf",
+     "level": 2,
+     "number": 11,
+     "book_pages": [
+      21,
+      21
+     ],
+     "path": "002-book-of-waqf/011-11-the-ruling-on-investing-the-property-of-waqf.mdx"
+    },
+    {
+     "title": "Deputizing in Waqf",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      22,
+      22
+     ],
+     "path": "002-book-of-waqf/012-deputizing-in-waqf.mdx"
+    },
+    {
+     "title": "Zakah on the revenues of Waqf",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      23,
+      23
+     ],
+     "path": "002-book-of-waqf/013-zakah-on-the-revenues-of-waqf.mdx"
+    },
+    {
+     "title": "The ruling on changing the recipient of Waqf",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      24,
+      24
+     ],
+     "path": "002-book-of-waqf/014-the-ruling-on-changing-the-recipient-of-waqf.mdx"
+    },
+    {
+     "title": "Is it permissible to dedicate as Waqf the buildings that were built through loans from a Real Estate Bank",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      24,
+      25
+     ],
+     "path": "002-book-of-waqf/015-is-it-permissible-to-dedicate-as-waqf-the-buildings-that-wer.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Gifts and Grants",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    26,
+    27
+   ],
+   "path": "003-chapter-on-gifts-and-grants/index.mdx",
+   "children": [
+    {
+     "title": "Urging Muslims to donate some of their property to help needy Muslims",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      28,
+      37
+     ],
+     "path": "003-chapter-on-gifts-and-grants/001-urging-muslims-to-donate-some-of-their-property-to-help-need.mdx"
+    },
+    {
+     "title": "A call to support the High Commission for Aid to Bosnia and Herzegovina",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      38,
+      41
+     ],
+     "path": "003-chapter-on-gifts-and-grants/002-a-call-to-support-the-high-commission-for-aid-to-bosnia-and.mdx"
+    },
+    {
+     "title": "The ruling on a sister's gift to her brother",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      42,
+      42
+     ],
+     "path": "003-chapter-on-gifts-and-grants/003-the-ruling-on-a-sisters-gift-to-her-brother.mdx"
+    },
+    {
+     "title": "Sharing money among spouses to meet the family's needs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      42,
+      43
+     ],
+     "path": "003-chapter-on-gifts-and-grants/004-sharing-money-among-spouses-to-meet-the-familys-needs.mdx"
+    },
+    {
+     "title": "Taking the wife's salary with her consent",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      43,
+      44
+     ],
+     "path": "003-chapter-on-gifts-and-grants/005-taking-the-wifes-salary-with-her-consent.mdx"
+    },
+    {
+     "title": "21- Permissibility of giving a gift to help one's son get married",
+     "level": 2,
+     "number": 21,
+     "book_pages": [
+      44,
+      45
+     ],
+     "path": "003-chapter-on-gifts-and-grants/006-21-permissibility-of-giving-a-gift-to-help-ones-son-get-marr.mdx"
+    },
+    {
+     "title": "22- Parents are to give their sons double the portion of the gifts that they give their daughters",
+     "level": 2,
+     "number": 22,
+     "book_pages": [
+      46,
+      49
+     ],
+     "path": "003-chapter-on-gifts-and-grants/007-22-parents-are-to-give-their-sons-double-the-portion-of-the.mdx"
+    },
+    {
+     "title": "Obligation of being just with one's children",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      49,
+      50
+     ],
+     "path": "003-chapter-on-gifts-and-grants/008-obligation-of-being-just-with-ones-children.mdx"
+    },
+    {
+     "title": "Being just to one's children is obligatory",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      50,
+      53
+     ],
+     "path": "003-chapter-on-gifts-and-grants/009-being-just-to-ones-children-is-obligatory.mdx"
+    },
+    {
+     "title": "The juristic ruling on giving the house furniture to one's sons and depriving the daughters",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      54,
+      54
+     ],
+     "path": "003-chapter-on-gifts-and-grants/010-the-juristic-ruling-on-giving-the-house-furniture-to-ones-so.mdx"
+    },
+    {
+     "title": "29 - The juristic ruling on giving the only son a gift and depriving his sisters",
+     "level": 2,
+     "number": 29,
+     "book_pages": [
+      55,
+      58
+     ],
+     "path": "003-chapter-on-gifts-and-grants/011-29-the-juristic-ruling-on-giving-the-only-son-a-gift-and-dep.mdx"
+    },
+    {
+     "title": "The Ruling On Distributing the property among sons and excluding daughters",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      58,
+      59
+     ],
+     "path": "003-chapter-on-gifts-and-grants/012-the-ruling-on-distributing-the-property-among-sons-and-exclu.mdx"
+    },
+    {
+     "title": "There is no blame in interceding for a son",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      60,
+      61
+     ],
+     "path": "003-chapter-on-gifts-and-grants/013-there-is-no-blame-in-interceding-for-a-son.mdx"
+    },
+    {
+     "title": "The permissibility of accepting gifts for those who do good deeds",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      62,
+      62
+     ],
+     "path": "003-chapter-on-gifts-and-grants/014-the-permissibility-of-accepting-gifts-for-those-who-do-good.mdx"
+    },
+    {
+     "title": "Accepting Gifts",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      62,
+      63
+     ],
+     "path": "003-chapter-on-gifts-and-grants/015-accepting-gifts.mdx"
+    },
+    {
+     "title": "Teachers' rejecting gifts",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      63,
+      64
+     ],
+     "path": "003-chapter-on-gifts-and-grants/016-teachers-rejecting-gifts.mdx"
+    },
+    {
+     "title": "Permissibility of accepting gifts after completing a job",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      64,
+      64
+     ],
+     "path": "003-chapter-on-gifts-and-grants/017-permissibility-of-accepting-gifts-after-completing-a-job.mdx"
+    },
+    {
+     "title": "The prohibition of accepting bribes in the guise of gifts",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      65,
+      66
+     ],
+     "path": "003-chapter-on-gifts-and-grants/018-the-prohibition-of-accepting-bribes-in-the-guise-of-gifts.mdx"
+    },
+    {
+     "title": "The Prohibition of taking back or purchasing a gift",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      66,
+      67
+     ],
+     "path": "003-chapter-on-gifts-and-grants/019-the-prohibition-of-taking-back-or-purchasing-a-gift.mdx"
+    },
+    {
+     "title": "The prohibition of taking a gift back except for what a father gives to his child",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      67,
+      68
+     ],
+     "path": "003-chapter-on-gifts-and-grants/020-the-prohibition-of-taking-a-gift-back-except-for-what-a-fath.mdx"
+    },
+    {
+     "title": "Ruling on a father taking back a gift from his son",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      68,
+      69
+     ],
+     "path": "003-chapter-on-gifts-and-grants/021-ruling-on-a-father-taking-back-a-gift-from-his-son.mdx"
+    },
+    {
+     "title": "Prohibition of asking one's parents to carry out their promise of giving him a gift",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      69,
+      70
+     ],
+     "path": "003-chapter-on-gifts-and-grants/022-prohibition-of-asking-ones-parents-to-carry-out-their-promis.mdx"
+    },
+    {
+     "title": "Guardians may only take what is equal to living expenses from the Sadaqah given to an orphan",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      70,
+      71
+     ],
+     "path": "003-chapter-on-gifts-and-grants/023-guardians-may-only-take-what-is-equal-to-living-expenses-fro.mdx"
+    },
+    {
+     "title": "Ruling on blood donation",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      71,
+      71
+     ],
+     "path": "003-chapter-on-gifts-and-grants/024-ruling-on-blood-donation.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter of wills",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    72,
+    72
+   ],
+   "path": "004-chapter-of-wills/index.mdx",
+   "children": [
+    {
+     "title": "Will's limit and time",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      72,
+      76
+     ],
+     "path": "004-chapter-of-wills/001-wills-limit-and-time.mdx"
+    },
+    {
+     "title": "Bequest: ruling and textual evidence",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      76,
+      78
+     ],
+     "path": "004-chapter-of-wills/002-bequest-ruling-and-textual-evidence.mdx"
+    },
+    {
+     "title": "47- Definition of unfair will",
+     "level": 2,
+     "number": 47,
+     "book_pages": [
+      79,
+      80
+     ],
+     "path": "004-chapter-of-wills/003-47-definition-of-unfair-will.mdx"
+    },
+    {
+     "title": "48. The best channels of spending a bequest",
+     "level": 2,
+     "number": 48,
+     "book_pages": [
+      81,
+      81
+     ],
+     "path": "004-chapter-of-wills/004-48-the-best-channels-of-spending-a-bequest.mdx"
+    },
+    {
+     "title": "Bequest to charitable means",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      82,
+      83
+     ],
+     "path": "004-chapter-of-wills/005-bequest-to-charitable-means.mdx"
+    },
+    {
+     "title": "50. The will that opposes the Shari\\`ah is invalid",
+     "level": 2,
+     "number": 50,
+     "book_pages": [
+      84,
+      86
+     ],
+     "path": "004-chapter-of-wills/006-50-the-will-that-opposes-the-shari-ah-is-invalid.mdx"
+    },
+    {
+     "title": "He died without leaving a will",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      87,
+      87
+     ],
+     "path": "004-chapter-of-wills/007-he-died-without-leaving-a-will.mdx"
+    },
+    {
+     "title": "The ruling on making a bequest that is less than one third",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      88,
+      89
+     ],
+     "path": "004-chapter-of-wills/008-the-ruling-on-making-a-bequest-that-is-less-than-one-third.mdx"
+    },
+    {
+     "title": "53- When a bequest is made to free a slave, it should be from the third of the total inheritance",
+     "level": 2,
+     "number": 53,
+     "book_pages": [
+      90,
+      91
+     ],
+     "path": "004-chapter-of-wills/009-53-when-a-bequest-is-made-to-free-a-slave-it-should-be-from.mdx"
+    },
+    {
+     "title": "54- There should be no will for an heir",
+     "level": 2,
+     "number": 54,
+     "book_pages": [
+      92,
+      93
+     ],
+     "path": "004-chapter-of-wills/010-54-there-should-be-no-will-for-an-heir.mdx"
+    },
+    {
+     "title": "It is not permissible to give inheritance to a specific son",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      94,
+      95
+     ],
+     "path": "004-chapter-of-wills/011-it-is-not-permissible-to-give-inheritance-to-a-specific-son.mdx"
+    },
+    {
+     "title": "It is all right to use interest in helping poor heirs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      96,
+      97
+     ],
+     "path": "004-chapter-of-wills/012-it-is-all-right-to-use-interest-in-helping-poor-heirs.mdx"
+    },
+    {
+     "title": "Ruling on bequeathing to hold banquets after death",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      98,
+      98
+     ],
+     "path": "004-chapter-of-wills/013-ruling-on-bequeathing-to-hold-banquets-after-death.mdx"
+    },
+    {
+     "title": "It is obligatory to adhere to the bequest of the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      99,
+      101
+     ],
+     "path": "004-chapter-of-wills/014-it-is-obligatory-to-adhere-to-the-bequest-of-the-deceased.mdx"
+    },
+    {
+     "title": "Bequeath for a daughter to marry her cousin",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      101,
+      102
+     ],
+     "path": "004-chapter-of-wills/015-bequeath-for-a-daughter-to-marry-her-cousin.mdx"
+    },
+    {
+     "title": "Fixing the executor's salary",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      102,
+      104
+     ],
+     "path": "004-chapter-of-wills/016-fixing-the-executors-salary.mdx"
+    },
+    {
+     "title": "An executor has to do what is more fitting for minors",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      104,
+      106
+     ],
+     "path": "004-chapter-of-wills/017-an-executor-has-to-do-what-is-more-fitting-for-minors.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on inheritance",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    107,
+    107
+   ],
+   "path": "005-chapter-on-inheritance/index.mdx",
+   "children": [
+    {
+     "title": "64- Al-Fawa'id Al-Jaliyyah Fi Al-Mabahith Al-Fardiyyah",
+     "level": 2,
+     "number": 64,
+     "book_pages": [
+      107,
+      110
+     ],
+     "path": "005-chapter-on-inheritance/001-64-al-fawaid-al-jaliyyah-fi-al-mabahith-al-fardiyyah.mdx"
+    },
+    {
+     "title": "65- An introduction to the virtues of science of inheritance",
+     "level": 2,
+     "number": 65,
+     "book_pages": [
+      110,
+      112
+     ],
+     "path": "005-chapter-on-inheritance/002-65-an-introduction-to-the-virtues-of-science-of-inheritance.mdx"
+    },
+    {
+     "title": "66- Chapter of the reasons for receiving inheritance",
+     "level": 2,
+     "number": 66,
+     "book_pages": [
+      113,
+      114
+     ],
+     "path": "005-chapter-on-inheritance/003-66-chapter-of-the-reasons-for-receiving-inheritance.mdx"
+    },
+    {
+     "title": "67- Chapter on disinheritance",
+     "level": 2,
+     "number": 67,
+     "book_pages": [
+      115,
+      116
+     ],
+     "path": "005-chapter-on-inheritance/004-67-chapter-on-disinheritance.mdx"
+    },
+    {
+     "title": "68- Chapter on Male inheritors",
+     "level": 2,
+     "number": 68,
+     "book_pages": [
+      116,
+      116
+     ],
+     "path": "005-chapter-on-inheritance/005-68-chapter-on-male-inheritors.mdx"
+    },
+    {
+     "title": "Chapter on female inheritors",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      116,
+      117
+     ],
+     "path": "005-chapter-on-inheritance/006-chapter-on-female-inheritors.mdx"
+    },
+    {
+     "title": "70- Book of Furud stated by the Qur'an",
+     "level": 2,
+     "number": 70,
+     "book_pages": [
+      117,
+      118
+     ],
+     "path": "005-chapter-on-inheritance/007-70-book-of-furud-stated-by-the-quran.mdx"
+    },
+    {
+     "title": "71- Chapter on those who inherit one-half",
+     "level": 2,
+     "number": 71,
+     "book_pages": [
+      118,
+      119
+     ],
+     "path": "005-chapter-on-inheritance/008-71-chapter-on-those-who-inherit-one-half.mdx"
+    },
+    {
+     "title": "72- Book of inheritors of one fourth",
+     "level": 2,
+     "number": 72,
+     "book_pages": [
+      119,
+      119
+     ],
+     "path": "005-chapter-on-inheritance/009-72-book-of-inheritors-of-one-fourth.mdx"
+    },
+    {
+     "title": "73- Book of inheritors of one eighth",
+     "level": 2,
+     "number": 73,
+     "book_pages": [
+      119,
+      119
+     ],
+     "path": "005-chapter-on-inheritance/010-73-book-of-inheritors-of-one-eighth.mdx"
+    },
+    {
+     "title": "74- Book of the inheritors of two thirds",
+     "level": 2,
+     "number": 74,
+     "book_pages": [
+      120,
+      120
+     ],
+     "path": "005-chapter-on-inheritance/011-74-book-of-the-inheritors-of-two-thirds.mdx"
+    },
+    {
+     "title": "75- Book on the inheritors of one third",
+     "level": 2,
+     "number": 75,
+     "book_pages": [
+      121,
+      121
+     ],
+     "path": "005-chapter-on-inheritance/012-75-book-on-the-inheritors-of-one-third.mdx"
+    },
+    {
+     "title": "76- Book on the inheritors of one sixth",
+     "level": 2,
+     "number": 76,
+     "book_pages": [
+      122,
+      123
+     ],
+     "path": "005-chapter-on-inheritance/013-76-book-on-the-inheritors-of-one-sixth.mdx"
+    },
+    {
+     "title": "77- Book of Ta\\`sib",
+     "level": 2,
+     "number": 77,
+     "book_pages": [
+      124,
+      127
+     ],
+     "path": "005-chapter-on-inheritance/014-77-book-of-ta-sib.mdx"
+    },
+    {
+     "title": "78- Benefits",
+     "level": 2,
+     "number": 78,
+     "book_pages": [
+      127,
+      128
+     ],
+     "path": "005-chapter-on-inheritance/015-78-benefits.mdx"
+    },
+    {
+     "title": "79- A Chapter on exclusion from inheritance",
+     "level": 2,
+     "number": 79,
+     "book_pages": [
+      128,
+      130
+     ],
+     "path": "005-chapter-on-inheritance/016-79-a-chapter-on-exclusion-from-inheritance/index.mdx",
+     "children": [
+      {
+       "title": "There are two notes: First:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        130,
+        131
+       ],
+       "path": "005-chapter-on-inheritance/016-79-a-chapter-on-exclusion-from-inheritance/001-there-are-two-notes-first.mdx"
+      },
+      {
+       "title": "Second note:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        131,
+        131
+       ],
+       "path": "005-chapter-on-inheritance/016-79-a-chapter-on-exclusion-from-inheritance/002-second-note.mdx"
+      }
+     ]
+    },
+    {
+     "title": "80- Chapter on Al-Mushrakah",
+     "level": 2,
+     "number": 80,
+     "book_pages": [
+      131,
+      132
+     ],
+     "path": "005-chapter-on-inheritance/017-80-chapter-on-al-mushrakah.mdx"
+    },
+    {
+     "title": "81- A Chapter on grandfathers and brothers",
+     "level": 2,
+     "number": 81,
+     "book_pages": [
+      132,
+      138
+     ],
+     "path": "005-chapter-on-inheritance/018-81-a-chapter-on-grandfathers-and-brothers/index.mdx",
+     "children": [
+      {
+       "title": "Chapter on Al-Akdariyyah Case",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        138,
+        138
+       ],
+       "path": "005-chapter-on-inheritance/018-81-a-chapter-on-grandfathers-and-brothers/001-chapter-on-al-akdariyyah-case.mdx"
+      },
+      {
+       "title": "Chapter on calculating the prescribed shares of inheritance",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        139,
+        148
+       ],
+       "path": "005-chapter-on-inheritance/018-81-a-chapter-on-grandfathers-and-brothers/002-chapter-on-calculating-the-prescribed-shares-of-inheritance.mdx"
+      }
+     ]
+    },
+    {
+     "title": "84- Chapter on Munasakhah",
+     "level": 2,
+     "number": 84,
+     "book_pages": [
+      149,
+      153
+     ],
+     "path": "005-chapter-on-inheritance/019-84-chapter-on-munasakhah.mdx"
+    },
+    {
+     "title": "Chapter on distributing estates among heirs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      153,
+      160
+     ],
+     "path": "005-chapter-on-inheritance/020-chapter-on-distributing-estates-among-heirs.mdx"
+    },
+    {
+     "title": "86- Chapter on the inheritance share of \"Khuntha Mushkal\", fetus and missing person",
+     "level": 2,
+     "number": 86,
+     "book_pages": [
+      160,
+      166
+     ],
+     "path": "005-chapter-on-inheritance/021-86-chapter-on-the-inheritance-share-of-khuntha-mushkal-fetus/index.mdx",
+     "children": [
+      {
+       "title": "Chapter on the Ruling of pregnancy",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        167,
+        170
+       ],
+       "path": "005-chapter-on-inheritance/021-86-chapter-on-the-inheritance-share-of-khuntha-mushkal-fetus/001-chapter-on-the-ruling-of-pregnancy.mdx"
+      }
+     ]
+    },
+    {
+     "title": "88- Chapter on the rulings of a missing person",
+     "level": 2,
+     "number": 88,
+     "book_pages": [
+      171,
+      173
+     ],
+     "path": "005-chapter-on-inheritance/022-88-chapter-on-the-rulings-of-a-missing-person.mdx"
+    },
+    {
+     "title": "89- Chapter on the inheritance of the drowned and their likes",
+     "level": 2,
+     "number": 89,
+     "book_pages": [
+      173,
+      177
+     ],
+     "path": "005-chapter-on-inheritance/023-89-chapter-on-the-inheritance-of-the-drowned-and-their-likes.mdx"
+    },
+    {
+     "title": "91- Book of cognates' portion of inheritance",
+     "level": 2,
+     "number": 91,
+     "book_pages": [
+      183,
+      191
+     ],
+     "path": "005-chapter-on-inheritance/024-91-book-of-cognates-portion-of-inheritance.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the Exclusion from Inheritance",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    192,
+    192
+   ],
+   "path": "006-chapter-on-the-exclusion-from-inheritance/index.mdx",
+   "children": [
+    {
+     "title": "A father excludes the brethren from inheritance",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      192,
+      195
+     ],
+     "path": "006-chapter-on-the-exclusion-from-inheritance/001-a-father-excludes-the-brethren-from-inheritance.mdx"
+    },
+    {
+     "title": "The Sister excludes the sons of a brother from inheritance",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      195,
+      196
+     ],
+     "path": "006-chapter-on-the-exclusion-from-inheritance/002-the-sister-excludes-the-sons-of-a-brother-from-inheritance.mdx"
+    }
+   ]
+  }
+ ]
+}

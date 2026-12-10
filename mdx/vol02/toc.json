@@ -1,0 +1,616 @@
+{
+ "volume": 2,
+ "source_pdf": "en_02_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 185,
+ "sections": [
+  {
+   "title": "Volume 2: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    null,
+    null
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/index.mdx",
+   "children": [
+    {
+     "title": "The Meaning of 'La ilaha illa Allah'",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      1,
+      7
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/001-the-meaning-of-la-ilaha-illa-allah.mdx"
+    },
+    {
+     "title": "Essence of Tawhid and Shirk",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      8,
+      29
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/002-essence-of-tawhid-and-shirk.mdx"
+    },
+    {
+     "title": "Types of Tawhid Revealed to Allah's Messengers (peace be upon them)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      30,
+      40
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/003-types-of-tawhid-revealed-to-allahs-messengers-peace-be-upon.mdx"
+    },
+    {
+     "title": "The Tawhid preached by the Prophets versus Kufr and Shirk",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      41,
+      73
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/004-the-tawhid-preached-by-the-prophets-versus-kufr-and-shirk.mdx"
+    },
+    {
+     "title": "Commentary on Al-\\`Aqidah Al-Tahawiyyah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      74,
+      88
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-commentary-on-al-aqidah-al-tahawiyyah.mdx"
+    },
+    {
+     "title": "The meaning of \"Al-Ma\\`iyyah\" and standing up in honor of another",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      89,
+      93
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/006-the-meaning-of-al-ma-iyyah-and-standing-up-in-honor-of-anoth.mdx"
+    },
+    {
+     "title": "The Sunni Creed in respect of the Divine Attribute of Istiwa' (Allah's rising over the Throne in a manner that befits Him)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      94,
+      97
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/007-the-sunni-creed-in-respect-of-the-divine-attribute-of-istiwa.mdx"
+    },
+    {
+     "title": "A Commentary and Explanation of an Article by Dr. Muhiy Al-Din Al-Safy entitled \"In Order to be the Most Powerful Ummah\" about Allah's Attributes",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      98,
+      104
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/008-a-commentary-and-explanation-of-an-article-by-dr-muhiy-al-di.mdx"
+    },
+    {
+     "title": "Response to a question regarding Allah (may he be Exalted) Being Up and Above",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      105,
+      107
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/009-response-to-a-question-regarding-allah-may-he-be-exalted-bei.mdx"
+    },
+    {
+     "title": "Ruling on seeking help from other than Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      108,
+      115
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/010-ruling-on-seeking-help-from-other-than-allah.mdx"
+    },
+    {
+     "title": "Focusing on some matters related to swearing by other than Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      116,
+      117
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/011-focusing-on-some-matters-related-to-swearing-by-other-than-a.mdx"
+    },
+    {
+     "title": "The prohibition of taking oaths by anyone other than Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      117,
+      117
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/012-the-prohibition-of-taking-oaths-by-anyone-other-than-allah.mdx"
+    },
+    {
+     "title": "Ruling on visiting, consulting, and believing soothsayers and the like",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      118,
+      122
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/013-ruling-on-visiting-consulting-and-believing-soothsayers-and.mdx"
+    },
+    {
+     "title": "A Legal Elaboration on Believing in Horoscopes",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      123,
+      125
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/014-a-legal-elaboration-on-believing-in-horoscopes.mdx"
+    },
+    {
+     "title": "Necessity of approaching Allah with Tawbah and supplication in adversity",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      126,
+      132
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/015-necessity-of-approaching-allah-with-tawbah-and-supplication.mdx"
+    },
+    {
+     "title": "Sanctity of the Noble Qur'an",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      133,
+      135
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/016-sanctity-of-the-noble-quran.mdx"
+    },
+    {
+     "title": "False Belief That Some Ayahs (Qur'anic verses) bring good and prevent harm",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      136,
+      137
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/017-false-belief-that-some-ayahs-quranic-verses-bring-good-and-p.mdx"
+    },
+    {
+     "title": "General Advice",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      138,
+      143
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/018-general-advice.mdx"
+    },
+    {
+     "title": "An Advice to All Muslims",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      144,
+      153
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/019-an-advice-to-all-muslims.mdx"
+    },
+    {
+     "title": "Advice and Guiding Outline",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      154,
+      160
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/020-advice-and-guiding-outline/index.mdx",
+     "children": [
+      {
+       "title": "general advice to the leaders of Islamic countries and all Muslims",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        161,
+        165
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/020-advice-and-guiding-outline/001-general-advice-to-the-leaders-of-islamic-countries-and-all-m.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Speech to the Summit of the Islamic Summit Conference",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      166,
+      172
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/021-speech-to-the-summit-of-the-islamic-summit-conference.mdx"
+    },
+    {
+     "title": "There is no Brotherhood between Muslims and Disbelievers and the Only True Religion is Islam",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      173,
+      177
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/022-there-is-no-brotherhood-between-muslims-and-disbelievers-and.mdx"
+    },
+    {
+     "title": "Opposing the Enemies among the Jews, Mushriks, and other Non-Muslims",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      178,
+      189
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/023-opposing-the-enemies-among-the-jews-mushriks-and-other-non-m.mdx"
+    },
+    {
+     "title": "Islamic Solidarity",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      190,
+      202
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/024-islamic-solidarity.mdx"
+    },
+    {
+     "title": "Islam and Its MeritsIntroduction",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      203,
+      215
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/025-islam-and-its-meritsintroduction.mdx"
+    },
+    {
+     "title": "Shari\\`ah: Merits and Man's Need for It",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      216,
+      250
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/026-shari-ah-merits-and-mans-need-for-it.mdx"
+    },
+    {
+     "title": "true Adherence to Islam is The Cause of Victory and Salvation in The Hereafter",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      251,
+      257
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/027-true-adherence-to-islam-is-the-cause-of-victory-and-salvatio.mdx"
+    },
+    {
+     "title": "In the Shade of Shari\\`ah Security and Life are Guaranteed",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      258,
+      276
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/028-in-the-shade-of-shari-ah-security-and-life-are-guaranteed.mdx"
+    },
+    {
+     "title": "Islam as the true religion above all others",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      277,
+      282
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/029-islam-as-the-true-religion-above-all-others.mdx"
+    },
+    {
+     "title": "Piety is the reason behind every good",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      283,
+      294
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/030-piety-is-the-reason-behind-every-good.mdx"
+    },
+    {
+     "title": "The knowledge of the Religious Rulings is the Most Important Obligation",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      295,
+      300
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/031-the-knowledge-of-the-religious-rulings-is-the-most-important.mdx"
+    },
+    {
+     "title": "Knowledge and Morals of Scholars",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      301,
+      315
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/032-knowledge-and-morals-of-scholars.mdx"
+    },
+    {
+     "title": "In Pursuit of Knowledge",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      316,
+      321
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/033-in-pursuit-of-knowledge.mdx"
+    },
+    {
+     "title": "A Piece of Advice to Seekers of Knowledge",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      322,
+      324
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/034-a-piece-of-advice-to-seekers-of-knowledge.mdx"
+    },
+    {
+     "title": "Ruling on learning and teaching positive law",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      325,
+      331
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/035-ruling-on-learning-and-teaching-positive-law.mdx"
+    },
+    {
+     "title": "A speech delivered at the first Conference for Da\\`wah and Du\\`ah held in Madinah in 1397 A.H.",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      332,
+      340
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/036-a-speech-delivered-at-the-first-conference-for-da-wah-and-du.mdx"
+    },
+    {
+     "title": "Da\\`wah to Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      341,
+      343
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/037-da-wah-to-allah.mdx"
+    },
+    {
+     "title": "The Impact of Da\\`wah on the Society",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      344,
+      347
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/038-the-impact-of-da-wah-on-the-society.mdx"
+    },
+    {
+     "title": "This is NOT the Proper way to Reform, O Hamad!",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      347,
+      351
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/039-this-is-not-the-proper-way-to-reform-o-hamad.mdx"
+    },
+    {
+     "title": "Da\\`wah to Allah is truly different from that, O Salih!",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      352,
+      359
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/040-da-wah-to-allah-is-truly-different-from-that-o-salih.mdx"
+    },
+    {
+     "title": "Islamic Movements and the Role of Youth",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      360,
+      369
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/041-islamic-movements-and-the-role-of-youth.mdx"
+    },
+    {
+     "title": "muslim minorities: Their conditions and hopes",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      370,
+      379
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/042-muslim-minorities-their-conditions-and-hopes.mdx"
+    },
+    {
+     "title": "A Reply to the Claims of BBC",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      380,
+      380
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/043-a-reply-to-the-claims-of-bbc/index.mdx",
+     "children": [
+      {
+       "title": "Refutal",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        380,
+        380
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/043-a-reply-to-the-claims-of-bbc/001-refutal.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Status of the Messenger and his knowing the Ghayb",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      381,
+      383
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/044-status-of-the-messenger-and-his-knowing-the-ghayb.mdx"
+    },
+    {
+     "title": "Answers to different questions on the amulets containing Qur'anic Ayahs and other things related to the Messenger of Allah (peace be upon him)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      383,
+      392
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/045-answers-to-different-questions-on-the-amulets-containing-qur/index.mdx",
+     "children": [
+      {
+       "title": "An important warning:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        392,
+        395
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/045-answers-to-different-questions-on-the-amulets-containing-qur/001-an-important-warning.mdx"
+      }
+     ]
+    },
+    {
+     "title": "The Permissibility of invoking peace and blessings on the Prophet (May peace and blessings be upon him) in a complete form and the undesirability of referring to it with a letter or more",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      396,
+      399
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/046-the-permissibility-of-invoking-peace-and-blessings-on-the-pr.mdx"
+    },
+    {
+     "title": "A warning against Rashad Khalifa's rejection of the purified Sunnah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      400,
+      404
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/047-a-warning-against-rashad-khalifas-rejection-of-the-purified.mdx"
+    },
+    {
+     "title": "An important warning against the extreme estimation of the Prophet (peace be upon him) and the Al-Haramayn Al-Sharifayn (the Two Sacred Mosques: the Sacred Mosque in Makkah and the Prophet's Mosque in Madinah)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      405,
+      410
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/048-an-important-warning-against-the-extreme-estimation-of-the-p.mdx"
+    },
+    {
+     "title": "An Important Warning Against A Poem Entitled \"The Visit\"",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      410,
+      413
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/049-an-important-warning-against-a-poem-entitled-the-visit.mdx"
+    },
+    {
+     "title": "A Call from the Islamic University in Al-Madinah Al-Munawwarah to All Muslims, Arab and non-Arab, everywhere",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      413,
+      429
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/050-a-call-from-the-islamic-university-in-al-madinah-al-munawwar.mdx"
+    },
+    {
+     "title": "The merit of Jihad (fighting/striving in the Cause of Allah) and Mujahids (those striving/fighting in the Cause of Allah)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      430,
+      436
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/051-the-merit-of-jihad-fighting-striving-in-the-cause-of-allah-a/index.mdx",
+     "children": [
+      {
+       "title": "the purpose of Jihad",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        436,
+        440
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/051-the-merit-of-jihad-fighting-striving-in-the-cause-of-allah-a/001-the-purpose-of-jihad.mdx"
+      },
+      {
+       "title": "Obligation of preparing against enemies",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        441,
+        445
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/051-the-merit-of-jihad-fighting-striving-in-the-cause-of-allah-a/002-obligation-of-preparing-against-enemies.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Merit of Ribat and guarding in the Cause of Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      445,
+      448
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/052-merit-of-ribat-and-guarding-in-the-cause-of-allah.mdx"
+    },
+    {
+     "title": "An interview by the Pakistani magazine: “Takbir” Conducted with His Eminence Shaykh ‘Abdul ‘Aziz ibn ‘Abdullah ibn Baz",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      448,
+      455
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/053-an-interview-by-the-pakistani-magazine-takbir-conducted-with.mdx"
+    }
+   ]
+  }
+ ]
+}

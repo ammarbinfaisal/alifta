@@ -1,0 +1,954 @@
+{
+ "volume": 7,
+ "source_pdf": "en_07_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 209,
+ "sections": [
+  {
+   "title": "Volume 7: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    null,
+    null
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/index.mdx",
+   "children": [
+    {
+     "title": "Reasons for Allah's Victory of the believers over their enemies",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      1,
+      5
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/001-reasons-for-allahs-victory-of-the-believers-over-their-enemi/index.mdx",
+     "children": [
+      {
+       "title": "To proceed,",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        5,
+        21
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/001-reasons-for-allahs-victory-of-the-believers-over-their-enemi/001-to-proceed.mdx"
+      }
+     ]
+    },
+    {
+     "title": "It is the duty of Islamic governments to return to the Qur'an and the Sunnah of the Messenger (peace be upon him)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      22,
+      25
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/002-it-is-the-duty-of-islamic-governments-to-return-to-the-quran.mdx"
+    },
+    {
+     "title": "The religion in the Sight of Allah is Islam",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      26,
+      29
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/003-the-religion-in-the-sight-of-allah-is-islam.mdx"
+    },
+    {
+     "title": "The First Pillar of Islam: Definition and Prerequisites",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      30,
+      42
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/004-the-first-pillar-of-islam-definition-and-prerequisites.mdx"
+    },
+    {
+     "title": "Creedal Questions and Answers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      43,
+      67
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-creedal-questions-and-answers/index.mdx",
+     "children": [
+      {
+       "title": "Ruling on drawing closer to Jinn, prophets, etc.",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        67,
+        77
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-creedal-questions-and-answers/001-ruling-on-drawing-closer-to-jinn-prophets-etc.mdx"
+      },
+      {
+       "title": "The thirteenth question:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        77,
+        81
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-creedal-questions-and-answers/002-the-thirteenth-question.mdx"
+      },
+      {
+       "title": "The fourteenth question:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        81,
+        83
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-creedal-questions-and-answers/003-the-fourteenth-question.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Important Piece of Advice to the Islamic Ummah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      84,
+      114
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/006-important-piece-of-advice-to-the-islamic-ummah.mdx"
+    },
+    {
+     "title": "Obeying rulers and scholars in Ma\\`ruf to set things right",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      115,
+      122
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/007-obeying-rulers-and-scholars-in-ma-ruf-to-set-things-right.mdx"
+    },
+    {
+     "title": "A private conversation about some important issues",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      123,
+      128
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/008-a-private-conversation-about-some-important-issues.mdx"
+    },
+    {
+     "title": "Ruling on Tawassul through the honor of the Prophet",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      129,
+      131
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/009-ruling-on-tawassul-through-the-honor-of-the-prophet.mdx"
+    },
+    {
+     "title": "Clarifying those excused for ignorance in matters of \\`Aqidah and Fiqh",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      132,
+      136
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/010-clarifying-those-excused-for-ignorance-in-matters-of-aqidah.mdx"
+    },
+    {
+     "title": "Ruling on keeping away from one's mother",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      137,
+      138
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/011-ruling-on-keeping-away-from-ones-mother.mdx"
+    },
+    {
+     "title": "Describing the Muslim Ummah of illiteracy",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      139,
+      140
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/012-describing-the-muslim-ummah-of-illiteracy.mdx"
+    },
+    {
+     "title": "The reward of the patient in this world and in the hereafter",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      141,
+      142
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/013-the-reward-of-the-patient-in-this-world-and-in-the-hereafter.mdx"
+    },
+    {
+     "title": "Ruling on seeking help of sorcerers to remove Sihr",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      143,
+      143
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/014-ruling-on-seeking-help-of-sorcerers-to-remove-sihr.mdx"
+    },
+    {
+     "title": "Invoking curses upon others is a major sin",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      144,
+      144
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/015-invoking-curses-upon-others-is-a-major-sin.mdx"
+    },
+    {
+     "title": "Ruling on killing insects found at home such as ants and cockroaches",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      145,
+      145
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/016-ruling-on-killing-insects-found-at-home-such-as-ants-and-coc.mdx"
+    },
+    {
+     "title": "Encouraging patience and endurance at times of adversity",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      146,
+      148
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/017-encouraging-patience-and-endurance-at-times-of-adversity.mdx"
+    },
+    {
+     "title": "The Four Juristic Schools and their authenticity",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      149,
+      149
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/018-the-four-juristic-schools-and-their-authenticity.mdx"
+    },
+    {
+     "title": "Islamic Morals",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      150,
+      174
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/019-islamic-morals.mdx"
+    },
+    {
+     "title": "Questions on the lecture entitled: Islamic Manners",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      175,
+      175
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/020-questions-on-the-lecture-entitled-islamic-manners.mdx"
+    },
+    {
+     "title": "The ruling on joining religious parties",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      176,
+      187
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/021-the-ruling-on-joining-religious-parties.mdx"
+    },
+    {
+     "title": "The morals of the believing men and women",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      188,
+      194
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/022-the-morals-of-the-believing-men-and-women.mdx"
+    },
+    {
+     "title": "Islamic Ethics",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      195,
+      199
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/023-islamic-ethics.mdx"
+    },
+    {
+     "title": "The virtue of knowledge and the honor of scholars",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      200,
+      212
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/024-the-virtue-of-knowledge-and-the-honor-of-scholars.mdx"
+    },
+    {
+     "title": "Responsibilities of the Seekers of Knowledge",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      213,
+      226
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/025-responsibilities-of-the-seekers-of-knowledge/index.mdx",
+     "children": [
+      {
+       "title": "Questions",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        226,
+        239
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/025-responsibilities-of-the-seekers-of-knowledge/001-questions.mdx"
+      },
+      {
+       "title": "The seventh question:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        239,
+        242
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/025-responsibilities-of-the-seekers-of-knowledge/002-the-seventh-question.mdx"
+      }
+     ]
+    },
+    {
+     "title": "A Word of Advice for Students and Others",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      243,
+      251
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/026-a-word-of-advice-for-students-and-others.mdx"
+    },
+    {
+     "title": "General advice for the Muslims of Pakistan and others",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      252,
+      254
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/027-general-advice-for-the-muslims-of-pakistan-and-others.mdx"
+    },
+    {
+     "title": "The religious duty on Muslims to cooperate and unite against their enemies",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      255,
+      260
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/028-the-religious-duty-on-muslims-to-cooperate-and-unite-against.mdx"
+    },
+    {
+     "title": "The wisdom of Da\\`y and the morals of those who receive Da\\`wah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      261,
+      281
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/029-the-wisdom-of-da-y-and-the-morals-of-those-who-receive-da-wa/index.mdx",
+     "children": [
+      {
+       "title": "Answers to some questions posed after lecture",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        282,
+        293
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/029-the-wisdom-of-da-y-and-the-morals-of-those-who-receive-da-wa/001-answers-to-some-questions-posed-after-lecture.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Inviting to Allah with kindness, wisdom, and fair preaching",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      294,
+      301
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/030-inviting-to-allah-with-kindness-wisdom-and-fair-preaching.mdx"
+    },
+    {
+     "title": "Giving advice is not slander",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      302,
+      310
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/031-giving-advice-is-not-slander.mdx"
+    },
+    {
+     "title": "commenting on criticism among Du\\`ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      311,
+      316
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/032-commenting-on-criticism-among-du-ah.mdx"
+    },
+    {
+     "title": "A piece of advice to (CPVPV) to act leniently and kindly",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      317,
+      317
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/033-a-piece-of-advice-to-cpvpv-to-act-leniently-and-kindly.mdx"
+    },
+    {
+     "title": "Forbidding the evil according to one’s ability",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      318,
+      319
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/034-forbidding-the-evil-according-to-ones-ability.mdx"
+    },
+    {
+     "title": "Questions and Answers on the invitation to Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      320,
+      320
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/035-questions-and-answers-on-the-invitation-to-allah.mdx"
+    },
+    {
+     "title": "The Culture of a Muslim caller",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      320,
+      323
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/036-the-culture-of-a-muslim-caller.mdx"
+    },
+    {
+     "title": "Women and Da\\`wah to Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      323,
+      324
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/037-women-and-da-wah-to-allah.mdx"
+    },
+    {
+     "title": "The manner of calling those who are influenced by a certain culture",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      324,
+      324
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/038-the-manner-of-calling-those-who-are-influenced-by-a-certain.mdx"
+    },
+    {
+     "title": "Offering women the chance to call to the Way of Allah (Glorified and Exalted be He)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      325,
+      326
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/039-offering-women-the-chance-to-call-to-the-way-of-allah-glorif.mdx"
+    },
+    {
+     "title": "Enjoining Good and Forbidding Evil: Manner and Wisdom",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      327,
+      329
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/040-enjoining-good-and-forbidding-evil-manner-and-wisdom.mdx"
+    },
+    {
+     "title": "Saying, “Sadaq Allah Al-\\`Azhim\" i.e. Truth is what Allah, the Great, told)\" upon finishing a session of Qur'an recitation",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      329,
+      331
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/041-saying-sadaq-allah-al-azhim-i-e-truth-is-what-allah-the-grea.mdx"
+    },
+    {
+     "title": "The ruling on saying: \"By your Zhimma i.e. pledge, Salah\" or \"I am embarrassed if I do such and such.''",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      331,
+      332
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/042-the-ruling-on-saying-by-your-zhimma-i-e-pledge-salah-or-i-am.mdx"
+    },
+    {
+     "title": "Ruling on beating a sick person",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      332,
+      333
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/043-ruling-on-beating-a-sick-person.mdx"
+    },
+    {
+     "title": "Your weeping is a grace from Allah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      334,
+      334
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/044-your-weeping-is-a-grace-from-allah.mdx"
+    },
+    {
+     "title": "The best form of Jihad",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      334,
+      335
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/045-the-best-form-of-jihad.mdx"
+    },
+    {
+     "title": "Jihad is a collective obligation",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      335,
+      335
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/046-jihad-is-a-collective-obligation.mdx"
+    },
+    {
+     "title": "Ruling on Combating Allah's Enemies",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      336,
+      340
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/047-ruling-on-combating-allahs-enemies.mdx"
+    },
+    {
+     "title": "The Islamic bond is the best means for uniting Muslims",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      341,
+      345
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/048-the-islamic-bond-is-the-best-means-for-uniting-muslims.mdx"
+    },
+    {
+     "title": "An appeal to the Afghan Mujahid leaders",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      346,
+      347
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/049-an-appeal-to-the-afghan-mujahid-leaders.mdx"
+    },
+    {
+     "title": "A special message to the Afghan Mujahids",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      348,
+      349
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/050-a-special-message-to-the-afghan-mujahids.mdx"
+    },
+    {
+     "title": "The attack on the Babri Masjid in India and demolishing it is a serious crime",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      349,
+      351
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/051-the-attack-on-the-babri-masjid-in-india-and-demolishing-it-i.mdx"
+    },
+    {
+     "title": "Obligation of care for all Muslims; individuals and groups",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      351,
+      355
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/052-obligation-of-care-for-all-muslims-individuals-and-groups.mdx"
+    },
+    {
+     "title": "General appeal to Muslim governments and peoples for helping Muslims in Bosnia and Herzegovina",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      356,
+      358
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/053-general-appeal-to-muslim-governments-and-peoples-for-helping.mdx"
+    },
+    {
+     "title": "Elaborating of the Hadiths on the Trials of the End of Time",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      359,
+      361
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/054-elaborating-of-the-hadiths-on-the-trials-of-the-end-of-time.mdx"
+    },
+    {
+     "title": "Jihad (fighting/striving in the Cause of Allah) against the ruler of Iraq is obligatory for Muslim countries to save their brothers from oppression",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      362,
+      363
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/055-jihad-fighting-striving-in-the-cause-of-allah-against-the-ru/index.mdx",
+     "children": [
+      {
+       "title": "Hastening to Jihad",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        363,
+        365
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/055-jihad-fighting-striving-in-the-cause-of-allah-against-the-ru/001-hastening-to-jihad.mdx"
+      },
+      {
+       "title": "The Great Trade",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        365,
+        368
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/055-jihad-fighting-striving-in-the-cause-of-allah-against-the-ru/002-the-great-trade.mdx"
+      },
+      {
+       "title": "The superior rank of the Mujahids",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        368,
+        370
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/055-jihad-fighting-striving-in-the-cause-of-allah-against-the-ru/003-the-superior-rank-of-the-mujahids.mdx"
+      },
+      {
+       "title": "Preparing forces",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        370,
+        375
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/055-jihad-fighting-striving-in-the-cause-of-allah-against-the-ru/004-preparing-forces.mdx"
+      }
+     ]
+    },
+    {
+     "title": "The best Jihad of our time is fighting the ruler of Iraq",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      376,
+      383
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/056-the-best-jihad-of-our-time-is-fighting-the-ruler-of-iraq.mdx"
+    },
+    {
+     "title": "A word to Muslims after beginning the operations of liberating Kuwait",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      384,
+      384
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/057-a-word-to-muslims-after-beginning-the-operations-of-liberati.mdx"
+    },
+    {
+     "title": "A press interview with a representative of Al-Mujtama\\` Magazine",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      385,
+      393
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/058-a-press-interview-with-a-representative-of-al-mujtama-magazi.mdx"
+    },
+    {
+     "title": "Denouncing the socialist regime in Iraq",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      394,
+      394
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/059-denouncing-the-socialist-regime-in-iraq/index.mdx",
+     "children": [
+      {
+       "title": "A telegram",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        394,
+        394
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/059-denouncing-the-socialist-regime-in-iraq/001-a-telegram.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Using satellites is a big Munkar",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      395,
+      397
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/060-using-satellites-is-a-big-munkar.mdx"
+    },
+    {
+     "title": "Perfect Men and Women",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      398,
+      399
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/061-perfect-men-and-women.mdx"
+    },
+    {
+     "title": "Ruling on whoever claims that prophets did not know the reality of Tawhid",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      400,
+      402
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/062-ruling-on-whoever-claims-that-prophets-did-not-know-the-real.mdx"
+    },
+    {
+     "title": "A brief look at Babism and Baha'ism",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      403,
+      406
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/063-a-brief-look-at-babism-and-bahaism/index.mdx",
+     "children": [
+      {
+       "title": "Baha’ism",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        406,
+        406
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/063-a-brief-look-at-babism-and-bahaism/001-bahaism.mdx"
+      },
+      {
+       "title": "Death of Al-Baha'",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        406,
+        407
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/063-a-brief-look-at-babism-and-bahaism/002-death-of-al-baha.mdx"
+      },
+      {
+       "title": "The methods of Al-Baha' for propagating his views",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        407,
+        407
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/063-a-brief-look-at-babism-and-bahaism/003-the-methods-of-al-baha-for-propagating-his-views.mdx"
+      },
+      {
+       "title": "His books",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        407,
+        407
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/063-a-brief-look-at-babism-and-bahaism/004-his-books.mdx"
+      },
+      {
+       "title": "Hatred of Al-Baha' against Muslims",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        407,
+        408
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/063-a-brief-look-at-babism-and-bahaism/005-hatred-of-al-baha-against-muslims.mdx"
+      },
+      {
+       "title": "Note:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        408,
+        408
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/063-a-brief-look-at-babism-and-bahaism/006-note.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Meaning of Sincerity",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      409,
+      409
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/064-meaning-of-sincerity.mdx"
+    },
+    {
+     "title": "Such a reply is a grave sin and unacceptable",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      410,
+      412
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/065-such-a-reply-is-a-grave-sin-and-unacceptable.mdx"
+    },
+    {
+     "title": "He who does not deem the Kafir (disbeliever/non-Muslim) as a Kafir is Kafir like him",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      413,
+      415
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/066-he-who-does-not-deem-the-kafir-disbeliever-non-muslim-as-a-k.mdx"
+    },
+    {
+     "title": "Beseeching the Messenger for Help",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      416,
+      420
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/067-beseeching-the-messenger-for-help.mdx"
+    },
+    {
+     "title": "Visiting the Graves of Awliya'",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      421,
+      424
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/068-visiting-the-graves-of-awliya.mdx"
+    },
+    {
+     "title": "It is impermissible to glorify the traces of scholars in a manner that leads to exceeding the proper limits and committing Shirk",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      425,
+      425
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/069-it-is-impermissible-to-glorify-the-traces-of-scholars-in-a-m.mdx"
+    },
+    {
+     "title": "It is not permissible to bury the dead in Masjids (mosques)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      426,
+      427
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/070-it-is-not-permissible-to-bury-the-dead-in-masjids-mosques.mdx"
+    },
+    {
+     "title": "Invoking the dead and seeking their help is a form of major Shirk",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      428,
+      430
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/071-invoking-the-dead-and-seeking-their-help-is-a-form-of-major.mdx"
+    },
+    {
+     "title": "Celebrations held after death",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      431,
+      431
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/072-celebrations-held-after-death/index.mdx",
+     "children": [
+      {
+       "title": "Note",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        432,
+        432
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/072-celebrations-held-after-death/001-note.mdx"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

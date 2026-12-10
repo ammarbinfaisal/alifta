@@ -1,0 +1,1082 @@
+{
+ "volume": 18,
+ "source_pdf": "en_18_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 271,
+ "sections": [
+  {
+   "title": "Volume 18: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    1,
+    3
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r.mdx"
+  },
+  {
+   "title": "The third and last part of Hajj",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    4,
+    4
+   ],
+   "path": "002-the-third-and-last-part-of-hajj/index.mdx",
+   "children": [
+    {
+     "title": "Chapter on Fawat and Ihsar",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      4,
+      4
+     ],
+     "path": "002-the-third-and-last-part-of-hajj/001-chapter-on-fawat-and-ihsar.mdx"
+    },
+    {
+     "title": "1: Ihsar (being blocked from performing Hajj or \\`Umrah after entering ritual state for Hajj and \\`Umrah) may be by an enemy or other reasons such as sickness",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      4,
+      7
+     ],
+     "path": "002-the-third-and-last-part-of-hajj/002-1-ihsar-being-blocked-from-performing-hajj-or-umrah-after-en.mdx"
+    },
+    {
+     "title": "2. The ruling on one who is prevented due to some reason or another from performing Tawaf and Sa\\`i",
+     "level": 2,
+     "number": 2,
+     "book_pages": [
+      8,
+      9
+     ],
+     "path": "002-the-third-and-last-part-of-hajj/003-2-the-ruling-on-one-who-is-prevented-due-to-some-reason-or-a.mdx"
+    },
+    {
+     "title": "3- Whoever makes a stipulation upon entering Ihram is not required to offer sacrifice",
+     "level": 2,
+     "number": 3,
+     "book_pages": [
+      9,
+      12
+     ],
+     "path": "002-the-third-and-last-part-of-hajj/004-3-whoever-makes-a-stipulation-upon-entering-ihram-is-not-req.mdx"
+    },
+    {
+     "title": "4- Place where a Muhsar offers his Hady",
+     "level": 2,
+     "number": 4,
+     "book_pages": [
+      12,
+      12
+     ],
+     "path": "002-the-third-and-last-part-of-hajj/005-4-place-where-a-muhsar-offers-his-hady.mdx"
+    },
+    {
+     "title": "5- Fasting ten days for those who are unable to offer sacrificial animal",
+     "level": 2,
+     "number": 5,
+     "book_pages": [
+      12,
+      13
+     ],
+     "path": "002-the-third-and-last-part-of-hajj/006-5-fasting-ten-days-for-those-who-are-unable-to-offer-sacrifi.mdx"
+    },
+    {
+     "title": "6. The ruling on someone who begins \\`Umrah but does not complete it",
+     "level": 2,
+     "number": 6,
+     "book_pages": [
+      13,
+      18
+     ],
+     "path": "002-the-third-and-last-part-of-hajj/007-6-the-ruling-on-someone-who-begins-umrah-but-does-not-comple.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Hady, Ud-hiyah and \\`Aqiqah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    19,
+    19
+   ],
+   "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/index.mdx",
+   "children": [
+    {
+     "title": "7- The ruling on the persons performing Tamattu\\` Hajj when they lose their money",
+     "level": 2,
+     "number": 7,
+     "book_pages": [
+      19,
+      22
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/001-7-the-ruling-on-the-persons-performing-tamattu-hajj-when-the.mdx"
+    },
+    {
+     "title": "8 - The ruling on person who performs Tamattu\\` Hajj and obtains the price of Hady after having fasted for three days",
+     "level": 2,
+     "number": 8,
+     "book_pages": [
+      22,
+      22
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/002-8-the-ruling-on-person-who-performs-tamattu-hajj-and-obtains.mdx"
+    },
+    {
+     "title": "9 - The pilgrim who performs Ifrad Hajj does not have to offer Hady",
+     "level": 2,
+     "number": 9,
+     "book_pages": [
+      23,
+      23
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/003-9-the-pilgrim-who-performs-ifrad-hajj-does-not-have-to-offer.mdx"
+    },
+    {
+     "title": "10 - The ruling on Hady slaughtered in vain",
+     "level": 2,
+     "number": 10,
+     "book_pages": [
+      23,
+      25
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/004-10-the-ruling-on-hady-slaughtered-in-vain.mdx"
+    },
+    {
+     "title": "11 - The ruling on those who forget to slaughter the Hady of Qiran Hajj",
+     "level": 2,
+     "number": 11,
+     "book_pages": [
+      25,
+      25
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/005-11-the-ruling-on-those-who-forget-to-slaughter-the-hady-of-q.mdx"
+    },
+    {
+     "title": "12 - The way of slaughtering cattle",
+     "level": 2,
+     "number": 12,
+     "book_pages": [
+      26,
+      27
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/006-12-the-way-of-slaughtering-cattle.mdx"
+    },
+    {
+     "title": "13- The ruling on paying for the sacrificial offering through Islamic Banks with Al-Rajhi company as a mediator",
+     "level": 2,
+     "number": 13,
+     "book_pages": [
+      27,
+      28
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/007-13-the-ruling-on-paying-for-the-sacrificial-offering-through.mdx"
+    },
+    {
+     "title": "14 - The ruling on slaughtering the Hady before the day of \\`Eid",
+     "level": 2,
+     "number": 14,
+     "book_pages": [
+      29,
+      30
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/008-14-the-ruling-on-slaughtering-the-hady-before-the-day-of-eid.mdx"
+    },
+    {
+     "title": "15 - All the days of \\`Eid are valid for slaughtering and the most optimal is the Day of Nahr",
+     "level": 2,
+     "number": 15,
+     "book_pages": [
+      30,
+      31
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/009-15-all-the-days-of-eid-are-valid-for-slaughtering-and-the-mo.mdx"
+    },
+    {
+     "title": "16 - The ruling on slaughtering the Hady of Tamattu\\` Hajj and Qiran Hajj in \\`Arafat",
+     "level": 2,
+     "number": 16,
+     "book_pages": [
+      31,
+      32
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/010-16-the-ruling-on-slaughtering-the-hady-of-tamattu-hajj-and-q.mdx"
+    },
+    {
+     "title": "17. The ruling on buying a sacrifice from the mountain, slaughtering and leaving it",
+     "level": 2,
+     "number": 17,
+     "book_pages": [
+      32,
+      33
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/011-17-the-ruling-on-buying-a-sacrifice-from-the-mountain-slaugh.mdx"
+    },
+    {
+     "title": "18- The ruling on residing in Makkah for those who are not originally from Makkah",
+     "level": 2,
+     "number": 18,
+     "book_pages": [
+      34,
+      35
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/012-18-the-ruling-on-residing-in-makkah-for-those-who-are-not-or.mdx"
+    },
+    {
+     "title": "19. The ruling on Ud-hiyah for those who are financially capable of offering it",
+     "level": 2,
+     "number": 19,
+     "book_pages": [
+      36,
+      36
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/013-19-the-ruling-on-ud-hiyah-for-those-who-are-financially-capa.mdx"
+    },
+    {
+     "title": "20 - Ud-hiyah is Sunnah, not Wajib",
+     "level": 2,
+     "number": 20,
+     "book_pages": [
+      37,
+      38
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/014-20-ud-hiyah-is-sunnah-not-wajib.mdx"
+    },
+    {
+     "title": "21 - Some of the rulings on Ud-hiyah",
+     "level": 2,
+     "number": 21,
+     "book_pages": [
+      38,
+      39
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/015-21-some-of-the-rulings-on-ud-hiyah.mdx"
+    },
+    {
+     "title": "22 - The time of slaughtering Ud-hiyah ends by the sunset of the 13th of Dhul-Hijjah",
+     "level": 2,
+     "number": 22,
+     "book_pages": [
+      39,
+      40
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/016-22-the-time-of-slaughtering-ud-hiyah-ends-by-the-sunset-of-t.mdx"
+    },
+    {
+     "title": "Ud-hiyah on behalf of the dead",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      40,
+      42
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/017-ud-hiyah-on-behalf-of-the-dead.mdx"
+    },
+    {
+     "title": "The Sunnah is that a living person offers sacrifice for oneself and his own family",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      42,
+      43
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/018-the-sunnah-is-that-a-living-person-offers-sacrifice-for-ones.mdx"
+    },
+    {
+     "title": "25- Which is best to offer as a sacrifice, a cow or a ram?",
+     "level": 2,
+     "number": 25,
+     "book_pages": [
+      43,
+      45
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/019-25-which-is-best-to-offer-as-a-sacrifice-a-cow-or-a-ram.mdx"
+    },
+    {
+     "title": "The ruling on having the hair cut for whoever wants to perform \\`Umrah or Hajj and has the intention to offer Udhiyah (sacrifice).",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      45,
+      47
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/020-the-ruling-on-having-the-hair-cut-for-whoever-wants-to-perfo.mdx"
+    },
+    {
+     "title": "Ruling On giving non-Muslims from the meat of the Ud-hiyah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      47,
+      48
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/021-ruling-on-giving-non-muslims-from-the-meat-of-the-ud-hiyah.mdx"
+    },
+    {
+     "title": "The ruling on slaughtering the sacrifice in Makkah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      48,
+      48
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/022-the-ruling-on-slaughtering-the-sacrifice-in-makkah.mdx"
+    },
+    {
+     "title": "29- Ruling on \\`Aqiqah",
+     "level": 2,
+     "number": 29,
+     "book_pages": [
+      48,
+      50
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/023-29-ruling-on-aqiqah.mdx"
+    },
+    {
+     "title": "30- Manners of proper \\`Aqiqah",
+     "level": 2,
+     "number": 30,
+     "book_pages": [
+      50,
+      51
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/024-30-manners-of-proper-aqiqah.mdx"
+    },
+    {
+     "title": "Changing names that are inconsistent with the Shari\\`ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      51,
+      54
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/025-changing-names-that-are-inconsistent-with-the-shari-ah.mdx"
+    },
+    {
+     "title": "32- The ruling on diminutive forms of some names such as \\`Abdullah and 'Abdul-Rahman'",
+     "level": 2,
+     "number": 32,
+     "book_pages": [
+      54,
+      55
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/026-32-the-ruling-on-diminutive-forms-of-some-names-such-as-abdu.mdx"
+    },
+    {
+     "title": "33- Ruling on changing one's name after entering Islam",
+     "level": 2,
+     "number": 33,
+     "book_pages": [
+      55,
+      55
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/027-33-ruling-on-changing-ones-name-after-entering-islam.mdx"
+    },
+    {
+     "title": "Ruling on giving names mentioned in the Qur'an",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      56,
+      56
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/028-ruling-on-giving-names-mentioned-in-the-quran.mdx"
+    },
+    {
+     "title": "Ruling on celebrating birthdays",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      56,
+      58
+     ],
+     "path": "003-chapter-on-hady-ud-hiyah-and-aqiqah/029-ruling-on-celebrating-birthdays.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of Jihad",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    59,
+    59
+   ],
+   "path": "004-book-of-jihad/index.mdx",
+   "children": [
+    {
+     "title": "36- Merits of Jihad and Mujahidun",
+     "level": 2,
+     "number": 36,
+     "book_pages": [
+      59,
+      75
+     ],
+     "path": "004-book-of-jihad/001-36-merits-of-jihad-and-mujahidun.mdx"
+    },
+    {
+     "title": "Obligation of preparing against the enemy",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      76,
+      81
+     ],
+     "path": "004-book-of-jihad/002-obligation-of-preparing-against-the-enemy.mdx"
+    },
+    {
+     "title": "Merits of Ribat and guarding others in the Cause of Allah:",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      81,
+      86
+     ],
+     "path": "004-book-of-jihad/003-merits-of-ribat-and-guarding-others-in-the-cause-of-allah.mdx"
+    },
+    {
+     "title": "A piece of advice addressed to the guards who protect the boarders against the attacks of Iraq",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      87,
+      91
+     ],
+     "path": "004-book-of-jihad/004-a-piece-of-advice-addressed-to-the-guards-who-protect-the-bo.mdx"
+    },
+    {
+     "title": "38- Defending countries from the part of Muslims is a form of Jihad",
+     "level": 2,
+     "number": 38,
+     "book_pages": [
+      92,
+      94
+     ],
+     "path": "004-book-of-jihad/005-38-defending-countries-from-the-part-of-muslims-is-a-form-of.mdx"
+    },
+    {
+     "title": "39- Ruling on fighting Allah's enemies",
+     "level": 2,
+     "number": 39,
+     "book_pages": [
+      95,
+      100
+     ],
+     "path": "004-book-of-jihad/006-39-ruling-on-fighting-allahs-enemies.mdx"
+    },
+    {
+     "title": "Jihad is not only for defense",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      101,
+      143
+     ],
+     "path": "004-book-of-jihad/007-jihad-is-not-only-for-defense.mdx"
+    },
+    {
+     "title": "An appeal from the Islamic University in Al-Madinah Al-Munawwarah to all Arab and non-Arab Muslims everywhere to launch Jihad against the Jews",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      144,
+      166
+     ],
+     "path": "004-book-of-jihad/008-an-appeal-from-the-islamic-university-in-al-madinah-al-munaw.mdx"
+    },
+    {
+     "title": "Saddam's act is heinous aggression",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      167,
+      175
+     ],
+     "path": "004-book-of-jihad/009-saddams-act-is-heinous-aggression.mdx"
+    },
+    {
+     "title": "The legal opinion of Shari\\`ah on the Iraqi invasion of Kuwait",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      176,
+      184
+     ],
+     "path": "004-book-of-jihad/010-the-legal-opinion-of-shari-ah-on-the-iraqi-invasion-of-kuwai.mdx"
+    },
+    {
+     "title": "The Iraqi invasion is a terrible crime",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      185,
+      192
+     ],
+     "path": "004-book-of-jihad/011-the-iraqi-invasion-is-a-terrible-crime.mdx"
+    },
+    {
+     "title": "A piece of advice to all Muslims marking the Iraqi invasion of Kuwait",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      193,
+      200
+     ],
+     "path": "004-book-of-jihad/012-a-piece-of-advice-to-all-muslims-marking-the-iraqi-invasion.mdx"
+    },
+    {
+     "title": "An important lecture on the Iraqi ruler's invasion of Kuwait",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      201,
+      210
+     ],
+     "path": "004-book-of-jihad/013-an-important-lecture-on-the-iraqi-rulers-invasion-of-kuwait/index.mdx",
+     "children": [
+      {
+       "title": "There are three types of patience:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        210,
+        239
+       ],
+       "path": "004-book-of-jihad/013-an-important-lecture-on-the-iraqi-rulers-invasion-of-kuwait/001-there-are-three-types-of-patience.mdx"
+      },
+      {
+       "title": "Questions and Answers after the lecture",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        239,
+        258
+       ],
+       "path": "004-book-of-jihad/013-an-important-lecture-on-the-iraqi-rulers-invasion-of-kuwait/002-questions-and-answers-after-the-lecture.mdx"
+      }
+     ]
+    },
+    {
+     "title": "48- Ruling on seeking the help of Kafirs in fighting other Kafirs",
+     "level": 2,
+     "number": 48,
+     "book_pages": [
+      259,
+      269
+     ],
+     "path": "004-book-of-jihad/014-48-ruling-on-seeking-the-help-of-kafirs-in-fighting-other-ka.mdx"
+    },
+    {
+     "title": "The best Jihad of our time is fighting the ruler of Iraq",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      270,
+      279
+     ],
+     "path": "004-book-of-jihad/015-the-best-jihad-of-our-time-is-fighting-the-ruler-of-iraq.mdx"
+    },
+    {
+     "title": "50- Jihad against the ruler of Iraq is obligatory upon countries to save their fellow Muslims from oppression",
+     "level": 2,
+     "number": 50,
+     "book_pages": [
+      280,
+      281
+     ],
+     "path": "004-book-of-jihad/016-50-jihad-against-the-ruler-of-iraq-is-obligatory-upon-countr/index.mdx",
+     "children": [
+      {
+       "title": "Hastening to Jihad",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        282,
+        284
+       ],
+       "path": "004-book-of-jihad/016-50-jihad-against-the-ruler-of-iraq-is-obligatory-upon-countr/001-hastening-to-jihad.mdx"
+      }
+     ]
+    },
+    {
+     "title": "The great trade",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      284,
+      288
+     ],
+     "path": "004-book-of-jihad/017-the-great-trade.mdx"
+    },
+    {
+     "title": "The superior rank of the Mujahids",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      288,
+      291
+     ],
+     "path": "004-book-of-jihad/018-the-superior-rank-of-the-mujahids.mdx"
+    },
+    {
+     "title": "Preparing forces",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      291,
+      297
+     ],
+     "path": "004-book-of-jihad/019-preparing-forces.mdx"
+    },
+    {
+     "title": "The duty of Muslims regarding the Iraqi invasion of Kuwait",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      298,
+      309
+     ],
+     "path": "004-book-of-jihad/020-the-duty-of-muslims-regarding-the-iraqi-invasion-of-kuwait.mdx"
+    },
+    {
+     "title": "The obligation to support Muslims and the Ruling on Jihad",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      310,
+      311
+     ],
+     "path": "004-book-of-jihad/021-the-obligation-to-support-muslims-and-the-ruling-on-jihad.mdx"
+    },
+    {
+     "title": "Jihad is a collective obligation",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      312,
+      312
+     ],
+     "path": "004-book-of-jihad/022-jihad-is-a-collective-obligation.mdx"
+    },
+    {
+     "title": "Iraq's invasion of Kuwait; a lesson and admonition for us all",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      313,
+      316
+     ],
+     "path": "004-book-of-jihad/023-iraqs-invasion-of-kuwait-a-lesson-and-admonition-for-us-all.mdx"
+    },
+    {
+     "title": "Advice to Muslims as the Kuwait liberation operation starts",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      317,
+      318
+     ],
+     "path": "004-book-of-jihad/024-advice-to-muslims-as-the-kuwait-liberation-operation-starts.mdx"
+    },
+    {
+     "title": "56- Liberating Kuwait from the tyrant is a great bounty and victory from Allah against tyranny, aggression, and apostasy",
+     "level": 2,
+     "number": 56,
+     "book_pages": [
+      319,
+      327
+     ],
+     "path": "004-book-of-jihad/025-56-liberating-kuwait-from-the-tyrant-is-a-great-bounty-and-v.mdx"
+    },
+    {
+     "title": "57 - Al-Muslimun newspaper's interview with His Eminence regarding the Fitnah in the aftermath of the Iraqi invasion of Kuwait",
+     "level": 2,
+     "number": 57,
+     "book_pages": [
+      328,
+      338
+     ],
+     "path": "004-book-of-jihad/026-57-al-muslimun-newspapers-interview-with-his-eminence-regard.mdx"
+    },
+    {
+     "title": "58- Messages of Ibn Baz to the Kuwaiti people, the families of martyrs, the Iraqi people, the youth, scholars, and knowledge seekers",
+     "level": 2,
+     "number": 58,
+     "book_pages": [
+      339,
+      339
+     ],
+     "path": "004-book-of-jihad/027-58-messages-of-ibn-baz-to-the-kuwaiti-people-the-families-of/index.mdx",
+     "children": [
+      {
+       "title": "A- The Kuwaiti people :",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        339,
+        339
+       ],
+       "path": "004-book-of-jihad/027-58-messages-of-ibn-baz-to-the-kuwaiti-people-the-families-of/001-a-the-kuwaiti-people.mdx"
+      },
+      {
+       "title": "B- Families of Martyrs:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        340,
+        340
+       ],
+       "path": "004-book-of-jihad/027-58-messages-of-ibn-baz-to-the-kuwaiti-people-the-families-of/002-b-families-of-martyrs.mdx"
+      },
+      {
+       "title": "C- The Iraqi people:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        340,
+        341
+       ],
+       "path": "004-book-of-jihad/027-58-messages-of-ibn-baz-to-the-kuwaiti-people-the-families-of/003-c-the-iraqi-people.mdx"
+      },
+      {
+       "title": "D- Youth of Islamic Awakening",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        341,
+        342
+       ],
+       "path": "004-book-of-jihad/027-58-messages-of-ibn-baz-to-the-kuwaiti-people-the-families-of/004-d-youth-of-islamic-awakening.mdx"
+      },
+      {
+       "title": "E- Scholars and knowledge seekers:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        342,
+        342
+       ],
+       "path": "004-book-of-jihad/027-58-messages-of-ibn-baz-to-the-kuwaiti-people-the-families-of/005-e-scholars-and-knowledge-seekers.mdx"
+      }
+     ]
+    },
+    {
+     "title": "59- An interview held by the representative of Al-Mujtama\\` Magazine on the Iraqi invasion of Kuwait",
+     "level": 2,
+     "number": 59,
+     "book_pages": [
+      343,
+      352
+     ],
+     "path": "004-book-of-jihad/028-59-an-interview-held-by-the-representative-of-al-mujtama-mag.mdx"
+    },
+    {
+     "title": "60- An appeal to help Muslims in Bosnia and Herzegovina",
+     "level": 2,
+     "number": 60,
+     "book_pages": [
+      353,
+      355
+     ],
+     "path": "004-book-of-jihad/029-60-an-appeal-to-help-muslims-in-bosnia-and-herzegovina.mdx"
+    },
+    {
+     "title": "61- An appeal to the Muslim nation to help Bosnia and Herzegovina",
+     "level": 2,
+     "number": 61,
+     "book_pages": [
+      356,
+      358
+     ],
+     "path": "004-book-of-jihad/030-61-an-appeal-to-the-muslim-nation-to-help-bosnia-and-herzego.mdx"
+    },
+    {
+     "title": "62- Obligation upon all Muslims to support the oppressed Muslims in Bosnia and other states as much as they can",
+     "level": 2,
+     "number": 62,
+     "book_pages": [
+      359,
+      362
+     ],
+     "path": "004-book-of-jihad/031-62-obligation-upon-all-muslims-to-support-the-oppressed-musl.mdx"
+    },
+    {
+     "title": "A call for hastening to support Muslims in Bosnia and Herzegovina",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      363,
+      364
+     ],
+     "path": "004-book-of-jihad/032-a-call-for-hastening-to-support-muslims-in-bosnia-and-herzeg.mdx"
+    },
+    {
+     "title": "64 - Help the Muslims in Bosnia and Herzegovina with money and weapons",
+     "level": 2,
+     "number": 64,
+     "book_pages": [
+      365,
+      368
+     ],
+     "path": "004-book-of-jihad/033-64-help-the-muslims-in-bosnia-and-herzegovina-with-money-and.mdx"
+    },
+    {
+     "title": "65- Appeal to Muslims to help Chechnya",
+     "level": 2,
+     "number": 65,
+     "book_pages": [
+      369,
+      374
+     ],
+     "path": "004-book-of-jihad/034-65-appeal-to-muslims-to-help-chechnya.mdx"
+    },
+    {
+     "title": "66 - The Islamic bond is the best means for uniting Muslims",
+     "level": 2,
+     "number": 66,
+     "book_pages": [
+      375,
+      381
+     ],
+     "path": "004-book-of-jihad/035-66-the-islamic-bond-is-the-best-means-for-uniting-muslims.mdx"
+    },
+    {
+     "title": "67- Means of obtaining Allah's Victory for the believers over their enemies",
+     "level": 2,
+     "number": 67,
+     "book_pages": [
+      382,
+      402
+     ],
+     "path": "004-book-of-jihad/036-67-means-of-obtaining-allahs-victory-for-the-believers-over.mdx"
+    },
+    {
+     "title": "68- It is the duty of Muslim governments to return to the Qur'an and the Sunnah of the Messenger (peace be upon him)",
+     "level": 2,
+     "number": 68,
+     "book_pages": [
+      403,
+      407
+     ],
+     "path": "004-book-of-jihad/037-68-it-is-the-duty-of-muslim-governments-to-return-to-the-qur.mdx"
+    },
+    {
+     "title": "Appeal to Muslims to help Mujahids in Palestine",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      408,
+      415
+     ],
+     "path": "004-book-of-jihad/038-appeal-to-muslims-to-help-mujahids-in-palestine.mdx"
+    },
+    {
+     "title": "70- The Palestinian Jihad",
+     "level": 2,
+     "number": 70,
+     "book_pages": [
+      416,
+      418
+     ],
+     "path": "004-book-of-jihad/039-70-the-palestinian-jihad.mdx"
+    },
+    {
+     "title": "71- Jihad by risking one's life is the greatest form of Jihad",
+     "level": 2,
+     "number": 71,
+     "book_pages": [
+      418,
+      419
+     ],
+     "path": "004-book-of-jihad/040-71-jihad-by-risking-ones-life-is-the-greatest-form-of-jihad.mdx"
+    },
+    {
+     "title": "72- Whether Islam was spread by the sword",
+     "level": 2,
+     "number": 72,
+     "book_pages": [
+      419,
+      420
+     ],
+     "path": "004-book-of-jihad/041-72-whether-islam-was-spread-by-the-sword.mdx"
+    },
+    {
+     "title": "73- It is best for whoever has already performed obligatory Hajj to donate the cost of the voluntary one in the Cause of Allah",
+     "level": 2,
+     "number": 73,
+     "book_pages": [
+      420,
+      421
+     ],
+     "path": "004-book-of-jihad/042-73-it-is-best-for-whoever-has-already-performed-obligatory-h.mdx"
+    },
+    {
+     "title": "74- Ruling on a person who performs Hajj while leaving his wife alone",
+     "level": 2,
+     "number": 74,
+     "book_pages": [
+      421,
+      422
+     ],
+     "path": "004-book-of-jihad/043-74-ruling-on-a-person-who-performs-hajj-while-leaving-his-wi.mdx"
+    },
+    {
+     "title": "Ruling on describing a particular person as a martyr",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      423,
+      424
+     ],
+     "path": "004-book-of-jihad/044-ruling-on-describing-a-particular-person-as-a-martyr.mdx"
+    },
+    {
+     "title": "76- Those killed while fighting against narcotic drugs or helping to disclose their dens are rewarded",
+     "level": 2,
+     "number": 76,
+     "book_pages": [
+      425,
+      426
+     ],
+     "path": "004-book-of-jihad/045-76-those-killed-while-fighting-against-narcotic-drugs-or-hel.mdx"
+    },
+    {
+     "title": "77- Obligation of striving against one's soul",
+     "level": 2,
+     "number": 77,
+     "book_pages": [
+      426,
+      427
+     ],
+     "path": "004-book-of-jihad/046-77-obligation-of-striving-against-ones-soul.mdx"
+    },
+    {
+     "title": "78- Staging demonstrations during Hajj in Makkah Al-Mukarramah on the pretext of distancing one's self from the Mushriks is baseless Bid\\`ah",
+     "level": 2,
+     "number": 78,
+     "book_pages": [
+      428,
+      432
+     ],
+     "path": "004-book-of-jihad/047-78-staging-demonstrations-during-hajj-in-makkah-al-mukarrama.mdx"
+    },
+    {
+     "title": "79- The Sacred Months",
+     "level": 2,
+     "number": 79,
+     "book_pages": [
+      433,
+      433
+     ],
+     "path": "004-book-of-jihad/048-79-the-sacred-months.mdx"
+    },
+    {
+     "title": "Understanding the Hadiths that make reference to trials",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      434,
+      437
+     ],
+     "path": "004-book-of-jihad/049-understanding-the-hadiths-that-make-reference-to-trials.mdx"
+    },
+    {
+     "title": "81- Interview by Al-Muslimun's editor-in-chief with His Eminenceabout reconciliation with the Jews",
+     "level": 2,
+     "number": 81,
+     "book_pages": [
+      438,
+      438
+     ],
+     "path": "004-book-of-jihad/050-81-interview-by-al-muslimuns-editor-in-chief-with-his-eminen/index.mdx",
+     "children": [
+      {
+       "title": "(A) Permissibility of temporary or permanent truce with the enemy if the ruler sees it to be beneficial",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        438,
+        439
+       ],
+       "path": "004-book-of-jihad/050-81-interview-by-al-muslimuns-editor-in-chief-with-his-eminen/001-a-permissibility-of-temporary-or-permanent-truce-with-the-en.mdx"
+      },
+      {
+       "title": "(b) An important piece of advice to the Palestinian people",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        440,
+        444
+       ],
+       "path": "004-book-of-jihad/050-81-interview-by-al-muslimuns-editor-in-chief-with-his-eminen/002-b-an-important-piece-of-advice-to-the-palestinian-people.mdx"
+      }
+     ]
+    },
+    {
+     "title": "82- Answering questions relating to the earlier discussion on making peace with the Jews",
+     "level": 2,
+     "number": 82,
+     "book_pages": [
+      444,
+      444
+     ],
+     "path": "004-book-of-jihad/051-82-answering-questions-relating-to-the-earlier-discussion-on/index.mdx",
+     "children": [
+      {
+       "title": "A- Making peace with the Jews or Kafirs does not necessitate supporting and befriending them",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        444,
+        448
+       ],
+       "path": "004-book-of-jihad/051-82-answering-questions-relating-to-the-earlier-discussion-on/001-a-making-peace-with-the-jews-or-kafirs-does-not-necessitate.mdx"
+      },
+      {
+       "title": "(B) Making peace with the Jews does not mean giving them everlasting ownership of land",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        448,
+        450
+       ],
+       "path": "004-book-of-jihad/051-82-answering-questions-relating-to-the-earlier-discussion-on/002-b-making-peace-with-the-jews-does-not-mean-giving-them-everl.mdx"
+      },
+      {
+       "title": "C- Making peace is contingent upon the Public interest:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        450,
+        453
+       ],
+       "path": "004-book-of-jihad/051-82-answering-questions-relating-to-the-earlier-discussion-on/003-c-making-peace-is-contingent-upon-the-public-interest.mdx"
+      }
+     ]
+    },
+    {
+     "title": "83- A clarification and commentary on an article by His Eminence Shaykh Yusuf Al-Qaradawy on making peace with the Jews",
+     "level": 2,
+     "number": 83,
+     "book_pages": [
+      454,
+      458
+     ],
+     "path": "004-book-of-jihad/052-83-a-clarification-and-commentary-on-an-article-by-his-emine.mdx"
+    }
+   ]
+  }
+ ]
+}
