@@ -28,7 +28,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Optional
 
-from .mdx import strip_frontmatter
+from .mdx import ContinuedElement, continuation_boundaries, strip_frontmatter
 
 _ART_NUM_RE = re.compile(r"^\s*(\d+)\s*[-.)–]")
 _MARKER_RE = re.compile(r"<PageMarker part=\{(\d+)\} page=\{(\d+)\}\s*/>")
@@ -38,59 +38,93 @@ _HEADING_RE = re.compile(r"^(#{1,3})\s+(.*\S)\s*$")
 # --------------------------------------------------------------------------
 # 1. Pages -> one continuous stream, healing page-break splits
 # --------------------------------------------------------------------------
-def open_tail_element(mdx: str) -> Optional[str]:
-    m = re.search(r"</(\w+)>\s*$", mdx)
-    if not m:
-        return None
-    opens = list(re.finditer(rf"<{m.group(1)}(\s[^>]*)?>", mdx))
-    if opens and re.search(r'cont="(next|both)"', opens[-1].group(0)):
-        return m.group(1)
-    return None
-
-
-def head_cont_element(mdx: str) -> Optional[str]:
-    m = re.match(r"\s*<(\w+)(\s[^>]*)?>", mdx)
-    if m and re.search(r'cont="(prev|both)"', m.group(0)):
-        return m.group(1)
-    return None
-
-
-def join_pages(bodies: list[str]) -> str:
-    stream = ""
-    for body in bodies:
-        body = body.strip()
-        if not body:
+def join_pages(bodies: list[str], *, page_numbers: Optional[list[int]] = None) -> str:
+    numbers = range(len(bodies)) if page_numbers is None else page_numbers
+    numbered = [(number, body.strip()) for number, body in zip(numbers, bodies, strict=True)
+                if body.strip()]
+    if not numbered:
+        return ""
+    numbers, pages = zip(*numbered)
+    edges = [continuation_boundaries(body)[:2] for body in pages]
+    edits: list[list[tuple[int, int, str]]] = [[] for _ in pages]
+    separators = []
+    chains: list[list[tuple[int, ContinuedElement]]] = []
+    # Look up an element that was already joined to an earlier page.
+    incoming: dict[int, list[tuple[int, ContinuedElement]]] = {}
+    for i, ((_, tail), (head, _)) in enumerate(zip(edges, edges[1:])):
+        if numbers[i + 1] != numbers[i] + 1:
+            incoming = {}
+            separators.append("\n\n")
             continue
-        tail = open_tail_element(stream) if stream else None
-        if tail and head_cont_element(body) == tail:
-            # Element split by the page break: drop the first half's closing tag
-            # and the second half's opening tag, keep one element.
-            close_at = stream.rstrip().rfind(f"</{tail}>")
-            first_open = list(re.finditer(rf"<{tail}(\s[^>]*)?>", stream[:close_at]))[-1]
-            head = re.match(rf"\s*<{tail}(\s[^>]*)?>", body)
-            had_prev = bool(re.search(r'cont="(prev|both)"', first_open.group(0)))
-            has_next = bool(re.search(r'cont="(next|both)"', head.group(0)))
-            new_open = re.sub(r'\s*cont="[^"]*"', "", first_open.group(0))
-            value = "both" if had_prev and has_next else "prev" if had_prev else "next" if has_next else None
-            if value:
-                new_open = new_open[:-1] + f' cont="{value}">'
-            before, first_inner, rest = stream[:first_open.start()], stream[first_open.end():close_at], body[head.end():]
-            # MDX treats a tag followed by text on its line as inline, and an
-            # inline element cannot span paragraphs. If either half was written
-            # in block form, keep the merged element in block form, with both
-            # tags on their own lines.
-            block = (not before or before.endswith("\n")) and (
-                first_inner.startswith("\n") or rest.startswith("\n"))
-            if block:
-                rest = re.sub(rf"(?<!\n)</{tail}>", f"\n</{tail}>", rest.lstrip(), count=1)
-                stream = before + new_open + "\n" + first_inner.strip() + " " + rest
-            else:
-                stream = before + new_open + first_inner.rstrip() + " " + rest.lstrip()
-        elif stream and re.search(r"[A-Za-z,;]$", stream) and re.match(r"[a-z]", body):
-            stream += " " + body  # sentence cut by the page break
+        matched = 0
+        outgoing = {}
+        for left, right in zip(tail, head):
+            if left.name != right.name:
+                break
+            chain = incoming.get(left.opening.start())
+            if chain is None:
+                chain = [(i, left)]
+                chains.append(chain)
+            chain.append((i + 1, right))
+            outgoing[right.opening.start()] = chain
+            matched += 1
+        incoming = outgoing
+        if matched:
+            # The consumed tags are consecutive at each edge, from the
+            # outermost wrappers to the deepest matched element.
+            edits[i].append((tail[matched - 1].closing.start(), len(pages[i]), ""))
+            edits[i + 1].append((0, head[matched - 1].opening.end(), ""))
+            separators.append(" ")
+        elif re.search(r"[A-Za-z,;]$", pages[i]) and re.match(r"[a-z]", pages[i + 1]):
+            separators.append(" ")
         else:
-            stream += ("\n\n" if stream else "") + body
-    return stream
+            separators.append("\n\n")
+
+    for chain in chains:
+        first_page, first = chain[0]
+        last_page, last = chain[-1]
+        start_body, end_body = pages[first_page], pages[last_page]
+        # Keep only continuation flags that lead beyond this merged element.
+        prev = first.direction == "both"
+        next_ = last.direction == "both"
+        opening = re.sub(r'\s+cont="[^"]*"', "", first.opening[0])
+        direction = "both" if prev and next_ else "prev" if prev else "next" if next_ else ""
+        if direction:
+            opening = opening[:-1] + f' cont="{direction}">'
+
+        start_line = start_body.rfind("\n", 0, first.opening.start()) + 1
+        own_line = not start_body[start_line:first.opening.start()].strip()
+        # An element on its own line may use block syntax. A continued inline
+        # element also needs block syntax if a later fragment spans paragraphs.
+        block = False
+        for page, span in chain:
+            inner = pages[page][span.opening.end():span.closing.start()]
+            if (own_line and inner.startswith("\n")) or re.search(r"\n[ \t]*\n", inner.strip()):
+                block = True
+                break
+        if block:
+            if not own_line:
+                opening = "\n\n" + opening
+            if not start_body[first.opening.end():].startswith("\n"):
+                opening += "\n"
+            close = last.closing[0]
+            closing_line = end_body.rfind("\n", 0, last.closing.start()) + 1
+            if end_body[closing_line:last.closing.start()].strip():
+                close = "\n" + close
+            after = end_body[last.closing.end():].split("\n", 1)[0]
+            if after.strip():
+                close += "\n\n"
+            edits[last_page].append((*last.closing.span(), close))
+        edits[first_page].append((*first.opening.span(), opening))
+
+    stream = []
+    for i, page in enumerate(pages):
+        for start, end, replacement in sorted(edits[i], reverse=True):
+            page = page[:start] + replacement + page[end:]
+        if i:
+            stream.append(separators[i - 1])
+        stream.append(page.strip())
+    return "".join(stream)
 
 
 # --------------------------------------------------------------------------
@@ -235,9 +269,10 @@ def write_tree(out_dir: Path, files: dict[str, str], toc: list[dict], meta: dict
     return changed
 
 
-def build_volume(vol: int, bodies: list[str], out_dir: Path, source_pdf: str = "") -> dict:
+def build_volume(vol: int, bodies: list[str], out_dir: Path, source_pdf: str = "", *,
+                 page_numbers: Optional[list[int]] = None) -> dict:
     """bodies: the volume's per-page MDX, in page order."""
-    tree = build_tree(join_pages([strip_frontmatter(b) for b in bodies]))
+    tree = build_tree(join_pages([strip_frontmatter(b) for b in bodies], page_numbers=page_numbers))
     files, toc = render_files(tree, vol)
     meta = {"volume": vol, "source_pdf": Path(source_pdf).name if source_pdf else None,
             "pages_converted": len(bodies)}

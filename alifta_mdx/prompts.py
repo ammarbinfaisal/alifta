@@ -7,6 +7,8 @@ from typing import Optional
 
 from .source import SourcePage
 
+BLANK_SCAN = "BLANK_PAGE"
+
 SYSTEM_PROMPT = r"""You convert one page of an English translation of "Majmoo' al-Fatawa" (Ibn Baz, from alifta.gov.sa) into MDX.
 
 GOAL: reproduce EVERY piece of content on the page, verbatim, in reading order, with its semantic role marked using the components below. Never summarise, paraphrase, correct, translate, or add words. Keep the translator's spelling, punctuation and transliteration exactly (e.g. Shari`ah, Allâh, Qur’ân).
@@ -47,6 +49,7 @@ PAGE BREAKS: you convert one page; context about the neighbouring pages is given
 - If this page STARTS in the middle of a Qur'an verse, hadith, quote, question or signature (e.g. it begins with a closing ﴾ or ⟯ but no opening bracket), wrap that fragment in the same component with cont="prev".
 - If this page ENDS inside one (opening bracket with no closing bracket on this page), wrap it with cont="next".
 - If it both starts and ends inside the same element, use cont="both".
+- If the break is inside several nested elements, preserve their nesting and mark every continuing element. For example, if a Hadith inside a Quote breaks across pages, keep the Hadith inside the Quote on both pages and set the appropriate cont attribute on both tags. Keep all tags balanced on each page.
 - Never transcribe text from the previous or next page; never invent text to complete a fragment.
 
 MDX SAFETY:
@@ -81,8 +84,9 @@ def context_block(ctx: dict) -> str:
     if ctx.get("last_marker"):
         part, page = ctx["last_marker"]
         lines.append(f"- Last book-page marker so far: Part {part}, Page {page}. Markers on this page normally continue from Page {page + 1}; transcribe what is actually printed.")
-    if ctx.get("open_element"):
-        lines.append(f'- The previous page ENDED INSIDE an open <{ctx["open_element"]}> element. If this page begins with its continuation, wrap it in <{ctx["open_element"]} cont="prev">.')
+    if ctx.get("open_elements"):
+        wrappers = " then ".join(f"<{name}>" for name in ctx["open_elements"])
+        lines.append(f'- The previous page ended inside {wrappers}, outermost first. If these elements continue here, preserve their nesting and mark each continuing wrapper with cont="prev".')
     elif ctx.get("prev_ends_mid_sentence"):
         lines.append("- The previous page ended mid-sentence; this page probably starts with the rest of that sentence (write it as a normal paragraph).")
     if len(lines) == 1:
@@ -109,6 +113,11 @@ def convert_messages(src: SourcePage, ctx: dict, prev_image: Optional[dict],
     if src.annotated_text:
         content.append({"type": "text", "text": TEXT_LAYER_NOTE.format(
             text=src.annotated_text, bold_note=BOLD_NOTE if src.body_is_bold else "")})
+    elif src.kind == "scan":
+        content.append({"type": "text", "text":
+                        f"If the current page has no book content after excluding the website chrome, "
+                        f"return exactly {BLANK_SCAN}. A signature, partial line, title or green book-page "
+                        "marker is book content even if it is the only thing on the page."})
     if next_preview:
         content.append({"type": "text", "text": "NEXT PAGE PREVIEW (top of the following page; only to judge whether the last "
                                                 "sentence / element of THIS page continues; do NOT transcribe it):"})
@@ -131,10 +140,13 @@ def repair_messages(base: list[dict], mdx: str, issues: list[dict], note: str = 
 JUDGE_PROMPT = """You are auditing an automated PDF-to-MDX conversion of one page of "Majmoo' al-Fatawa" (Ibn Baz). Compare the page image with the MDX very carefully, sentence by sentence.
 
 The MDX is supposed to:
-- contain every word on the page verbatim, in order (except the website banner/footer, which must be dropped);
+- contain every word on the page verbatim, in order (except the website banner/footer and watermark, which must be dropped);
 - wrap Qur'an (blue text in ﴿ ﴾) in <Quran>, Prophetic hadith (blue text in ⟮ ⟯) in <Hadith>, other quotations in <Quote>, blue names in <Person>, Arabic script in <Arabic>, green "(Part No. X; Page No. Y)" markers as <PageMarker part={X} page={Y} />, fatwa questions in <Question>, signatures in <Signature>, the basmala in <Basmala>;
 - use # for book titles, ## for article/fatwa titles, ### for sub-headings;
-- set ref/source/narrator attributes only from what is printed.
+- set ref/source/narrator attributes only from what is printed;
+- contain every green page marker with its printed part and page numbers, in position and order.
+
+An empty MDX body passes only if the image has no book content. Outside the website banner/footer and background watermark, keep visible text even if it is only one word. For example, if the previous page ends with "May Allah grant us" and this page starts with "success!" above the dark footer, "success!" is the final word of the sentence and must be preserved. Use any preceding-page tail only to resolve such continuations. Check the visible image before reporting an omission or addition.
 
 Report ONLY real defects. Respond with JSON only, no prose, matching:
 {"verdict": "pass" | "minor" | "fail",
@@ -147,13 +159,17 @@ Report ONLY real defects. Respond with JSON only, no prose, matching:
 verdict: "pass" = faithful; "minor" = only cosmetic issues (a paragraph break, a missing italic); "fail" = any omission, addition, wrong text, or misclassified Qur'an/hadith."""
 
 
-def judge_messages(image_url: str, mdx: str) -> list[dict]:
+def judge_messages(image_url: str, mdx: str, previous_mdx: str = "") -> list[dict]:
+    content = [{"type": "image_url", "image_url": {"url": image_url}}]
+    if previous_mdx:
+        content.append({"type": "text", "text":
+                        "The end of the previous page, for continuity only. Judge only the printed content "
+                        "in the current page image.\n<previous_page_mdx>\n" + previous_mdx[-1000:]
+                        + "\n</previous_page_mdx>"})
+    content.append({"type": "text", "text": "<mdx>\n" + mdx + "\n</mdx>"})
     return [
         {"role": "system", "content": JUDGE_PROMPT},
-        {"role": "user", "content": [
-            {"type": "image_url", "image_url": {"url": image_url}},
-            {"type": "text", "text": "<mdx>\n" + mdx + "\n</mdx>"},
-        ]},
+        {"role": "user", "content": content},
     ]
 
 
@@ -163,6 +179,14 @@ def parse_json_reply(text: str) -> Optional[dict]:
     if start < 0 or end <= start:
         return None
     try:
-        return json.loads(text[start:end + 1])
+        report = json.loads(text[start:end + 1])
     except json.JSONDecodeError:
         return None
+    if report.get("verdict") not in ("pass", "minor", "fail"):
+        return None
+    report["notes"] = str(report.get("notes") or "")
+    for key in ("omissions", "additions", "misclassified", "wrong_attributes", "structure"):
+        findings = report.get(key)
+        if not isinstance(findings, list):
+            report[key] = [findings] if findings else []
+    return report

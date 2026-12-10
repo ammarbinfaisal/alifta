@@ -29,9 +29,59 @@ def attrs(attr_text: str) -> dict[str, str]:
             for m in ATTR_RE.finditer(attr_text)}
 
 
+@dataclass(frozen=True)
+class ContinuedElement:
+    opening: re.Match[str]
+    closing: re.Match[str]
+    direction: str
+
+    @property
+    def name(self) -> str:
+        return self.opening[2]
+
+
+def continuation_boundaries(mdx: str) -> tuple[list[ContinuedElement], list[ContinuedElement], list[ContinuedElement]]:
+    """Return the opening and closing continuation chains (outermost first)
+    and all marked elements. Offsets refer to the original body."""
+    if "cont=" not in mdx:
+        return [], [], []
+    body = COMMENT_RE.sub(lambda m: re.sub(r"[^\n]", " ", m[0]), mdx)
+    stack: list[re.Match[str]] = []
+    marked: list[ContinuedElement] = []
+    for tag in TAG_RE.finditer(body):
+        if tag[4]:
+            continue
+        if not tag[1]:
+            stack.append(tag)
+        elif stack and stack[-1][2] == tag[2]:
+            opening = stack.pop()
+            direction = attrs(opening[3]).get("cont")
+            if direction in ("prev", "next", "both"):
+                marked.append(ContinuedElement(opening, tag, direction))
+        else:
+            return [], [], []
+    if stack:
+        return [], [], []
+
+    head, tail = [], []
+    offset = 0
+    for span in sorted(marked, key=lambda s: s.opening.start()):
+        if span.direction not in ("prev", "both") or body[offset:span.opening.start()].strip():
+            break
+        head.append(span)
+        offset = span.opening.end()
+    offset = len(body)
+    for span in reversed(marked):
+        if span.direction not in ("next", "both") or body[span.closing.end():offset].strip():
+            break
+        tail.append(span)
+        offset = span.closing.start()
+    return head, tail, marked
+
+
 # --------------------------------------------------------------------------
 # Tokens: Latin words only (lower-cased, accents and apostrophes removed).
-# Arabic is checked separately; tesseract can't read it anyway.
+# Arabic is checked separately.
 # --------------------------------------------------------------------------
 _TOKEN_RE = re.compile(r"[a-z0-9]+")
 _QUOTES_RE = re.compile(r"[’'`‘ʼ´“”\"]")

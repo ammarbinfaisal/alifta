@@ -18,26 +18,28 @@ import json
 import math
 import random
 import re
-import time
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime
 from pathlib import Path
 from typing import Optional
 
 import pymupdf
 
-from . import prompts
 from .config import RENDER_DPI, REPORTS_ROOT
-from .llm import chat, make_client
+from .judge import judge_page
+from .llm import make_client
 from .state import State
 
 
-def _all_pages(state: State, vols: Optional[list[int]]) -> list[dict]:
+def _all_pages(state: State, vols: Optional[list[int]], kind: Optional[str], status: Optional[str]) -> list[dict]:
     pdfs = {r["vol"]: r["pdf"] for r in state.db.execute("SELECT vol, pdf FROM volumes")}
     out = []
     for r in state.pages():
         if r["status"] not in ("ok", "warn", "failed") or not r["mdx"]:
             continue
         if vols and r["vol"] not in vols:
+            continue
+        if (kind and r["kind"] != kind) or (status and r["status"] != status):
             continue
         d = dict(r)
         d["issues"] = json.loads(d["issues"] or "[]")
@@ -47,11 +49,15 @@ def _all_pages(state: State, vols: Optional[list[int]]) -> list[dict]:
     return out
 
 
-def sample_pages(state: State, n: int, seed: int, vols: Optional[list[int]] = None,
-                 flagged_weight: float = 3.0) -> list[dict]:
+def sample_pages(state: State, n: Optional[int], seed: int, vols: Optional[list[int]] = None,
+                 flagged_weight: float = 3.0, *, kind: Optional[str] = None,
+                 status: Optional[str] = None) -> list[dict]:
     rng = random.Random(seed)
+    pages = _all_pages(state, vols, kind, status)
+    if n is None:
+        return pages
     by_vol: dict[int, list[dict]] = {}
-    for s in _all_pages(state, vols):
+    for s in pages:
         by_vol.setdefault(s["vol"], []).append(s)
     # Round-robin over volumes so every volume is represented; flagged pages weighted up.
     picked: list[dict] = []
@@ -84,11 +90,14 @@ def _highlight(mdx: str) -> str:
     return re.sub(r"^(#{1,3} .*)$", r'<span class="h">\1</span>', esc, flags=re.M)
 
 
-def verify(n: int, seed: int, vols: Optional[list[int]], judge_model: Optional[str], workers: int,
-           reasoning_effort: Optional[str] = "max") -> Path:
+def verify(n: Optional[int], seed: int, vols: Optional[list[int]], judge_model: Optional[str], workers: int,
+           reasoning_effort: Optional[str] = "max", *, kind: Optional[str] = None,
+           status: Optional[str] = None) -> Path:
     state = State()
-    picked = sample_pages(state, n, seed, vols)
-    run_id = f"verify-{time.strftime('%Y%m%d-%H%M%S')}"
+    picked = sample_pages(state, n, seed, vols, kind=kind, status=status)
+    if not picked:
+        raise SystemExit("No saved MDX matched the verification filters.")
+    run_id = f"verify-{datetime.now():%Y%m%d-%H%M%S-%f}"
     out_dir = REPORTS_ROOT / run_id
     out_dir.mkdir(parents=True, exist_ok=True)
     client = make_client() if judge_model else None
@@ -97,23 +106,32 @@ def verify(n: int, seed: int, vols: Optional[list[int]], judge_model: Optional[s
     items = []
     for s in picked:
         pdf = s["source_pdf"]
-        doc = docs.setdefault(pdf, pymupdf.open(pdf))
+        if pdf not in docs:
+            docs[pdf] = pymupdf.open(pdf)
+        doc = docs[pdf]
         png = doc.load_page(s["pdf_page"] - 1).get_pixmap(dpi=RENDER_DPI).tobytes("png")
         stem = f"vol{s['vol']:02d}_page_{s['pdf_page']:04d}"
         (out_dir / f"{stem}.png").write_bytes(png)
         mdx = s["mdx"]
         (out_dir / f"{stem}.mdx").write_text(mdx + "\n", encoding="utf-8")
-        items.append({"state": s, "stem": stem, "png": png, "mdx": mdx})
+        previous = state.page(s["vol"], s["pdf_page"] - 1)
+        previous_mdx = (previous["mdx"] or "")[-1000:] if previous else ""
+        items.append({"state": s, "stem": stem, "png": png, "mdx": mdx, "previous_mdx": previous_mdx})
 
-    def judge(item: dict) -> Optional[dict]:
+    for doc in docs.values():
+        doc.close()
+
+    def judge(item: dict) -> dict:
         url = "data:image/png;base64," + base64.b64encode(item["png"]).decode()
-        reply = chat(client, judge_model, prompts.judge_messages(url, item["mdx"]), max_tokens=64000,
-                     reasoning_effort=reasoning_effort)
-        return prompts.parse_json_reply(reply.text) or {"verdict": "error", "notes": reply.error or reply.text[:300]}
+        report, _ = judge_page(client, judge_model, url, item["mdx"], reasoning_effort,
+                               previous_mdx=item["previous_mdx"])
+        return report
 
     if client:
         with ThreadPoolExecutor(max_workers=workers) as pool:
-            for item, verdict in zip(items, pool.map(judge, items)):
+            futures = {pool.submit(judge, item): item for item in items}
+            for future in as_completed(futures):
+                item, verdict = futures[future], future.result()
                 item["judge"] = verdict
                 state.record_verification(run_id, item["state"]["vol"], item["state"]["pdf_page"],
                                           str(verdict.get("verdict")), verdict)
@@ -125,6 +143,7 @@ def verify(n: int, seed: int, vols: Optional[list[int]], judge_model: Optional[s
     lo, hi = wilson(ok, len(judged))
     summary = {
         "sampled": len(items), "seed": seed, "judge_model": judge_model,
+        "kind_filter": kind, "status_filter": status,
         "judged": len(judged), "pass": verdicts.count("pass"), "minor": verdicts.count("minor"),
         "fail": verdicts.count("fail"), "judge_errors": verdicts.count("error"),
         "acceptable_rate": round(ok / len(judged), 3) if judged else None,
@@ -153,7 +172,7 @@ def verify(n: int, seed: int, vols: Optional[list[int]], judge_model: Optional[s
   {f'<p class="note">{html.escape(str(j.get("notes", "")))}</p>' if j.get("notes") else ''}
   {f'<h3>Deterministic check findings</h3><ul>{checks}</ul>' if checks else ''}
 </section>""")
-    rate = f"{summary['acceptable_rate']:.1%} (95% CI {lo:.1%}–{hi:.1%})" if judged else "not judged"
+    rate = f"{ok / len(judged):.1%} (95% CI {lo:.1%}–{hi:.1%})" if judged else "no judge verdicts"
     (out_dir / "index.html").write_text(f"""<!doctype html><meta charset="utf-8">
 <title>MDX verification sample</title>
 <style>

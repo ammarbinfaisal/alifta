@@ -12,30 +12,21 @@ with its print style (plain / blue / green, bold) and its ROLE:
 
   * text-layer volumes (01-10): words and their boxes come from the text
     layer; brackets are the inline images (exact).
-  * scanned volumes (11-30): words come from tesseract word boxes, colour
-    from the ink pixels in each box; brackets are found as connected
-    components of bracket-coloured pixels.
-
-The deterministic checks compare the LLM's MDX against these words, so
-Qur'an vs hadith is verified, not taken on trust.
+  * Scanned pages are read and verified from the rendered page image.
 """
 
 from __future__ import annotations
 
 import base64
-import csv
-import io
 import re
-import subprocess
 import unicodedata
 from dataclasses import dataclass, field
 from typing import Optional
 
 import numpy as np
 import pymupdf
-from scipy import ndimage
 
-from .config import BLUE, CONTEXT_DPI, GREEN, NEXT_PREVIEW_FRACTION, OCR_DPI, RENDER_DPI
+from .config import BLUE, CONTEXT_DPI, GREEN, NEXT_PREVIEW_FRACTION, RENDER_DPI
 
 QURAN, HADITH = "quran", "hadith"
 OPEN_GLYPH = {QURAN: "﴿", HADITH: "⟮"}
@@ -69,7 +60,8 @@ class SourcePage:
     brackets: list[Bracket] = field(default_factory=list)
     annotated_text: Optional[str] = None   # text layer with style + bracket marks (text kind only)
     body_is_bold: bool = False             # page's base body font is bold (not emphasis)
-    has_arabic: bool = False
+    is_blank: bool = False
+    has_body_ink: bool = False             # scan has visible marks outside the full-width bands
 
     def image_data_url(self) -> str:
         return "data:image/png;base64," + base64.b64encode(self.image_png).decode()
@@ -158,27 +150,6 @@ def _text_layer_brackets(page: pymupdf.Page, doc: pymupdf.Document) -> list[Brac
         if cache[xref]:
             kind, opening = cache[xref]
             out.append(Bracket(kind, opening, tuple(info["bbox"])))
-    return out
-
-
-def _scan_brackets(rgb: np.ndarray, rows_ok: np.ndarray, scale: float) -> list[Bracket]:
-    """Connected components of bracket-coloured pixels, in page coordinates."""
-    out: list[Bracket] = []
-    green, blue = _bracket_mask(rgb)
-    for kind, mask in ((QURAN, green), (HADITH, blue)):
-        mask = mask & rows_ok[:, None]
-        labels, n = ndimage.label(ndimage.binary_dilation(mask, iterations=1))
-        for i, sl in enumerate(ndimage.find_objects(labels), 1):
-            if sl is None:
-                continue
-            h, w = sl[0].stop - sl[0].start, sl[1].stop - sl[1].start
-            # A bracket is a narrow, upright glyph about one text line high.
-            if not (10 * scale <= h <= 40 * scale and 2 * scale <= w <= 16 * scale and h > 1.5 * w):
-                continue
-            comp = (labels[sl] == i) & mask[sl]
-            if comp.sum() < 8:
-                continue
-            out.append(Bracket(kind, _is_opening(comp), (sl[1].start, sl[0].start, sl[1].stop, sl[0].stop)))
     return out
 
 
@@ -300,56 +271,10 @@ def _annotate(items: list, body_is_bold: bool) -> str:
     return re.sub(r"\n{3,}", "\n\n", s).strip()
 
 
-# --------------------------------------------------------------------------
-# Scanned pages
-# --------------------------------------------------------------------------
-def _classify_ink(box: np.ndarray) -> Optional[str]:
-    ink = box[box.astype(int).sum(axis=2) < 600]
-    if len(ink) < 4:
-        return None
-    r, g, b = ink.mean(axis=0)
-    if b > r + 50 and b > g + 30:
-        return "blue"
-    if g > r + 30 and g > b + 10:
-        return "green"
-    return "plain"
-
-
-def _ocr_words(page: pymupdf.Page) -> tuple[list[Word], list[Bracket]]:
-    pix = page.get_pixmap(dpi=OCR_DPI)
-    rgb = _rgb(pix)
-    rows_ok = content_rows(rgb)
-    # eng+ara: the Arabic honorifics (صلى الله عليه وسلم) come out as Arabic
-    # script instead of English-looking garbage ("plws ale alll").
-    proc = subprocess.run(["tesseract", "stdin", "stdout", "-l", "eng+ara", "--psm", "3", "tsv"],
-                          input=pix.tobytes("png"), capture_output=True, check=True)
-    reader = csv.DictReader(io.StringIO(proc.stdout.decode("utf-8", "replace")),
-                            delimiter="\t", quoting=csv.QUOTE_NONE)
-    words: list[Word] = []
-    for row in reader:
-        text = (row.get("text") or "").strip()
-        if not text or float(row.get("conf") or -1) < 0:
-            continue
-        x, y, w, h = (int(row[k]) for k in ("left", "top", "width", "height"))
-        if not rows_ok[min(y + h // 2, len(rows_ok) - 1)]:
-            continue  # banner / footer band
-        style = _classify_ink(rgb[y:y + h, x:x + w])
-        if style is None:
-            continue
-        words.append(Word(clean_text(text), style, False, None, (x, y, x + w, y + h),
-                          (int(row["block_num"]), int(row["par_num"]) * 1000 + int(row["line_num"]))))
-    brackets = _scan_brackets(rgb, rows_ok, scale=OCR_DPI / 150)
-    return words, brackets
-
-
-def scan_has_arabic(words: list[Word]) -> bool:
-    return sum(len(ARABIC_RE.findall(w.text)) for w in words) >= 4
-
-
-# --------------------------------------------------------------------------
 def load_page(doc: pymupdf.Document, vol: int, pdf_page: int) -> SourcePage:
     page = doc.load_page(pdf_page - 1)
-    image_png = page.get_pixmap(dpi=RENDER_DPI).tobytes("png")
+    pix = page.get_pixmap(dpi=RENDER_DPI)
+    image_png = pix.tobytes("png")
     if len(page.get_text().strip()) >= 50:
         words, body_bold = _text_layer_words(page)
         brackets = _text_layer_brackets(page, doc)
@@ -357,11 +282,14 @@ def load_page(doc: pymupdf.Document, vol: int, pdf_page: int) -> SourcePage:
         _assign_roles(items)
         annotated = _annotate(items, body_bold)
         return SourcePage(vol, pdf_page, "text", image_png, words, brackets, annotated, body_bold,
-                          has_arabic=any(ARABIC_RE.search(w.text) for w in words))
-    words, brackets = _ocr_words(page)
-    items = _place_brackets(words, brackets)
-    _assign_roles(items)
-    return SourcePage(vol, pdf_page, "scan", image_png, words, brackets, None, False, scan_has_arabic(words))
+                          is_blank=not words and not brackets)
+    # Skip only completely white images. Pages with ink, including
+    # footer-only pages, go to vision so a sparse scan cannot be skipped here.
+    pixels = _rgb(pix).min(axis=2)
+    ink = pixels < 200
+    body_rows = ink.mean(axis=1) < 0.5
+    return SourcePage(vol, pdf_page, "scan", image_png, is_blank=bool(pixels.min() == 255),
+                      has_body_ink=bool(ink[body_rows].any()))
 
 
 def _png_part(png: bytes) -> dict:

@@ -3,8 +3,6 @@
 # Usage: ./deploy.sh            (sync + install)
 #        ./deploy.sh start      (also start/resume the full run in tmux)
 #
-# One-time on the server (needs sudo, so run it yourself):
-#   sudo apt-get install -y tesseract-ocr tesseract-ocr-ara
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -21,8 +19,6 @@ rsync -az --partial --stats -e "$SSH" \
 $SSH "$HOST" bash -s <<EOF
 set -euo pipefail
 cd "$DEST"
-command -v tesseract >/dev/null || { echo "MISSING: run  sudo apt-get install -y tesseract-ocr tesseract-ocr-ara  on the server"; exit 1; }
-tesseract --list-langs 2>/dev/null | grep -qx ara || { echo "MISSING: tesseract-ocr-ara"; exit 1; }
 [ -d .venv ] || uv venv -q -p 3.12 .venv
 uv pip install -q -p .venv -r requirements.txt
 (cd tools/mdx-check && npm ci --silent)

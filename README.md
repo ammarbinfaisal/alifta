@@ -43,18 +43,20 @@ volume boundary; page-break splits inside a volume are healed on assembly.
 `alifta_mdx/` is an agentic harness around `hyde/kimi-k3.1-pro`
 (reasoning effort `max`):
 
-1. **Source**: render the page; collect its words with style and *role*.
-   Vols 01–10 use the PDF text layer, vols 11–30 tesseract (eng+ara). Qur'an
-   and hadith are wrapped in coloured bracket images (green = Qur'an,
-   blue-grey = hadith), so every word's role is known before the LLM runs.
+1. **Source**: render the page. Extract styled words and bracket positions
+   from the PDF text layer where available. Scanned pages use the image.
 2. **Convert**: the LLM sees the page image (plus the annotated text layer
    on vols 01–10), the previous page's verified MDX and running state
    (current titles, next article number, last book page), and a preview of
    the next page.
-3. **Check** (deterministic): component vocabulary and balance, the real MDX
-   compiler, word recall/precision against the source, Qur'an/hadith role
-   agreement, page markers, chrome, Arabic, page-break flags.
-4. **Repair**: failures go back to the LLM as concrete instructions (up to
+3. **Check**: validate MDX syntax and compilation, page-marker attributes,
+   chrome, Arabic wrapping, and page-break flags. Compare embedded text and
+   its roles directly where available. For scans, make a separate vision call
+   using the conversion model to check wording, bracket roles, and printed page
+   markers. A scan is skipped automatically only when its image is all white.
+   For other scans, a blank result requires a vision pass and no visible marks
+   outside the website bands.
+4. **Repair**: validation failures go back to the LLM as concrete instructions (up to
    3 rounds); the best attempt is kept.
 5. **Volume pass**: book-page continuity, article numbering and page-break
    pairs across pages; implicated pages get one more repair round.
@@ -95,13 +97,14 @@ python -m alifta_mdx run pdfs/*.pdf            # ...the same command resumes
 python -m alifta_mdx status
 python -m alifta_mdx pause                     # from another shell: stop after current pages
 python -m alifta_mdx verify --sample 60
+python -m alifta_mdx verify --kind scan --status failed --all  # review saved failed scan pages
+python -m alifta_mdx verify --kind scan --status ok --sample 20
 python -m alifta_mdx trial pdfs/*.pdf --windows 45   # pre-deploy test into trial/
 ALIFTA_WORKDIR=trial python -m alifta_mdx status     # inspect the trial
 ```
 
 Server: `./deploy.sh` syncs and installs; `./deploy.sh start` starts or
-resumes the run in tmux session `alifta`. One-time on the server:
-`sudo apt-get install -y tesseract-ocr tesseract-ocr-ara`.
+resumes the run in tmux session `alifta`.
 
 Setup: `.env` with `HYDE_INFERENCE_API_KEY`; `pip install -r requirements.txt`;
-`npm ci` in `tools/mdx-check`; tesseract with `eng` and `ara`.
+`npm ci` in `tools/mdx-check`.

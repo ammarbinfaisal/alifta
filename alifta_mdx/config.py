@@ -37,7 +37,6 @@ GREEN = 0x008000  # "(Part No : 1, Page No: 43)" book-page markers
 RENDER_DPI = 150  # current page image sent to the LLM
 CONTEXT_DPI = 110  # previous page image (context only)
 NEXT_PREVIEW_FRACTION = 0.4  # top share of the next page shown as context
-OCR_DPI = 200     # image given to tesseract (scanned volumes only)
 
 # --------------------------------------------------------------------------
 # Component vocabulary: the contract between the harness and the web
@@ -66,13 +65,8 @@ CHROME_PHRASES = [
     "Kingdom of Saudi Arabia Portal of the general Presidency",
 ]
 
-# Deterministic fidelity thresholds. Text-layer pages are compared against
-# exact text; scanned pages against tesseract, which is noisier.
+# Deterministic fidelity thresholds for pages with embedded text.
 #   error: below this the page is sent back for repair
 #   warn:  below this the page is flagged (and oversampled in verification)
-THRESHOLDS = {
-    "text": {"recall_error": 0.95, "recall_warn": 0.99, "precision_error": 0.97,
-             "precision_warn": 0.99, "role_run": 4},
-    "scan": {"recall_error": 0.92, "recall_warn": 0.97, "precision_error": 0.94,
-             "precision_warn": 0.99, "role_run": 6},
-}
+THRESHOLDS = {"recall_error": 0.95, "recall_warn": 0.99, "precision_error": 0.97,
+              "precision_warn": 0.99, "role_run": 4}

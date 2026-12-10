@@ -14,7 +14,7 @@ from difflib import SequenceMatcher
 from typing import Optional
 
 from .config import CHROME_PHRASES, COMPONENTS, SELF_CLOSING, THRESHOLDS
-from .mdx import (COMMENT_RE, TAG_RE, MdxCompiler, attrs, mdx_tokens, page_markers,
+from .mdx import (COMMENT_RE, TAG_RE, MdxCompiler, attrs, continuation_boundaries, mdx_tokens, page_markers,
                   strip_frontmatter, tokens)
 from .source import ARABIC_RE, SourcePage
 
@@ -114,77 +114,7 @@ def _runs(flags: list[bool], words: list[str], min_len: int) -> list[str]:
     return snippets
 
 
-def _edit_distance(a: str, b: str) -> int:
-    prev = list(range(len(b) + 1))
-    for i, ca in enumerate(a, 1):
-        cur = [i]
-        for j, cb in enumerate(b, 1):
-            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
-        prev = cur
-    return prev[-1]
-
-
-def _similar(a: str, b: str) -> bool:
-    """OCR-noise tolerant equality, used only between tokens the sequence
-    alignment already put in the same position (an/on, nat/not, hirn/him)."""
-    if a == b:
-        return True
-    d = _edit_distance(a, b)
-    longest = max(len(a), len(b))
-    if longest <= 4:
-        return d <= 1
-    if longest <= 8:
-        return d <= 2
-    return d <= 3
-
-
-def _fuzzy_align(a: list[str], b: list[str]) -> tuple[int, list[str], list[str]]:
-    """Greedy alignment of two short token runs tolerant of OCR noise.
-    Returns (matched pairs, unmatched a tokens, unmatched b tokens)."""
-    i = j = matched = 0
-    a_left: list[str] = []
-    b_left: list[str] = []
-    while i < len(a) and j < len(b):
-        if _similar(a[i], b[j]):
-            matched += 1
-            i += 1
-            j += 1
-        elif i + 1 < len(a) and _similar(a[i] + a[i + 1], b[j]):   # OCR split one word in two
-            matched += 1
-            i += 2
-            j += 1
-        elif j + 1 < len(b) and _similar(a[i], b[j] + b[j + 1]):
-            matched += 1
-            i += 1
-            j += 2
-        else:
-            # skip whichever side resynchronises sooner
-            ahead_a = next((k for k in range(1, 4) if i + k < len(a) and _similar(a[i + k], b[j])), None)
-            ahead_b = next((k for k in range(1, 4) if j + k < len(b) and _similar(a[i], b[j + k])), None)
-            if ahead_b is not None and (ahead_a is None or ahead_b <= ahead_a):
-                b_left.extend(b[j:j + ahead_b])
-                j += ahead_b
-            elif ahead_a is not None:
-                a_left.extend(a[i:i + ahead_a])
-                i += ahead_a
-            else:
-                a_left.append(a[i])
-                b_left.append(b[j])
-                i += 1
-                j += 1
-    a_left.extend(a[i:])
-    b_left.extend(b[j:])
-    return matched, a_left, b_left
-
-
-_OCR_TABLE = str.maketrans({"1": "i", "l": "i", "|": "i", "5": "s", "0": "o"})
 TINY_PAGE = 40  # tokens: below this, judge fidelity by absolute word counts
-
-
-def _ocr_norm(tok: str) -> str:
-    """Fold common OCR confusions (rn/m, 1/l/i, 5/s, 0/o). Applied to both
-    sides, on scans only, so it can't create a mismatch."""
-    return tok.replace("rn", "m").translate(_OCR_TABLE)
 
 
 _NAME_PARTICLES = {"ibn", "bin", "bint", "abu", "umm", "al", "ul", "ad", "adh", "ar", "as", "ash", "at", "az", "an",
@@ -195,7 +125,7 @@ _NOT_NAMES = {"allah", "he", "him", "his", "exalted", "glorified", "praised", "t
 
 
 def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
-    th = THRESHOLDS[src.kind]
+    th = THRESHOLDS
     src_toks: list[str] = []
     src_style: list[str] = []
     for w in src.words:
@@ -213,10 +143,6 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
     if not out_toks:
         return [Issue("fidelity", "error", "Output has no text but the page does.")], metrics
 
-    # Scans: compare OCR-confusion-folded tokens ("hirn" ~ "him", "11 15" ~ "it is").
-    if src.kind == "scan":
-        src_toks = [_ocr_norm(x) for x in src_toks]
-        out_toks = [_ocr_norm(x) for x in out_toks]
     sm = SequenceMatcher(None, src_toks, out_toks, autojunk=False)
     matched = sum(b.size for b in sm.get_matching_blocks())
 
@@ -251,17 +177,10 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
     issues: list[Issue] = []
     missing, extra = [], []          # runs of 4+ words
     small_missing, small_extra = [], []  # single words / short runs, with context
-    moved = fuzzy = 0
+    moved = 0
     real_missing = real_extra = 0  # unmatched words longer than one letter
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         a_run, b_run = src_toks[i1:i2], out_toks[j1:j2]
-        if op == "replace" and src.kind == "scan":
-            # OCR misspells ("thern", "Vudu!") and splits words ("Rak ahs"):
-            # near-identical words are a match, not a fidelity problem. Text-layer
-            # pages stay exact: there a changed word is a real change.
-            n, a_left, b_left = _fuzzy_align(a_run, b_run)
-            fuzzy += n
-            a_run, b_run = a_left, b_left
         if op in ("delete", "replace") and len(a_run) >= 4:
             got = cover(a_run, out_toks, used_out)
             moved += sum(got)
@@ -285,12 +204,10 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
             ctx = " ".join(out_toks[max(0, j1 - 3):j1])
             small_extra.append(f"{' '.join(b_run)} (after: …{ctx})" if op == "insert" else
                                f"{' '.join(b_run)} instead of: {' '.join(a_run)} (after: …{ctx})")
-    recall = min(1.0, (matched + moved + fuzzy) / len(src_toks))
-    precision = min(1.0, (matched + moved + fuzzy) / len(out_toks))
-    metrics.update(recall=round(recall, 4), precision=round(precision, 4), moved_tokens=moved, fuzzy_tokens=fuzzy)
+    recall = min(1.0, (matched + moved) / len(src_toks))
+    precision = min(1.0, (matched + moved) / len(out_toks))
+    metrics.update(recall=round(recall, 4), precision=round(precision, 4), moved_tokens=moved)
 
-    src_name = "the PDF text layer" if src.kind == "text" else "OCR of the page image"
-    hedge = "" if src.kind == "text" else " (OCR can be wrong: verify against the image and only fix real omissions)"
     tiny = len(src_toks) < TINY_PAGE
     metrics.update(real_missing=real_missing, real_extra=real_extra)
     for kind, value, err_t, warn_t, runs, small, verb, real in (
@@ -305,7 +222,7 @@ def check_fidelity(mdx: str, src: SourcePage) -> tuple[list[Issue], dict]:
                 continue
             detail = "; ".join(f'"{r}"' for r in (runs + small)[:10]) or "(word-order differences only)"
             issues.append(Issue(f"fidelity_{kind}", sev,
-                                f"Compared with {src_name}, {100 * (1 - value):.1f}% of words are {verb}{hedge}. Word runs: {detail}"))
+                                f"Compared with the PDF text layer, {100 * (1 - value):.1f}% of words are {verb}. Word runs: {detail}"))
 
     # Role agreement on aligned words. Roles come from the page's coloured
     # bracket images (green = Qur'an, blue = hadith), so they are reliable.
@@ -381,30 +298,23 @@ _MARKER_RE = re.compile(r"part\s*no\.?\s*:?\s*(\d+)\D{0,12}?page\s*no\.?\s*:?\s*
 
 def source_markers(src: SourcePage) -> list[tuple[int, int]]:
     green = " ".join(w.text for w in src.words if w.style == "green")
-    if src.kind == "scan":
-        # Markers have a fixed format with integer numbers. OCR can read
-        # "Page No. 194" as "Paqe No. 19-4" even on clearly printed pages.
-        green = re.sub(r"\bpaqe\b", "page", green, flags=re.I)
-        green = re.sub(r"(?<=\d)\s*-\s*(?=\d)", "", green)
     return [(int(a), int(b)) for a, b in _MARKER_RE.findall(green)]
 
 
 def check_markers(mdx: str, src: SourcePage) -> list[Issue]:
     got = page_markers(mdx)
-    want = source_markers(src)
     issues: list[Issue] = []
     bad_part = [m for m in got if m[0] != src.vol]
     if bad_part:
         issues.append(Issue("markers", "error", f"PageMarker part should be {src.vol} (this is volume {src.vol}): {bad_part}"))
-    if want != got:
-        if src.kind == "text":
+    if src.kind == "text":
+        want = source_markers(src)
+        if want != got:
             issues.append(Issue("markers", "error",
                                 f"The green page markers on this page are {fmt(want)} (in this order) but you emitted {fmt(got)}."))
-        else:
-            sev = "error" if len(want) != len(got) else "warn"
-            issues.append(Issue("markers", sev,
-                                f"OCR reads the green page markers as {fmt(want)} but you emitted {fmt(got)}. "
-                                "Check the green '(Part No. X; Page No. Y)' lines in the image."))
+    elif any(b <= a for a, b in zip(got, got[1:])):
+        issues.append(Issue("markers", "warn", "Book-page markers repeat or go backwards on this page. "
+                            "Compare their order with the image."))
     return issues
 
 
@@ -437,20 +347,14 @@ def check_hygiene(mdx: str, src: SourcePage) -> list[Issue]:
             extra = "، ".join(f"{word} ×{count}" for word, count in (got - want).most_common(6))
             issues.append(Issue("arabic", "error", "Copy Arabic exactly from the normalized PDF text layer. "
                                 f"Missing: {missing or 'none'}. Extra: {extra or 'none'}."))
-    elif src.has_arabic and "<Arabic>" not in mdx:
-        issues.append(Issue("arabic", "warn", "The page contains Arabic script but the output has no <Arabic> element."))
 
-    body = COMMENT_RE.sub("", mdx).strip()
-    for m in TAG_RE.finditer(body):
-        cont = attrs(m.group(3)).get("cont")
-        if not cont or m.group(1):
-            continue
-        if cont in ("prev", "both") and body[:m.start()].strip():
-            issues.append(Issue("cont", "error", f'<{m.group(2)} cont="{cont}"> must be the very first thing on the page.'))
-        if cont in ("next", "both"):
-            close = re.search(rf"</{m.group(2)}>", body[m.end():])
-            if close and body[m.end() + close.end():].strip():
-                issues.append(Issue("cont", "error", f'<{m.group(2)} cont="{cont}"> must be the very last thing on the page.'))
+    head, tail, marked = continuation_boundaries(mdx)
+    for span in marked:
+        label = f'<{span.name} cont="{span.direction}">'
+        if span.direction in ("prev", "both") and span not in head:
+            issues.append(Issue("cont", "error", f"{label} must start at the page edge, inside any continuing wrappers."))
+        if span.direction in ("next", "both") and span not in tail:
+            issues.append(Issue("cont", "error", f"{label} must end at the page edge, inside any continuing wrappers."))
     return issues
 
 
@@ -460,8 +364,10 @@ def run_checks(mdx: str, src: SourcePage, compiler: Optional[MdxCompiler]) -> tu
     issues = check_syntax(mdx)
     if compiler and not errors(issues):
         issues += check_compile(mdx, compiler)
-    fid, metrics = check_fidelity(mdx, src)
-    issues += fid
+    metrics: dict = {}
+    if src.kind == "text":
+        fidelity, metrics = check_fidelity(mdx, src)
+        issues += fidelity
     issues += check_markers(mdx, src)
     issues += check_hygiene(mdx, src)
     return issues, metrics

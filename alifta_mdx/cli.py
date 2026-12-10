@@ -155,7 +155,8 @@ def cmd_check(args: argparse.Namespace) -> None:
     """Re-run deterministic checks on stored output (after changing a check)."""
     import pymupdf
 
-    from .checks import errors, run_checks
+    from .checks import Issue, errors, run_checks
+    from .judge import judge_issues
     from .mdx import MdxCompiler
     from .source import load_page
     from .state import State
@@ -170,6 +171,13 @@ def cmd_check(args: argparse.Namespace) -> None:
                 continue
             src = load_page(doc, vol, r["pdf_page"])
             issues, metrics = run_checks(r["mdx"], src, comp)
+            if src.kind == "scan":
+                report = json.loads(r["metrics"] or "{}").get("vision_judge")
+                if report:
+                    metrics["vision_judge"] = report
+                    issues += judge_issues(report)
+                else:
+                    issues.append(Issue("vision_unverified", "warn", "Saved MDX has no recorded vision judgment."))
             status = "failed" if errors(issues) else "warn" if issues else "ok"
             moves[f"{r['status']}->{status}"] += 1
             st.set_page_fields(vol, r["pdf_page"], status=status, metrics=json.dumps(metrics),
@@ -208,8 +216,9 @@ def cmd_quran_refs(args: argparse.Namespace) -> None:
 
 def cmd_verify(args: argparse.Namespace) -> None:
     from .verify import verify
-    verify(args.sample, args.seed, args.volumes, None if args.no_judge else args.judge_model, args.workers,
-           args.reasoning_effort)
+    verify(None if args.all else args.sample, args.seed, args.volumes,
+           None if args.no_judge else args.judge_model, args.workers, args.reasoning_effort,
+           kind=args.kind, status=args.status)
 
 
 def main() -> None:
@@ -265,7 +274,11 @@ def main() -> None:
     q.set_defaults(func=cmd_quran_refs)
 
     v = sub.add_parser("verify", help="random-sample audit")
-    v.add_argument("--sample", type=int, default=30)
+    sample = v.add_mutually_exclusive_group()
+    sample.add_argument("--sample", type=int, default=30)
+    sample.add_argument("--all", action="store_true", help="audit all matching saved MDX")
+    v.add_argument("--kind", choices=("scan", "text"), help="filter by source type")
+    v.add_argument("--status", choices=("ok", "warn", "failed"), help="filter by saved page status")
     v.add_argument("--seed", type=int, default=0)
     v.add_argument("--volumes", type=int, nargs="*")
     v.add_argument("--judge-model", default=DEFAULT_MODEL)
