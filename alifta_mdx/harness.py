@@ -354,10 +354,13 @@ def run_volume(pdf: str, opts: Options) -> dict:
             targets = [q for q in sorted(vissues) if (r := state.page(vol, q)) and not r["volume_repaired"]]
             if targets:
                 log(f"volume pass: {len(targets)} page(s) implicated by cross-page checks")
-            for q in targets:
+            for i, q in enumerate(targets, 1):
                 if state.paused():
                     state.set_volume(vol, "paused")
                     return {"volume": vol, "paused": True, **counts}
+                # Every page is saved by now, so without this the volume looks idle
+                # ("running", n/n, 0 busy) while its slot is busy with these repairs.
+                state.set_volume(vol, "vol-pass", note=f"{i}/{len(targets)} p{q}")
                 current = q
                 src = load_page(doc, vol, q)
                 old = state.page(vol, q)["mdx"] or ""

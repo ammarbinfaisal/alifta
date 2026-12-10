@@ -134,8 +134,11 @@ def cmd_status(_args: argparse.Namespace) -> None:
         tot.update(c)
         total = vols[v]["total_pages"] if v in vols else "?"
         top = ", ".join(f"{k}:{n}" for k, n in codes.get(v, Counter()).most_common(3))
+        vpass = v in vols and vols[v]["status"] == "vol-pass"
+        if vpass:  # cross-page repair round: pages are all saved but the worker is busy
+            top = f"volume pass {vols[v]['note']}; " + top
         print(f"{v:>3} {(vols[v]['status'] if v in vols else '?'):8} {done:>4}/{total:<4} {c['ok']:>5} {c['warn']:>5} "
-              f"{c['failed']:>5} {c['in_progress']:>4} {c['tokens'] // max(done, 1):>9,} {c['seconds'] / max(done, 1):>6.0f}  {top}")
+              f"{c['failed']:>5} {c['in_progress'] + vpass:>4} {c['tokens'] // max(done, 1):>9,} {c['seconds'] / max(done, 1):>6.0f}  {top}")
     done = tot["ok"] + tot["warn"] + tot["failed"]
     print(f"total: {done} pages done ({tot['ok']} ok, {tot['warn']} warn, {tot['failed']} failed), "
           f"{tot['tokens']:,} tokens, {tot['attempts'] / max(done, 1):.2f} attempts/page"
