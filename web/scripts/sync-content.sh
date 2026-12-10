@@ -14,14 +14,17 @@ rsync -az --delete -e "$SSH" "$HOST:$DEST/mdx/" ./mdx/
 
 # Per-volume progress from the harness state DB: a volume is complete only when
 # every PDF page has a saved result (title and blank pages included).
+# Opened read-only, not through State(): the run may be live, and on 2026-12-10 the
+# workers' WAL file vanished right after a read-write State() from this script
+# (their next ~15 pages were lost). A read-only connection never checkpoints or
+# deletes the WAL.
 $SSH "$HOST" "cd $DEST && .venv/bin/python -" > web/data/progress.json <<'PY'
-import json
-from alifta_mdx.state import State
-st = State()
+import json, sqlite3
+db = sqlite3.connect("file:work/state.sqlite?mode=ro", uri=True)
 out = {}
-for v in st.db.execute("SELECT vol, total_pages, status FROM volumes ORDER BY vol"):
-    done = st.db.execute("SELECT COUNT(*) FROM pages WHERE vol=? AND status IN ('ok','warn','failed')", (v["vol"],)).fetchone()[0]
-    out[v["vol"]] = {"done": done, "total": v["total_pages"], "state": v["status"]}
+for vol, total, status in db.execute("SELECT vol, total_pages, status FROM volumes ORDER BY vol"):
+    done = db.execute("SELECT COUNT(*) FROM pages WHERE vol=? AND status IN ('ok','warn','failed')", (vol,)).fetchone()[0]
+    out[vol] = {"done": done, "total": total, "state": status}
 print(json.dumps(out))
 PY
 
