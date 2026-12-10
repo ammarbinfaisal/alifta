@@ -1,6 +1,6 @@
 // Site identity and structured-data builders. SITE_URL is a build-time setting
 // (Coolify build arg / env); canonical URLs, the sitemap and JSON-LD all derive from it.
-export const SITE_URL = (process.env.SITE_URL ?? process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+export const SITE_URL = (process.env.SITE_URL ?? process.env.NEXT_PUBLIC_SITE_URL ?? "https://alifta.xyz").replace(/\/$/, "");
 export const SITE_NAME = "Majmoo‘ al-Fatawa of Ibn Baz";
 export const SITE_DESCRIPTION =
   "The collected fatwas and treatises of Shaykh ‘Abdul-‘Aziz ibn ‘Abdullah ibn Baz in English: rulings on belief, prayer, fasting, Zakah, Hajj, trade, marriage and more, searchable and cited to the printed volumes.";

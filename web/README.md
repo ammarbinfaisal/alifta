@@ -6,7 +6,7 @@ SEO output (canonical URLs, Open Graph, JSON-LD, sitemap.xml, robots.txt) genera
 
 ```sh
 scripts/sync-content.sh          # pull mdx/ + progress from the conversion server, refresh verse refs
-SITE_URL=https://<domain> npm run build   # next build -> out/, then pagefind indexes out/
+npm run build                    # next build (SITE_URL defaults to https://alifta.xyz) -> out/, then pagefind indexes out/
 npm run serve                    # preview out/ on :3210
 ```
 
@@ -18,7 +18,7 @@ npm run serve                    # preview out/ on :3210
 ## Deploy (Coolify)
 
 Dockerfile build, base directory `/` (the image needs `mdx/` and `web/`), Dockerfile `/web/Dockerfile`,
-port 80, build arg `SITE_URL`. nginx serves `out/` (`web/nginx.conf`).
+port 80; domain alifta.xyz (`SITE_URL` build arg overrides). nginx serves `out/` (`web/nginx.conf`).
 
 ## Design
 

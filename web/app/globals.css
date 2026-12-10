@@ -15,6 +15,7 @@
   --quran: #1d5a46;
   --hadith: #2f3f73;
   --person: #6a3d1a;
+  --quote: #6b2f4f;
   --rule: #d6c39d;
   --mark: #f0d98a;
   --shadow: 0 1px 0 rgb(255 255 255 / 0.6) inset, 0 1px 2px rgb(60 40 10 / 0.08);
@@ -49,6 +50,7 @@
     --quran: #8fcab0;
     --hadith: #aab8ea;
     --person: #e0b48a;
+    --quote: #e2b0cc;
     --rule: #3d3227;
     --mark: #5a4718;
     --shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset;
@@ -66,6 +68,7 @@
   --quran: #8fcab0;
   --hadith: #aab8ea;
   --person: #e0b48a;
+  --quote: #e2b0cc;
   --rule: #3d3227;
   --mark: #5a4718;
   --shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset;
@@ -631,12 +634,28 @@ q.hadith::after {
   color: var(--ink-soft);
   font-variant-numeric: lining-nums;
 }
+/* Inline quotation (scholars, books): its own colour and a fine underline, no rule or indent. */
+q.quote {
+  color: var(--quote);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--quote) 35%, transparent);
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.22em;
+}
+q.quote::before,
+q.quote::after {
+  content: none;
+}
+
 .quran--block,
 .hadith--block,
-.quote {
+figure.quote {
   margin: 1.75rem 0;
   padding: 0 0 0 1.25rem;
   border-left: 1px solid var(--rule);
+}
+figure.quote blockquote {
+  color: var(--quote);
 }
 .quran--block blockquote {
   font-size: 1.04em;
