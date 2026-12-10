@@ -965,3 +965,9 @@ q.hadith.is-quoted::after,
   color: var(--quran);
   text-decoration-color: currentColor;
 }
+
+@media (max-width: 30rem) {
+  .wordmark-sub {
+    display: none;
+  }
+}

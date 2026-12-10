@@ -37,7 +37,7 @@ export function SearchBox({ autoFocus = false, initial = "" }: { autoFocus?: boo
         type="search"
         defaultValue={initial}
         autoFocus={autoFocus}
-        placeholder="Ask about a ruling — e.g. shortening prayer while travelling"
+        placeholder="What is the ruling on…"
         autoComplete="off"
       />
       <button type="submit">Search</button>

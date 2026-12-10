@@ -13,7 +13,9 @@ export default function Home() {
           <p className="hero-ar" lang="ar" dir="rtl">
             مجموع فتاوى ومقالات متنوعة
           </p>
-          <h1 className="hero-title">Majmoo‘ al-Fatawa</h1>
+          <h1 className="hero-title">
+            Majmoo‘ <span className="nowrap">al-Fatawa</span>
+          </h1>
           <p className="hero-sub">
             The collected fatwas and treatises of Shaykh <span className="nowrap">‘Abdul-‘Aziz ibn ‘Abdullah</span> ibn Baz
           </p>
