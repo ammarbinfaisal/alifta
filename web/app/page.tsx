@@ -1,7 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Band, Divider } from "@/components/ornament";
 import { SearchBox } from "@/components/search";
 import { VOLUME_COUNT, arabicNumeral, getToc, sectionCount, volumeHref, volumeProgress, volumeTopics } from "@/lib/content";
+
+// The canonical lives here, not in the layout: inherited, it made every 404 claim to be "/".
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   const volumes = Array.from({ length: VOLUME_COUNT }, (_, i) => i + 1);

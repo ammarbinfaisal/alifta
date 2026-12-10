@@ -20,7 +20,6 @@ export const metadata: Metadata = {
   applicationName: SITE_NAME,
   authors: [{ name: "Shaykh ‘Abdul-‘Aziz ibn ‘Abdullah ibn Baz" }],
   keywords: ["Ibn Baz", "fatwa", "fatawa", "Majmoo al-Fatawa", "Islamic rulings", "fiqh", "English fatwas", "Salah", "Zakah", "Hajj", "Sawm"],
-  alternates: { canonical: "/" },
   openGraph: { type: "website", siteName: SITE_NAME, locale: "en_US", url: "/", title: SITE_NAME, description: SITE_DESCRIPTION },
   twitter: { card: "summary_large_image", title: SITE_NAME, description: SITE_DESCRIPTION },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-snippet": -1, "max-image-preview": "large" } },
