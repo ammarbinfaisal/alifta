@@ -23,6 +23,8 @@ import random
 import sys
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor, as_completed
+from contextlib import closing
+from multiprocessing import get_context
 from pathlib import Path
 
 from .config import DEFAULT_MAX_TOKENS, DEFAULT_MODEL, DEFAULT_REASONING, paths
@@ -51,34 +53,45 @@ def _die_with_parent(parent_pid: int) -> None:
     threading.Thread(target=watch, daemon=True).start()
 
 
-def _run_jobs(jobs: list[tuple[str, object]], parallel: int) -> None:
+def _run_jobs(jobs: list[tuple[str, object]], parallel: int) -> bool:
     """Run (pdf, Options) jobs, `parallel` at a time; a new job starts as soon
     as one finishes. Ctrl+C pauses everything; the next run resumes."""
     from .harness import run_volume
     from .state import State
 
-    State().set_flag("pause", None)  # a fresh run clears an earlier `pause`
+    state = State()
+    with closing(state.db):
+        state.set_flag("pause", None)  # a fresh run clears an earlier `pause`
+
+    # Each worker opens its own SQLite connection without inheriting the
+    # parent's SQLite or WAL handles on systems where the default is fork.
     pool = ProcessPoolExecutor(max_workers=max(1, min(parallel, len(jobs))),
+                               mp_context=get_context("spawn"),
                                initializer=_die_with_parent, initargs=(os.getpid(),))
+    had_crashes = False
     try:
         futs = {pool.submit(run_volume, pdf, opts): pdf for pdf, opts in jobs}
         for fut in as_completed(futs):
             try:
                 fut.result()
             except Exception as e:  # one bad volume shouldn't stop the others
+                had_crashes = True
                 print(f"[{Path(futs[fut]).name}] crashed: {type(e).__name__}: {e}", file=sys.stderr, flush=True)
         pool.shutdown()
     except KeyboardInterrupt:
         print("\nPaused. Work so far is saved; run the same command again to resume.", flush=True)
         pool.shutdown(wait=True, cancel_futures=True)
         sys.exit(130)
+    return had_crashes
 
 
 def cmd_run(args: argparse.Namespace) -> None:
     from .harness import volume_number
     pdfs = sorted((str(p) for p in args.pdfs), key=lambda p: volume_number(Path(p)))
-    _run_jobs([(pdf, _options(args, args.pages)) for pdf in pdfs], args.parallel)
+    had_crashes = _run_jobs([(pdf, _options(args, args.pages)) for pdf in pdfs], args.parallel)
     cmd_status(args)
+    if had_crashes:
+        sys.exit(1)
 
 
 def cmd_trial(args: argparse.Namespace) -> None:
@@ -105,8 +118,10 @@ def cmd_trial(args: argparse.Namespace) -> None:
     print(f"trial: {len(jobs)} windows of {args.size} pages -> {paths().work}", flush=True)
     for pdf, o in jobs:
         print(f"  vol{volume_number(Path(pdf)):02d} pages {o.pages}")
-    _run_jobs(jobs, args.parallel)
+    had_crashes = _run_jobs(jobs, args.parallel)
     cmd_status(args)
+    if had_crashes:
+        sys.exit(1)
 
 
 def cmd_status(_args: argparse.Namespace) -> None:
