@@ -1,0 +1,210 @@
+{
+ "volume": 27,
+ "source_pdf": "en_27_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 92,
+ "sections": [
+  {
+   "title": "Volume 27: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    null,
+    null
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/index.mdx",
+   "children": [
+    {
+     "title": "Basmalah (saying, \"Bismillah Al-Rahman, Al-Rahim [In the Name of Allah, the Most Gracious, the Most Merciful]\")",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      1,
+      1
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/001-basmalah-saying-bismillah-al-rahman-al-rahim-in-the-name-of.mdx"
+    },
+    {
+     "title": "Note",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      1,
+      4
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/002-note.mdx"
+    },
+    {
+     "title": "1- No way to realize \\`Ibadah except through Da\\`wah",
+     "level": 2,
+     "number": 1,
+     "book_pages": [
+      5,
+      27
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/003-1-no-way-to-realize-ibadah-except-through-da-wah.mdx"
+    },
+    {
+     "title": "2- Merit of Da\\`wah to Allah (Exalted be He)",
+     "level": 2,
+     "number": 2,
+     "book_pages": [
+      28,
+      58
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/004-2-merit-of-da-wah-to-allah-exalted-be-he.mdx"
+    },
+    {
+     "title": "3- Da\\`wah to Allah and the manners of the Du\\`ah",
+     "level": 2,
+     "number": 3,
+     "book_pages": [
+      58,
+      67
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-3-da-wah-to-allah-and-the-manners-of-the-du-ah/index.mdx",
+     "children": [
+      {
+       "title": "The first point: Da\\`wah to Allah: Merits and ruling:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        67,
+        73
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-3-da-wah-to-allah-and-the-manners-of-the-du-ah/001-the-first-point-da-wah-to-allah-merits-and-ruling.mdx"
+      },
+      {
+       "title": "The Merits of Da\\`wah to Allah:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        73,
+        76
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-3-da-wah-to-allah-and-the-manners-of-the-du-ah/002-the-merits-of-da-wah-to-allah.mdx"
+      },
+      {
+       "title": "The manner of Da\\`wah :",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        76,
+        90
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-3-da-wah-to-allah-and-the-manners-of-the-du-ah/003-the-manner-of-da-wah.mdx"
+      },
+      {
+       "title": "The objective and target of Da\\`wah is",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        90,
+        96
+       ],
+       "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/005-3-da-wah-to-allah-and-the-manners-of-the-du-ah/004-the-objective-and-target-of-da-wah-is.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Obligation on Muslims toward their Din and worldly life",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      97,
+      148
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/006-obligation-on-muslims-toward-their-din-and-worldly-life.mdx"
+    },
+    {
+     "title": "5- Da\\`wah to Allah and the recommended way to do it",
+     "level": 2,
+     "number": 5,
+     "book_pages": [
+      149,
+      166
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/007-5-da-wah-to-allah-and-the-recommended-way-to-do-it.mdx"
+    },
+    {
+     "title": "6- Da\\`wah and its impact on society",
+     "level": 2,
+     "number": 6,
+     "book_pages": [
+      166,
+      170
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/008-6-da-wah-and-its-impact-on-society.mdx"
+    },
+    {
+     "title": "7- Ranks of Da\\`wah to Allah",
+     "level": 2,
+     "number": 7,
+     "book_pages": [
+      170,
+      174
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/009-7-ranks-of-da-wah-to-allah.mdx"
+    },
+    {
+     "title": "Advice to all Muslims",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      174,
+      188
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/010-advice-to-all-muslims.mdx"
+    },
+    {
+     "title": "The duty of cooperation in righteousness and piety",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      188,
+      200
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/011-the-duty-of-cooperation-in-righteousness-and-piety.mdx"
+    },
+    {
+     "title": "Advice for King Faysal ibn \\`Abdul-\\`Aziz concerning Da\\`wah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      201,
+      204
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/012-advice-for-king-faysal-ibn-abdul-aziz-concerning-da-wah.mdx"
+    },
+    {
+     "title": "11- Advising a prince in the occasion of the start of his assignment to some regions in the Kingdom of Saudi Arabia",
+     "level": 2,
+     "number": 11,
+     "book_pages": [
+      205,
+      207
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/013-11-advising-a-prince-in-the-occasion-of-the-start-of-his-ass.mdx"
+    },
+    {
+     "title": "A call to let only qualified professors give lectures in the university",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      207,
+      208
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/014-a-call-to-let-only-qualified-professors-give-lectures-in-the.mdx"
+    }
+   ]
+  }
+ ]
+}

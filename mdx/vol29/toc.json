@@ -1,0 +1,784 @@
+{
+ "volume": 29,
+ "source_pdf": "en_29_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 77,
+ "sections": [
+  {
+   "title": "Volume 29: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    3,
+    3
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r.mdx"
+  },
+  {
+   "title": "Book on Taharah appendices",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    4,
+    4
+   ],
+   "path": "002-book-on-taharah-appendices/index.mdx",
+   "children": [
+    {
+     "title": "Chapter on water",
+     "level": 3,
+     "number": null,
+     "book_pages": [
+      4,
+      4
+     ],
+     "path": "002-book-on-taharah-appendices/001-chapter-on-water.mdx"
+    },
+    {
+     "title": "1- Ruling on water contaminated by a pure substance",
+     "level": 2,
+     "number": 1,
+     "book_pages": [
+      4,
+      8
+     ],
+     "path": "002-book-on-taharah-appendices/002-1-ruling-on-water-contaminated-by-a-pure-substance/index.mdx",
+     "children": [
+      {
+       "title": "Chapter on Utensils",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        9,
+        9
+       ],
+       "path": "002-book-on-taharah-appendices/002-1-ruling-on-water-contaminated-by-a-pure-substance/001-chapter-on-utensils.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Ruling on using gold and silver utensils",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      9,
+      11
+     ],
+     "path": "002-book-on-taharah-appendices/003-ruling-on-using-gold-and-silver-utensils.mdx"
+    },
+    {
+     "title": "3- Ruling on using gold and silver in buildings",
+     "level": 2,
+     "number": 3,
+     "book_pages": [
+      11,
+      12
+     ],
+     "path": "002-book-on-taharah-appendices/004-3-ruling-on-using-gold-and-silver-in-buildings.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Istinja'",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    13,
+    13
+   ],
+   "path": "003-chapter-on-istinja/index.mdx",
+   "children": [
+    {
+     "title": "4- Ruling on offering Salah without performing Istinja'",
+     "level": 2,
+     "number": 4,
+     "book_pages": [
+      13,
+      13
+     ],
+     "path": "003-chapter-on-istinja/001-4-ruling-on-offering-salah-without-performing-istinja.mdx"
+    },
+    {
+     "title": "5- Ruling on using tissues in Istinja'",
+     "level": 2,
+     "number": 5,
+     "book_pages": [
+      14,
+      14
+     ],
+     "path": "003-chapter-on-istinja/002-5-ruling-on-using-tissues-in-istinja.mdx"
+    },
+    {
+     "title": "6- Ruling on Istijmar while there is water",
+     "level": 2,
+     "number": 6,
+     "book_pages": [
+      15,
+      15
+     ],
+     "path": "003-chapter-on-istinja/003-6-ruling-on-istijmar-while-there-is-water.mdx"
+    },
+    {
+     "title": "7- Ruling on removing urine and stool with paper",
+     "level": 2,
+     "number": 7,
+     "book_pages": [
+      15,
+      17
+     ],
+     "path": "003-chapter-on-istinja/004-7-ruling-on-removing-urine-and-stool-with-paper.mdx"
+    },
+    {
+     "title": "8- Ruling on praying while neglecting Taharah",
+     "level": 2,
+     "number": 8,
+     "book_pages": [
+      17,
+      17
+     ],
+     "path": "003-chapter-on-istinja/005-8-ruling-on-praying-while-neglecting-taharah.mdx"
+    },
+    {
+     "title": "9- Ruling on Istinja' after breaking wind",
+     "level": 2,
+     "number": 9,
+     "book_pages": [
+      18,
+      19
+     ],
+     "path": "003-chapter-on-istinja/006-9-ruling-on-istinja-after-breaking-wind.mdx"
+    },
+    {
+     "title": "10- Ruling on jerking the penis",
+     "level": 2,
+     "number": 10,
+     "book_pages": [
+      20,
+      20
+     ],
+     "path": "003-chapter-on-istinja/007-10-ruling-on-jerking-the-penis.mdx"
+    },
+    {
+     "title": "11- Doubting the discharge of Madhy after Wudu\\`",
+     "level": 2,
+     "number": 11,
+     "book_pages": [
+      20,
+      21
+     ],
+     "path": "003-chapter-on-istinja/008-11-doubting-the-discharge-of-madhy-after-wudu.mdx"
+    },
+    {
+     "title": "12- Ruling on washing the urine drops",
+     "level": 2,
+     "number": 12,
+     "book_pages": [
+      22,
+      23
+     ],
+     "path": "003-chapter-on-istinja/009-12-ruling-on-washing-the-urine-drops.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Sunan-ul-Fitrah and the supererogatory acts of Wudu'",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    24,
+    24
+   ],
+   "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/index.mdx",
+   "children": [
+    {
+     "title": "13- Ruling on mentioning Allah's Name on performing Wudu'",
+     "level": 2,
+     "number": 13,
+     "book_pages": [
+      24,
+      26
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/001-13-ruling-on-mentioning-allahs-name-on-performing-wudu.mdx"
+    },
+    {
+     "title": "14- Virtue of Miswak",
+     "level": 2,
+     "number": 14,
+     "book_pages": [
+      26,
+      27
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/002-14-virtue-of-miswak.mdx"
+    },
+    {
+     "title": "15- Ruling on pronouncing Shahadah when performing Wudu'",
+     "level": 2,
+     "number": 15,
+     "book_pages": [
+      27,
+      28
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/003-15-ruling-on-pronouncing-shahadah-when-performing-wudu.mdx"
+    },
+    {
+     "title": "16- Ruling on extending Salam in places for Wudu'",
+     "level": 2,
+     "number": 16,
+     "book_pages": [
+      28,
+      29
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/004-16-ruling-on-extending-salam-in-places-for-wudu.mdx"
+    },
+    {
+     "title": "17- Ruling on Tasmiyah and Wudu' inside bathrooms",
+     "level": 2,
+     "number": 17,
+     "book_pages": [
+      29,
+      31
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/005-17-ruling-on-tasmiyah-and-wudu-inside-bathrooms.mdx"
+    },
+    {
+     "title": "18- Ruling on reciting Qur'an in bathrooms",
+     "level": 2,
+     "number": 18,
+     "book_pages": [
+      31,
+      31
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/006-18-ruling-on-reciting-quran-in-bathrooms.mdx"
+    },
+    {
+     "title": "19- Obligation of letting the beard grow and prohibition of cutting or trimming it",
+     "level": 2,
+     "number": 19,
+     "book_pages": [
+      32,
+      36
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/007-19-obligation-of-letting-the-beard-grow-and-prohibition-of-c.mdx"
+    },
+    {
+     "title": "20- Letting the beard grow following the Messenger of Allah and observing his orders",
+     "level": 2,
+     "number": 20,
+     "book_pages": [
+      37,
+      39
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/008-20-letting-the-beard-grow-following-the-messenger-of-allah-a.mdx"
+    },
+    {
+     "title": "21- Ruling on removing hair from men's faces",
+     "level": 2,
+     "number": 21,
+     "book_pages": [
+      39,
+      40
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/009-21-ruling-on-removing-hair-from-mens-faces.mdx"
+    },
+    {
+     "title": "22- The limits of the beard",
+     "level": 2,
+     "number": 22,
+     "book_pages": [
+      40,
+      40
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/010-22-the-limits-of-the-beard.mdx"
+    },
+    {
+     "title": "23- Ruling on cutting and clipping the beard",
+     "level": 2,
+     "number": 23,
+     "book_pages": [
+      40,
+      41
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/011-23-ruling-on-cutting-and-clipping-the-beard.mdx"
+    },
+    {
+     "title": "24- Explaining that the hair of the cheek is included in the beard",
+     "level": 2,
+     "number": 24,
+     "book_pages": [
+      41,
+      41
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/012-24-explaining-that-the-hair-of-the-cheek-is-included-in-the.mdx"
+    },
+    {
+     "title": "25- Ruling on dyeing the beard black",
+     "level": 2,
+     "number": 25,
+     "book_pages": [
+      42,
+      42
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/013-25-ruling-on-dyeing-the-beard-black.mdx"
+    },
+    {
+     "title": "26- An issue concerning the prohibition of shaving the beard",
+     "level": 2,
+     "number": 26,
+     "book_pages": [
+      43,
+      43
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/014-26-an-issue-concerning-the-prohibition-of-shaving-the-beard.mdx"
+    },
+    {
+     "title": "27- Ruling on cutting the beard",
+     "level": 2,
+     "number": 27,
+     "book_pages": [
+      44,
+      45
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/015-27-ruling-on-cutting-the-beard.mdx"
+    },
+    {
+     "title": "Ruling on shortening the hair for women",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      45,
+      46
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/016-ruling-on-shortening-the-hair-for-women.mdx"
+    },
+    {
+     "title": "29- Ruling on hair extensions",
+     "level": 2,
+     "number": 29,
+     "book_pages": [
+      46,
+      46
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/017-29-ruling-on-hair-extensions.mdx"
+    },
+    {
+     "title": "30- Ruling on women having their hair cut",
+     "level": 2,
+     "number": 30,
+     "book_pages": [
+      46,
+      47
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/018-30-ruling-on-women-having-their-hair-cut.mdx"
+    },
+    {
+     "title": "31- The ruling on a man applying henna on his hands and feet",
+     "level": 2,
+     "number": 31,
+     "book_pages": [
+      47,
+      48
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/019-31-the-ruling-on-a-man-applying-henna-on-his-hands-and-feet.mdx"
+    },
+    {
+     "title": "32- The ruling on shaving the pubic hair and the armpits",
+     "level": 2,
+     "number": 32,
+     "book_pages": [
+      48,
+      49
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/020-32-the-ruling-on-shaving-the-pubic-hair-and-the-armpits.mdx"
+    },
+    {
+     "title": "33- Ruling on letting the nails grow long",
+     "level": 2,
+     "number": 33,
+     "book_pages": [
+      50,
+      50
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/021-33-ruling-on-letting-the-nails-grow-long.mdx"
+    },
+    {
+     "title": "34- Circumcision is one of the most stressed Sunan-ul-Fitrah",
+     "level": 2,
+     "number": 34,
+     "book_pages": [
+      51,
+      52
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/022-34-circumcision-is-one-of-the-most-stressed-sunan-ul-fitrah.mdx"
+    },
+    {
+     "title": "35- Ruling on rinsing the mouth out before Salah to get rid of food remnants",
+     "level": 2,
+     "number": 35,
+     "book_pages": [
+      52,
+      53
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/023-35-ruling-on-rinsing-the-mouth-out-before-salah-to-get-rid-o.mdx"
+    },
+    {
+     "title": "36- Ruling on offering a number of Salahs with one Wudu'",
+     "level": 2,
+     "number": 36,
+     "book_pages": [
+      53,
+      53
+     ],
+     "path": "004-chapter-on-sunan-ul-fitrah-and-the-supererogatory-acts-of-wu/024-36-ruling-on-offering-a-number-of-salahs-with-one-wudu.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Fara'id Al-Wudu'",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    54,
+    54
+   ],
+   "path": "005-faraid-al-wudu/index.mdx",
+   "children": [
+    {
+     "title": "37- The Prophet's way of Wudu'",
+     "level": 2,
+     "number": 37,
+     "book_pages": [
+      54,
+      57
+     ],
+     "path": "005-faraid-al-wudu/001-37-the-prophets-way-of-wudu.mdx"
+    },
+    {
+     "title": "38- Istinja' is not one of the Fara\\`id of Wudu'",
+     "level": 2,
+     "number": 38,
+     "book_pages": [
+      58,
+      59
+     ],
+     "path": "005-faraid-al-wudu/002-38-istinja-is-not-one-of-the-fara-id-of-wudu.mdx"
+    },
+    {
+     "title": "39- Ruling on leading people in Salah while not being in Taharah (ritual purification)",
+     "level": 2,
+     "number": 39,
+     "book_pages": [
+      60,
+      60
+     ],
+     "path": "005-faraid-al-wudu/003-39-ruling-on-leading-people-in-salah-while-not-being-in-taha/index.mdx",
+     "children": [
+      {
+       "title": "A question from the presenter of the program:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        60,
+        60
+       ],
+       "path": "005-faraid-al-wudu/003-39-ruling-on-leading-people-in-salah-while-not-being-in-taha/001-a-question-from-the-presenter-of-the-program.mdx"
+      }
+     ]
+    },
+    {
+     "title": "40- Obligation of washing thoroughly the body parts of Wudu'",
+     "level": 2,
+     "number": 40,
+     "book_pages": [
+      61,
+      61
+     ],
+     "path": "005-faraid-al-wudu/004-40-obligation-of-washing-thoroughly-the-body-parts-of-wudu.mdx"
+    },
+    {
+     "title": "41- How to perform Wudu' while swimming in the sea",
+     "level": 2,
+     "number": 41,
+     "book_pages": [
+      61,
+      62
+     ],
+     "path": "005-faraid-al-wudu/005-41-how-to-perform-wudu-while-swimming-in-the-sea.mdx"
+    },
+    {
+     "title": "42- An Issue on Wudu'",
+     "level": 2,
+     "number": 42,
+     "book_pages": [
+      62,
+      63
+     ],
+     "path": "005-faraid-al-wudu/006-42-an-issue-on-wudu.mdx"
+    },
+    {
+     "title": "43- Ruling on wiping the hair in Wudu' after applying oil to it",
+     "level": 2,
+     "number": 43,
+     "book_pages": [
+      63,
+      63
+     ],
+     "path": "005-faraid-al-wudu/007-43-ruling-on-wiping-the-hair-in-wudu-after-applying-oil-to-i.mdx"
+    },
+    {
+     "title": "44- The ruling on reciting Qur'an without performing Wudu'",
+     "level": 2,
+     "number": 44,
+     "book_pages": [
+      64,
+      65
+     ],
+     "path": "005-faraid-al-wudu/008-44-the-ruling-on-reciting-quran-without-performing-wudu.mdx"
+    },
+    {
+     "title": "45- Ruling on a child being in a state of impurity while reciting the Qur\\`an",
+     "level": 2,
+     "number": 45,
+     "book_pages": [
+      66,
+      66
+     ],
+     "path": "005-faraid-al-wudu/009-45-ruling-on-a-child-being-in-a-state-of-impurity-while-reci.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on wiping over Khuffs",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    67,
+    67
+   ],
+   "path": "006-chapter-on-wiping-over-khuffs/index.mdx",
+   "children": [
+    {
+     "title": "46- Clarification of the time limit for wiping over the socks",
+     "level": 2,
+     "number": 46,
+     "book_pages": [
+      67,
+      67
+     ],
+     "path": "006-chapter-on-wiping-over-khuffs/001-46-clarification-of-the-time-limit-for-wiping-over-the-socks.mdx"
+    },
+    {
+     "title": "47- Conditions of wiping over the socks",
+     "level": 2,
+     "number": 47,
+     "book_pages": [
+      68,
+      68
+     ],
+     "path": "006-chapter-on-wiping-over-khuffs/002-47-conditions-of-wiping-over-the-socks.mdx"
+    },
+    {
+     "title": "48 - Wiping over the socks and shoes",
+     "level": 2,
+     "number": 48,
+     "book_pages": [
+      69,
+      70
+     ],
+     "path": "006-chapter-on-wiping-over-khuffs/003-48-wiping-over-the-socks-and-shoes.mdx"
+    },
+    {
+     "title": "49- A question on wiping over socks and sandals",
+     "level": 2,
+     "number": 49,
+     "book_pages": [
+      71,
+      71
+     ],
+     "path": "006-chapter-on-wiping-over-khuffs/004-49-a-question-on-wiping-over-socks-and-sandals.mdx"
+    },
+    {
+     "title": "50- A question on wiping over the socks",
+     "level": 2,
+     "number": 50,
+     "book_pages": [
+      72,
+      72
+     ],
+     "path": "006-chapter-on-wiping-over-khuffs/005-50-a-question-on-wiping-over-the-socks.mdx"
+    },
+    {
+     "title": "51- A question on wiping over socks and Kundurah",
+     "level": 2,
+     "number": 51,
+     "book_pages": [
+      72,
+      75
+     ],
+     "path": "006-chapter-on-wiping-over-khuffs/006-51-a-question-on-wiping-over-socks-and-kundurah.mdx"
+    },
+    {
+     "title": "The ruling on wiping over holey socks",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      76,
+      76
+     ],
+     "path": "006-chapter-on-wiping-over-khuffs/007-the-ruling-on-wiping-over-holey-socks.mdx"
+    },
+    {
+     "title": "53- A question concerning wiping over the socks",
+     "level": 2,
+     "number": 53,
+     "book_pages": [
+      76,
+      77
+     ],
+     "path": "006-chapter-on-wiping-over-khuffs/008-53-a-question-concerning-wiping-over-the-socks.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the nullifiers of Wudu'",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    78,
+    78
+   ],
+   "path": "007-chapter-on-the-nullifiers-of-wudu/index.mdx",
+   "children": [
+    {
+     "title": "54- Ruling on the Wudu' of a person who breaks wind continually",
+     "level": 2,
+     "number": 54,
+     "book_pages": [
+      78,
+      79
+     ],
+     "path": "007-chapter-on-the-nullifiers-of-wudu/001-54-ruling-on-the-wudu-of-a-person-who-breaks-wind-continuall.mdx"
+    },
+    {
+     "title": "55- Does eating fat and abdomen of camels nullify the Wudu'?",
+     "level": 2,
+     "number": 55,
+     "book_pages": [
+      80,
+      80
+     ],
+     "path": "007-chapter-on-the-nullifiers-of-wudu/002-55-does-eating-fat-and-abdomen-of-camels-nullify-the-wudu.mdx"
+    },
+    {
+     "title": "56 - The ruling on removing nail polish when performing ablution",
+     "level": 2,
+     "number": 56,
+     "book_pages": [
+      80,
+      81
+     ],
+     "path": "007-chapter-on-the-nullifiers-of-wudu/003-56-the-ruling-on-removing-nail-polish-when-performing-abluti.mdx"
+    },
+    {
+     "title": "Ruling on applying manicure for the duration of the five daily prayers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      81,
+      81
+     ],
+     "path": "007-chapter-on-the-nullifiers-of-wudu/004-ruling-on-applying-manicure-for-the-duration-of-the-five-dai.mdx"
+    },
+    {
+     "title": "58- Ruling on Wudu' and Salah of a person who has enuresis",
+     "level": 2,
+     "number": 58,
+     "book_pages": [
+      82,
+      83
+     ],
+     "path": "007-chapter-on-the-nullifiers-of-wudu/005-58-ruling-on-wudu-and-salah-of-a-person-who-has-enuresis.mdx"
+    },
+    {
+     "title": "Ruling on invalidation of Wudu' due to sleeping",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      83,
+      84
+     ],
+     "path": "007-chapter-on-the-nullifiers-of-wudu/006-ruling-on-invalidation-of-wudu-due-to-sleeping.mdx"
+    },
+    {
+     "title": "60- Ruling on a person who has doubts about his purification in past Salahs",
+     "level": 2,
+     "number": 60,
+     "book_pages": [
+      84,
+      85
+     ],
+     "path": "007-chapter-on-the-nullifiers-of-wudu/007-60-ruling-on-a-person-who-has-doubts-about-his-purification.mdx"
+    },
+    {
+     "title": "61- Ruling on a person touching a woman after performing Wudu'",
+     "level": 2,
+     "number": 61,
+     "book_pages": [
+      85,
+      85
+     ],
+     "path": "007-chapter-on-the-nullifiers-of-wudu/008-61-ruling-on-a-person-touching-a-woman-after-performing-wudu.mdx"
+    },
+    {
+     "title": "62- A question about touching a woman after performing Wudu'",
+     "level": 2,
+     "number": 62,
+     "book_pages": [
+      86,
+      87
+     ],
+     "path": "007-chapter-on-the-nullifiers-of-wudu/009-62-a-question-about-touching-a-woman-after-performing-wudu.mdx"
+    },
+    {
+     "title": "Entering a graveyard does not invalidate Wudu'",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      88,
+      88
+     ],
+     "path": "007-chapter-on-the-nullifiers-of-wudu/010-entering-a-graveyard-does-not-invalidate-wudu.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Ghusl",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    89,
+    89
+   ],
+   "path": "008-chapter-on-ghusl/index.mdx",
+   "children": [
+    {
+     "title": "64- Some rulings of Ghusl-ul-Janabah",
+     "level": 2,
+     "number": 64,
+     "book_pages": [
+      89,
+      91
+     ],
+     "path": "008-chapter-on-ghusl/001-64-some-rulings-of-ghusl-ul-janabah.mdx"
+    }
+   ]
+  }
+ ]
+}

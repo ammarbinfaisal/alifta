@@ -1,0 +1,302 @@
+{
+ "volume": 28,
+ "source_pdf": "en_28_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 146,
+ "sections": [
+  {
+   "title": "Volume 28: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    3,
+    3
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r.mdx"
+  },
+  {
+   "title": "Book: The appendices of \\`Aqidah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    4,
+    4
+   ],
+   "path": "002-book-the-appendices-of-aqidah/index.mdx",
+   "children": [
+    {
+     "title": "1- The creed of Ahl-ul-Sunnah wal-Jama\\`ah",
+     "level": 2,
+     "number": 1,
+     "book_pages": [
+      4,
+      41
+     ],
+     "path": "002-book-the-appendices-of-aqidah/001-1-the-creed-of-ahl-ul-sunnah-wal-jama-ah.mdx"
+    },
+    {
+     "title": "Questions",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      42,
+      75
+     ],
+     "path": "002-book-the-appendices-of-aqidah/002-questions.mdx"
+    },
+    {
+     "title": "2- Outline of Islam",
+     "level": 2,
+     "number": 2,
+     "book_pages": [
+      76,
+      96
+     ],
+     "path": "002-book-the-appendices-of-aqidah/003-2-outline-of-islam/index.mdx",
+     "children": [
+      {
+       "title": "Questions",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        97,
+        114
+       ],
+       "path": "002-book-the-appendices-of-aqidah/003-2-outline-of-islam/001-questions.mdx"
+      }
+     ]
+    },
+    {
+     "title": "3- A Lecture on the topic of \\`Aqidah",
+     "level": 2,
+     "number": 3,
+     "book_pages": [
+      115,
+      119
+     ],
+     "path": "002-book-the-appendices-of-aqidah/004-3-a-lecture-on-the-topic-of-aqidah/index.mdx",
+     "children": [
+      {
+       "title": "Questions",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        120,
+        133
+       ],
+       "path": "002-book-the-appendices-of-aqidah/004-3-a-lecture-on-the-topic-of-aqidah/001-questions.mdx"
+      }
+     ]
+    },
+    {
+     "title": "4- \\`Ibadah means Tawhid and obedience to Allah",
+     "level": 2,
+     "number": 4,
+     "book_pages": [
+      134,
+      150
+     ],
+     "path": "002-book-the-appendices-of-aqidah/005-4-ibadah-means-tawhid-and-obedience-to-allah.mdx"
+    },
+    {
+     "title": "5- True Iman and the characteristics of the believers",
+     "level": 2,
+     "number": 5,
+     "book_pages": [
+      151,
+      177
+     ],
+     "path": "002-book-the-appendices-of-aqidah/006-5-true-iman-and-the-characteristics-of-the-believers.mdx"
+    },
+    {
+     "title": "6- Declaring the importance of Tawhid",
+     "level": 2,
+     "number": 6,
+     "book_pages": [
+      178,
+      184
+     ],
+     "path": "002-book-the-appendices-of-aqidah/007-6-declaring-the-importance-of-tawhid.mdx"
+    },
+    {
+     "title": "7- Tawhid is the basis of Din",
+     "level": 2,
+     "number": 7,
+     "book_pages": [
+      184,
+      186
+     ],
+     "path": "002-book-the-appendices-of-aqidah/008-7-tawhid-is-the-basis-of-din.mdx"
+    },
+    {
+     "title": "8- Tawhid-ul-Rububiyyah is denied only by disregarded and deviated people",
+     "level": 2,
+     "number": 8,
+     "book_pages": [
+      186,
+      191
+     ],
+     "path": "002-book-the-appendices-of-aqidah/009-8-tawhid-ul-rububiyyah-is-denied-only-by-disregarded-and-dev.mdx"
+    },
+    {
+     "title": "10- The intensity of Islam's strangeness at the end of time",
+     "level": 2,
+     "number": 10,
+     "book_pages": [
+      192,
+      194
+     ],
+     "path": "002-book-the-appendices-of-aqidah/010-10-the-intensity-of-islams-strangeness-at-the-end-of-time.mdx"
+    },
+    {
+     "title": "11- Being well-mannered with Allah (Glorified be He)",
+     "level": 2,
+     "number": 11,
+     "book_pages": [
+      194,
+      199
+     ],
+     "path": "002-book-the-appendices-of-aqidah/011-11-being-well-mannered-with-allah-glorified-be-he.mdx"
+    },
+    {
+     "title": "Ruling on quoting as evidence the Hadith \"of the seventy thousand\" to abandon the means",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      199,
+      202
+     ],
+     "path": "002-book-the-appendices-of-aqidah/012-ruling-on-quoting-as-evidence-the-hadith-of-the-seventy-thou.mdx"
+    },
+    {
+     "title": "13- The final destiny of those who do not receive the Call of Islam",
+     "level": 2,
+     "number": 13,
+     "book_pages": [
+      202,
+      203
+     ],
+     "path": "002-book-the-appendices-of-aqidah/013-13-the-final-destiny-of-those-who-do-not-receive-the-call-of.mdx"
+    },
+    {
+     "title": "14- Ruling on a person who says La ilaha illa Allah without acting upon it",
+     "level": 2,
+     "number": 14,
+     "book_pages": [
+      204,
+      208
+     ],
+     "path": "002-book-the-appendices-of-aqidah/014-14-ruling-on-a-person-who-says-la-ilaha-illa-allah-without-a.mdx"
+    },
+    {
+     "title": "15- The testimony of \"La ilaha illa Allah\" (there is no deity but Allah) demands confirmation through words and deeds",
+     "level": 2,
+     "number": 15,
+     "book_pages": [
+      209,
+      213
+     ],
+     "path": "002-book-the-appendices-of-aqidah/015-15-the-testimony-of-la-ilaha-illa-allah-there-is-no-deity-bu.mdx"
+    },
+    {
+     "title": "16- Establishing evidence by clarifying Al-Haqq",
+     "level": 2,
+     "number": 16,
+     "book_pages": [
+      213,
+      214
+     ],
+     "path": "002-book-the-appendices-of-aqidah/016-16-establishing-evidence-by-clarifying-al-haqq.mdx"
+    },
+    {
+     "title": "17- Explanation of being excused due to ignorance",
+     "level": 2,
+     "number": 17,
+     "book_pages": [
+      215,
+      217
+     ],
+     "path": "002-book-the-appendices-of-aqidah/017-17-explanation-of-being-excused-due-to-ignorance.mdx"
+    },
+    {
+     "title": "18- Ruling on giving excuse for ignorance in creeds",
+     "level": 2,
+     "number": 18,
+     "book_pages": [
+      217,
+      219
+     ],
+     "path": "002-book-the-appendices-of-aqidah/018-18-ruling-on-giving-excuse-for-ignorance-in-creeds.mdx"
+    },
+    {
+     "title": "19- Clarification of major Shirk",
+     "level": 2,
+     "number": 19,
+     "book_pages": [
+      219,
+      220
+     ],
+     "path": "002-book-the-appendices-of-aqidah/019-19-clarification-of-major-shirk.mdx"
+    },
+    {
+     "title": "20- The ruling on insulting Islam",
+     "level": 2,
+     "number": 20,
+     "book_pages": [
+      221,
+      221
+     ],
+     "path": "002-book-the-appendices-of-aqidah/020-20-the-ruling-on-insulting-islam.mdx"
+    },
+    {
+     "title": "21- Ruling on making up for missed acts of worship after an apostate returns to Islam",
+     "level": 2,
+     "number": 21,
+     "book_pages": [
+      222,
+      223
+     ],
+     "path": "002-book-the-appendices-of-aqidah/021-21-ruling-on-making-up-for-missed-acts-of-worship-after-an-a.mdx"
+    },
+    {
+     "title": "22- The ruling on calling major Shirk as minor Shirk",
+     "level": 2,
+     "number": 22,
+     "book_pages": [
+      223,
+      225
+     ],
+     "path": "002-book-the-appendices-of-aqidah/022-22-the-ruling-on-calling-major-shirk-as-minor-shirk.mdx"
+    },
+    {
+     "title": "23- Details on the word of Kufr",
+     "level": 2,
+     "number": 23,
+     "book_pages": [
+      225,
+      226
+     ],
+     "path": "002-book-the-appendices-of-aqidah/023-23-details-on-the-word-of-kufr.mdx"
+    },
+    {
+     "title": "24- Disassociating oneself from Mushriks and being convinced of their Kufr",
+     "level": 2,
+     "number": 24,
+     "book_pages": [
+      226,
+      231
+     ],
+     "path": "002-book-the-appendices-of-aqidah/024-24-disassociating-oneself-from-mushriks-and-being-convinced.mdx"
+    }
+   ]
+  }
+ ]
+}

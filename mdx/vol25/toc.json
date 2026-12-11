@@ -1,7 +1,7 @@
 {
  "volume": 25,
  "source_pdf": "en_25_Majmoo_alFatawa_IbnBaz.pdf",
- "pages_converted": 153,
+ "pages_converted": 228,
  "sections": [
   {
    "title": "Volume 25: continued from the previous volume",
@@ -414,39 +414,39 @@
    "number": null,
    "book_pages": [
     133,
-    133
+    135
    ],
    "path": "004-book-of-taharah/index.mdx",
    "children": [
     {
-     "title": "-3602 What is the authenticity of the Hadith",
+     "title": "What is the authenticity of the Hadith",
      "level": 2,
      "number": null,
      "book_pages": [
-      133,
+      135,
       135
      ],
-     "path": "004-book-of-taharah/001-3602-what-is-the-authenticity-of-the-hadith.mdx"
+     "path": "004-book-of-taharah/001-what-is-the-authenticity-of-the-hadith.mdx"
     },
     {
-     "title": "37- What is the authenticity of Hadith:",
+     "title": "What is the authenticity of Hadith:",
      "level": 2,
-     "number": 37,
+     "number": null,
      "book_pages": [
       135,
-      136
+      137
      ],
-     "path": "004-book-of-taharah/002-37-what-is-the-authenticity-of-hadith.mdx"
+     "path": "004-book-of-taharah/002-what-is-the-authenticity-of-hadith.mdx"
     },
     {
-     "title": "38- Ruling on invalidation of Wudu' due to passing wind and nose bleeding while performing Salah",
+     "title": "Ruling on invalidation of Wudu' due to passing wind and nose bleeding while performing Salah",
      "level": 2,
-     "number": 38,
+     "number": null,
      "book_pages": [
       137,
       138
      ],
-     "path": "004-book-of-taharah/003-38-ruling-on-invalidation-of-wudu-due-to-passing-wind-and-no.mdx"
+     "path": "004-book-of-taharah/003-ruling-on-invalidation-of-wudu-due-to-passing-wind-and-nose.mdx"
     },
     {
      "title": "Explanation of the Hadith 'Your menstruation is not in your hand.'",
@@ -1105,6 +1105,550 @@
       240
      ],
      "path": "008-book-of-hajj/012-99-what-is-the-degree-of-authenticity-of-the-hadith-whoever.mdx"
+    },
+    {
+     "title": "100- The Authenticity of a Hadith on the impermissibility of shortening one's hair when intending to slaughter a sacrificial animal",
+     "level": 2,
+     "number": 100,
+     "book_pages": [
+      240,
+      242
+     ],
+     "path": "008-book-of-hajj/013-100-the-authenticity-of-a-hadith-on-the-impermissibility-of.mdx"
+    },
+    {
+     "title": "101- What is the authenticity of the Hadith which reads: \"Verily, Prayer was performed in Masjid Al-Khaif by seventy Prophets.\"",
+     "level": 2,
+     "number": 101,
+     "book_pages": [
+      243,
+      243
+     ],
+     "path": "008-book-of-hajj/014-101-what-is-the-authenticity-of-the-hadith-which-reads-veril.mdx"
+    },
+    {
+     "title": "102- Issue on reciting Takbir (saying: \"Allahu Akbar [Allah is the Greatest]\") on the day of \\`Eid (the Festival) and on the three Days of Tashriq (11th, 12th and 13th of Dhul-Hijjah)",
+     "level": 2,
+     "number": 102,
+     "book_pages": [
+      243,
+      243
+     ],
+     "path": "008-book-of-hajj/015-102-issue-on-reciting-takbir-saying-allahu-akbar-allah-is-th.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on marriage",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    244,
+    244
+   ],
+   "path": "009-book-on-marriage/index.mdx",
+   "children": [
+    {
+     "title": "Meaning of Hadith \"Treat women kindly\"",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      244,
+      247
+     ],
+     "path": "009-book-on-marriage/001-meaning-of-hadith-treat-women-kindly.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on Breastfeeding",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    248,
+    248
+   ],
+   "path": "010-book-on-breastfeeding/index.mdx",
+   "children": [
+    {
+     "title": "104- Ruling on breastfeeding an adult",
+     "level": 2,
+     "number": 104,
+     "book_pages": [
+      248,
+      250
+     ],
+     "path": "010-book-on-breastfeeding/001-104-ruling-on-breastfeeding-an-adult.mdx"
+    },
+    {
+     "title": "105- Breastfeeding an adult",
+     "level": 2,
+     "number": 105,
+     "book_pages": [
+      251,
+      252
+     ],
+     "path": "010-book-on-breastfeeding/002-105-breastfeeding-an-adult.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on Talaq",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    253,
+    253
+   ],
+   "path": "011-book-on-talaq/index.mdx",
+   "children": [
+    {
+     "title": "106- Authenticity of Hadith, \"The most detestable lawful thing to Allah is Talaq\"",
+     "level": 2,
+     "number": 106,
+     "book_pages": [
+      253,
+      253
+     ],
+     "path": "011-book-on-talaq/001-106-authenticity-of-hadith-the-most-detestable-lawful-thing.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of sales",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    254,
+    254
+   ],
+   "path": "012-book-of-sales/index.mdx",
+   "children": [
+    {
+     "title": "107- Verifying the authenticity of the Hadith: \"Riba has over seventy categories...\"",
+     "level": 2,
+     "number": 107,
+     "book_pages": [
+      254,
+      256
+     ],
+     "path": "012-book-of-sales/001-107-verifying-the-authenticity-of-the-hadith-riba-has-over-s.mdx"
+    },
+    {
+     "title": "108- Degree of authenticity of: \"Every loan that brings benefit is Riba”",
+     "level": 2,
+     "number": 108,
+     "book_pages": [
+      256,
+      256
+     ],
+     "path": "012-book-of-sales/002-108-degree-of-authenticity-of-every-loan-that-brings-benefit.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on Gifts",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    257,
+    257
+   ],
+   "path": "013-book-on-gifts/index.mdx",
+   "children": [
+    {
+     "title": "109- Manner of distributing gifts among children",
+     "level": 2,
+     "number": 109,
+     "book_pages": [
+      257,
+      258
+     ],
+     "path": "013-book-on-gifts/001-109-manner-of-distributing-gifts-among-children.mdx"
+    },
+    {
+     "title": "110- Issue on distributing gifts equally among one's children",
+     "level": 2,
+     "number": 110,
+     "book_pages": [
+      258,
+      260
+     ],
+     "path": "013-book-on-gifts/002-110-issue-on-distributing-gifts-equally-among-ones-children.mdx"
+    }
+   ]
+  },
+  {
+   "title": "The Book of Faith",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    261,
+    261
+   ],
+   "path": "014-the-book-of-faith/index.mdx",
+   "children": [
+    {
+     "title": "111- Interpreting the Prophet's oath in his saying: \"By his father! He shall succeed if he spoke the truth...\"",
+     "level": 2,
+     "number": 111,
+     "book_pages": [
+      261,
+      262
+     ],
+     "path": "014-the-book-of-faith/001-111-interpreting-the-prophets-oath-in-his-saying-by-his-fath.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of Hudud (prescribed penalties)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    263,
+    263
+   ],
+   "path": "015-book-of-hudud-prescribed-penalties/index.mdx",
+   "children": [
+    {
+     "title": "112- What is the authenticity of the Hadith: <Hadith>Annul punishments by doubt</Hadith> ?",
+     "level": 2,
+     "number": 112,
+     "book_pages": [
+      263,
+      263
+     ],
+     "path": "015-book-of-hudud-prescribed-penalties/001-112-what-is-the-authenticity-of-the-hadith-hadith-annul-puni.mdx"
+    },
+    {
+     "title": "113- Explanation of the Hadith: <Hadith>Annul Hudud in case of doubt</Hadith>",
+     "level": 2,
+     "number": 113,
+     "book_pages": [
+      264,
+      265
+     ],
+     "path": "015-book-of-hudud-prescribed-penalties/002-113-explanation-of-the-hadith-hadith-annul-hudud-in-case-of.mdx"
+    }
+   ]
+  },
+  {
+   "title": "The book of judgments",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    266,
+    266
+   ],
+   "path": "016-the-book-of-judgments/index.mdx",
+   "children": [
+    {
+     "title": "114- Reconciliation between two Hadith pertaining to judgment and Ijtihad",
+     "level": 2,
+     "number": 114,
+     "book_pages": [
+      266,
+      269
+     ],
+     "path": "016-the-book-of-judgments/001-114-reconciliation-between-two-hadith-pertaining-to-judgment.mdx"
+    }
+   ]
+  },
+  {
+   "title": "The book of hunting and slaughtered animals",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    270,
+    270
+   ],
+   "path": "017-the-book-of-hunting-and-slaughtered-animals/index.mdx",
+   "children": [
+    {
+     "title": "115- Verifying the authenticity of the Hadith: \"The game of the land is Halal for you as long as you do not hunt it...\"",
+     "level": 2,
+     "number": 115,
+     "book_pages": [
+      270,
+      271
+     ],
+     "path": "017-the-book-of-hunting-and-slaughtered-animals/001-115-verifying-the-authenticity-of-the-hadith-the-game-of-the.mdx"
+    },
+    {
+     "title": "116- Verifying the authenticity of the Hadith that reads: \"We are people who do not eat until we feel hungry...\"",
+     "level": 2,
+     "number": 116,
+     "book_pages": [
+      272,
+      275
+     ],
+     "path": "017-the-book-of-hunting-and-slaughtered-animals/002-116-verifying-the-authenticity-of-the-hadith-that-reads-we-a.mdx"
+    },
+    {
+     "title": "117- Ruling on eating and drinking while standing",
+     "level": 2,
+     "number": 117,
+     "book_pages": [
+      275,
+      276
+     ],
+     "path": "017-the-book-of-hunting-and-slaughtered-animals/003-117-ruling-on-eating-and-drinking-while-standing.mdx"
+    },
+    {
+     "title": "118- Explanation of Hadith <Hadith>Whoever eats onion or garlic is not to approach our Masjids for three days...\"</Hadith>",
+     "level": 2,
+     "number": 118,
+     "book_pages": [
+      277,
+      277
+     ],
+     "path": "017-the-book-of-hunting-and-slaughtered-animals/004-118-explanation-of-hadith-hadith-whoever-eats-onion-or-garli.mdx"
+    },
+    {
+     "title": "119- Rulings on Zamzam water",
+     "level": 2,
+     "number": 119,
+     "book_pages": [
+      278,
+      279
+     ],
+     "path": "017-the-book-of-hunting-and-slaughtered-animals/005-119-rulings-on-zamzam-water.mdx"
+    },
+    {
+     "title": "120- Explanation of Hadith: \"A home that has no dates, whose inhabitants are hungry\"",
+     "level": 2,
+     "number": 120,
+     "book_pages": [
+      280,
+      280
+     ],
+     "path": "017-the-book-of-hunting-and-slaughtered-animals/006-120-explanation-of-hadith-a-home-that-has-no-dates-whose-inh.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of Dress and Adornment",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    281,
+    281
+   ],
+   "path": "018-book-of-dress-and-adornment/index.mdx",
+   "children": [
+    {
+     "title": "121- Verifying the authenticity of Hadith: <Hadith>The Prophet 'peace be upon him' used to trim some hair from the length and width of his beard.</Hadith>",
+     "level": 2,
+     "number": 121,
+     "book_pages": [
+      281,
+      282
+     ],
+     "path": "018-book-of-dress-and-adornment/001-121-verifying-the-authenticity-of-hadith-hadith-the-prophet.mdx"
+    },
+    {
+     "title": "122- Ruling on dyeing the beard black",
+     "level": 2,
+     "number": 122,
+     "book_pages": [
+      282,
+      283
+     ],
+     "path": "018-book-of-dress-and-adornment/002-122-ruling-on-dyeing-the-beard-black.mdx"
+    },
+    {
+     "title": "123- Explanation of the Hadith: \"... seduced and seducing...\"",
+     "level": 2,
+     "number": 123,
+     "book_pages": [
+      284,
+      288
+     ],
+     "path": "018-book-of-dress-and-adornment/003-123-explanation-of-the-hadith-seduced-and-seducing.mdx"
+    },
+    {
+     "title": "124- The ruling of Islam on artificial hair worn on the head (wigs)",
+     "level": 2,
+     "number": 124,
+     "book_pages": [
+      288,
+      292
+     ],
+     "path": "018-book-of-dress-and-adornment/004-124-the-ruling-of-islam-on-artificial-hair-worn-on-the-head.mdx"
+    },
+    {
+     "title": "125- Obligation of letting the beard grow and prohibition of shaving or trimming it",
+     "level": 2,
+     "number": 125,
+     "book_pages": [
+      293,
+      297
+     ],
+     "path": "018-book-of-dress-and-adornment/005-125-obligation-of-letting-the-beard-grow-and-prohibition-of.mdx"
+    },
+    {
+     "title": "126- Ruling on letting the beard grow (for males) and Khabar-ul-Ahad",
+     "level": 2,
+     "number": 126,
+     "book_pages": [
+      297,
+      353
+     ],
+     "path": "018-book-of-dress-and-adornment/006-126-ruling-on-letting-the-beard-grow-for-males-and-khabar-ul.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on righteousness, upholding the kinship ties and morals",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    354,
+    354
+   ],
+   "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/index.mdx",
+   "children": [
+    {
+     "title": "127- How to separate children in their beds",
+     "level": 2,
+     "number": 127,
+     "book_pages": [
+      354,
+      357
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/001-127-how-to-separate-children-in-their-beds.mdx"
+    },
+    {
+     "title": "128- Maintaining the ties of kinship is a cause of having a long blessed life",
+     "level": 2,
+     "number": 128,
+     "book_pages": [
+      258,
+      359
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/002-128-maintaining-the-ties-of-kinship-is-a-cause-of-having-a-l.mdx"
+    },
+    {
+     "title": "129- Ruling on a Woman traveling by herself, even if the Journey will take less than a day and a night",
+     "level": 2,
+     "number": 129,
+     "book_pages": [
+      359,
+      361
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/003-129-ruling-on-a-woman-traveling-by-herself-even-if-the-journ.mdx"
+    },
+    {
+     "title": "130- Refuting the Doubtful Matter that \\`Aishah (may Allah be pleased with her) performed Hajj by herself",
+     "level": 2,
+     "number": 130,
+     "book_pages": [
+      361,
+      362
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/004-130-refuting-the-doubtful-matter-that-aishah-may-allah-be-pl.mdx"
+    },
+    {
+     "title": "131- Ruling on privacy with women who are lawful for one to get married to",
+     "level": 2,
+     "number": 131,
+     "book_pages": [
+      363,
+      363
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/005-131-ruling-on-privacy-with-women-who-are-lawful-for-one-to-g.mdx"
+    },
+    {
+     "title": "122- The virtue of being kind to daughters",
+     "level": 2,
+     "number": 122,
+     "book_pages": [
+      364,
+      365
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/006-122-the-virtue-of-being-kind-to-daughters.mdx"
+    },
+    {
+     "title": "133- Dutifulness to parents during their lifetime and after their death",
+     "level": 2,
+     "number": 133,
+     "book_pages": [
+      365,
+      369
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/007-133-dutifulness-to-parents-during-their-lifetime-and-after-t.mdx"
+    },
+    {
+     "title": "134- Undutiful children should pray to Allah to forgive their dead parents",
+     "level": 2,
+     "number": 134,
+     "book_pages": [
+      370,
+      371
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/008-134-undutiful-children-should-pray-to-allah-to-forgive-their.mdx"
+    },
+    {
+     "title": "135- What is the degree of authenticity of the Hadith which reads: \"Women are the counterparts of men?\"",
+     "level": 2,
+     "number": 135,
+     "book_pages": [
+      372,
+      372
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/009-135-what-is-the-degree-of-authenticity-of-the-hadith-which-r.mdx"
+    },
+    {
+     "title": "136- Explanation of Hadith \"except a design in a cloth\"",
+     "level": 2,
+     "number": 136,
+     "book_pages": [
+      372,
+      374
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/010-136-explanation-of-hadith-except-a-design-in-a-cloth.mdx"
+    },
+    {
+     "title": "137- The preponderant opinion regarding trees overhanging onto neighbor's property",
+     "level": 2,
+     "number": 137,
+     "book_pages": [
+      374,
+      376
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/011-137-the-preponderant-opinion-regarding-trees-overhanging-ont.mdx"
+    },
+    {
+     "title": "138- Merits of visiting neighbors",
+     "level": 2,
+     "number": 138,
+     "book_pages": [
+      377,
+      378
+     ],
+     "path": "019-chapter-on-righteousness-upholding-the-kinship-ties-and-mora/012-138-merits-of-visiting-neighbors.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Kitab Al-Fitan",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    379,
+    379
+   ],
+   "path": "020-kitab-al-fitan/index.mdx",
+   "children": [
+    {
+     "title": "139- Referring to some Hadiths on Fitan and warning against them",
+     "level": 2,
+     "number": 139,
+     "book_pages": [
+      379,
+      384
+     ],
+     "path": "020-kitab-al-fitan/001-139-referring-to-some-hadiths-on-fitan-and-warning-against-t.mdx"
     }
    ]
   }
