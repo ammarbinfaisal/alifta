@@ -1,7 +1,7 @@
 {
  "volume": 21,
  "source_pdf": "en_21_Majmoo_alFatawa_IbnBaz.pdf",
- "pages_converted": 72,
+ "pages_converted": 291,
  "sections": [
   {
    "title": "Volume 21: continued from the previous volume",
@@ -282,19 +282,17 @@
       42,
       42
      ],
-     "path": "003-chapter-on-conditions-and-defects-of-marriage/008-marriage-without-a-waliy-is-a-munkar/index.mdx",
-     "children": [
-      {
-       "title": "A question",
-       "level": 3,
-       "number": null,
-       "book_pages": [
-        42,
-        43
-       ],
-       "path": "003-chapter-on-conditions-and-defects-of-marriage/008-marriage-without-a-waliy-is-a-munkar/001-a-question.mdx"
-      }
-     ]
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/008-marriage-without-a-waliy-is-a-munkar.mdx"
+    },
+    {
+     "title": "A question",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      42,
+      43
+     ],
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/009-a-question.mdx"
     },
     {
      "title": "Whoever gets married through unlawful earning his marriage will be valid if he repents to Allah",
@@ -304,7 +302,7 @@
       43,
       44
      ],
-     "path": "003-chapter-on-conditions-and-defects-of-marriage/009-whoever-gets-married-through-unlawful-earning-his-marriage-w.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/010-whoever-gets-married-through-unlawful-earning-his-marriage-w.mdx"
     },
     {
      "title": "If the witness abandons Salah, the marriage contract should be held again",
@@ -314,7 +312,7 @@
       44,
       45
      ],
-     "path": "003-chapter-on-conditions-and-defects-of-marriage/010-if-the-witness-abandons-salah-the-marriage-contract-should-b.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/011-if-the-witness-abandons-salah-the-marriage-contract-should-b.mdx"
     },
     {
      "title": "Ruling on getting married without a contract",
@@ -324,7 +322,7 @@
       45,
       46
      ],
-     "path": "003-chapter-on-conditions-and-defects-of-marriage/011-ruling-on-getting-married-without-a-contract.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/012-ruling-on-getting-married-without-a-contract.mdx"
     },
     {
      "title": "Stipulating having the right of divorce in the woman's hand is not valid",
@@ -334,7 +332,7 @@
       46,
       47
      ],
-     "path": "003-chapter-on-conditions-and-defects-of-marriage/012-stipulating-having-the-right-of-divorce-in-the-womans-hand-i.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/013-stipulating-having-the-right-of-divorce-in-the-womans-hand-i.mdx"
     },
     {
      "title": "Undesirability of accepting to marry someone who works in a bank that deals with Riba",
@@ -344,7 +342,7 @@
       48,
       48
      ],
-     "path": "003-chapter-on-conditions-and-defects-of-marriage/013-undesirability-of-accepting-to-marry-someone-who-works-in-a.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/014-undesirability-of-accepting-to-marry-someone-who-works-in-a.mdx"
     },
     {
      "title": "A husband addicted to smoking",
@@ -354,7 +352,7 @@
       49,
       50
      ],
-     "path": "003-chapter-on-conditions-and-defects-of-marriage/014-a-husband-addicted-to-smoking.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/015-a-husband-addicted-to-smoking.mdx"
     },
     {
      "title": "33- Marriage of a Fasiq is valid",
@@ -364,20 +362,18 @@
       51,
       52
      ],
-     "path": "003-chapter-on-conditions-and-defects-of-marriage/015-33-marriage-of-a-fasiq-is-valid.mdx"
-    }
-   ]
-  },
-  {
-   "title": "Chapter on marrying Kafirs",
-   "level": 1,
-   "number": null,
-   "book_pages": [
-    53,
-    63
-   ],
-   "path": "004-chapter-on-marrying-kafirs/index.mdx",
-   "children": [
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/016-33-marriage-of-a-fasiq-is-valid.mdx"
+    },
+    {
+     "title": "Chapter on marrying Kafirs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      53,
+      63
+     ],
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/017-chapter-on-marrying-kafirs.mdx"
+    },
     {
      "title": "Abandoning Salah renders the contract of marriage invalid",
      "level": 2,
@@ -386,7 +382,7 @@
       64,
       70
      ],
-     "path": "004-chapter-on-marrying-kafirs/001-abandoning-salah-renders-the-contract-of-marriage-invalid.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/018-abandoning-salah-renders-the-contract-of-marriage-invalid.mdx"
     },
     {
      "title": "Ruling on concluding marriage contract for two spouses if one of them does not offer Salah",
@@ -396,7 +392,7 @@
       70,
       71
      ],
-     "path": "004-chapter-on-marrying-kafirs/002-ruling-on-concluding-marriage-contract-for-two-spouses-if-on.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/019-ruling-on-concluding-marriage-contract-for-two-spouses-if-on.mdx"
     },
     {
      "title": "It is not permissible to continue your marriage with your husband who does not offer Salah",
@@ -406,7 +402,7 @@
       71,
       73
      ],
-     "path": "004-chapter-on-marrying-kafirs/003-it-is-not-permissible-to-continue-your-marriage-with-your-hu.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/020-it-is-not-permissible-to-continue-your-marriage-with-your-hu.mdx"
     },
     {
      "title": "A person that does not offer Salah wants to marry",
@@ -416,7 +412,7 @@
       73,
       74
      ],
-     "path": "004-chapter-on-marrying-kafirs/004-a-person-that-does-not-offer-salah-wants-to-marry.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/021-a-person-that-does-not-offer-salah-wants-to-marry.mdx"
     },
     {
      "title": "39- Obligation of renewing the marriage contract if one of the couples repents from abandoning Salah",
@@ -426,7 +422,7 @@
       75,
       75
      ],
-     "path": "004-chapter-on-marrying-kafirs/005-39-obligation-of-renewing-the-marriage-contract-if-one-of-th.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/022-39-obligation-of-renewing-the-marriage-contract-if-one-of-th.mdx"
     },
     {
      "title": "The Ruling On Marrying a woman who does not offer Prayer",
@@ -436,7 +432,7 @@
       76,
       77
      ],
-     "path": "004-chapter-on-marrying-kafirs/006-the-ruling-on-marrying-a-woman-who-does-not-offer-prayer.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/023-the-ruling-on-marrying-a-woman-who-does-not-offer-prayer.mdx"
     },
     {
      "title": "41- A marriage contract is nullified if the husband follows a polytheistic sect",
@@ -446,7 +442,7 @@
       78,
       79
      ],
-     "path": "004-chapter-on-marrying-kafirs/007-41-a-marriage-contract-is-nullified-if-the-husband-follows-a.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/024-41-a-marriage-contract-is-nullified-if-the-husband-follows-a.mdx"
     },
     {
      "title": "42- Ruling on living with a husband who does not offer Salah or observe Sawm",
@@ -456,7 +452,7 @@
       80,
       82
      ],
-     "path": "004-chapter-on-marrying-kafirs/008-42-ruling-on-living-with-a-husband-who-does-not-offer-salah.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/025-42-ruling-on-living-with-a-husband-who-does-not-offer-salah.mdx"
     },
     {
      "title": "Being dutiful to your father does not oblige you to obey him in marrying a woman who does not offer Prayer",
@@ -466,7 +462,7 @@
       83,
       84
      ],
-     "path": "004-chapter-on-marrying-kafirs/009-being-dutiful-to-your-father-does-not-oblige-you-to-obey-him.mdx"
+     "path": "003-chapter-on-conditions-and-defects-of-marriage/026-being-dutiful-to-your-father-does-not-oblige-you-to-obey-him.mdx"
     }
    ]
   },
@@ -478,7 +474,7 @@
     85,
     85
    ],
-   "path": "005-the-book-of-dowry/index.mdx",
+   "path": "004-the-book-of-dowry/index.mdx",
    "children": [
     {
      "title": "exaggeration in women's dowry",
@@ -488,7 +484,7 @@
       85,
       87
      ],
-     "path": "005-the-book-of-dowry/001-exaggeration-in-womens-dowry.mdx"
+     "path": "004-the-book-of-dowry/001-exaggeration-in-womens-dowry.mdx"
     },
     {
      "title": "Permissibility of specifying a certain amount of Mahr by a tribe",
@@ -498,7 +494,7 @@
       87,
       88
      ],
-     "path": "005-the-book-of-dowry/002-permissibility-of-specifying-a-certain-amount-of-mahr-by-a-t.mdx"
+     "path": "004-the-book-of-dowry/002-permissibility-of-specifying-a-certain-amount-of-mahr-by-a-t.mdx"
     },
     {
      "title": "Mahr is the Right of the Bride",
@@ -508,7 +504,7 @@
       88,
       89
      ],
-     "path": "005-the-book-of-dowry/003-mahr-is-the-right-of-the-bride.mdx"
+     "path": "004-the-book-of-dowry/003-mahr-is-the-right-of-the-bride.mdx"
     },
     {
      "title": "The ruling on advancing or deferring the payment of Mahr",
@@ -518,7 +514,7 @@
       89,
       90
      ],
-     "path": "005-the-book-of-dowry/004-the-ruling-on-advancing-or-deferring-the-payment-of-mahr.mdx"
+     "path": "004-the-book-of-dowry/004-the-ruling-on-advancing-or-deferring-the-payment-of-mahr.mdx"
     }
    ]
   },
@@ -530,7 +526,7 @@
     91,
     91
    ],
-   "path": "006-chapter-on-walimah/index.mdx",
+   "path": "005-chapter-on-walimah/index.mdx",
    "children": [
     {
      "title": "48- Al Maksar tradition is Munkar and unjust",
@@ -540,7 +536,7 @@
       91,
       94
      ],
-     "path": "006-chapter-on-walimah/001-48-al-maksar-tradition-is-munkar-and-unjust.mdx"
+     "path": "005-chapter-on-walimah/001-48-al-maksar-tradition-is-munkar-and-unjust.mdx"
     },
     {
      "title": "Celebrating wedding parties in hotels and halls is extravagance",
@@ -550,7 +546,7 @@
       94,
       95
      ],
-     "path": "006-chapter-on-walimah/002-celebrating-wedding-parties-in-hotels-and-halls-is-extravaga.mdx"
+     "path": "005-chapter-on-walimah/002-celebrating-wedding-parties-in-hotels-and-halls-is-extravaga.mdx"
     },
     {
      "title": "Extravagance in parties",
@@ -560,7 +556,7 @@
       96,
       97
      ],
-     "path": "006-chapter-on-walimah/003-extravagance-in-parties.mdx"
+     "path": "005-chapter-on-walimah/003-extravagance-in-parties.mdx"
     },
     {
      "title": "51- Obligation of being grateful to Allah's Bounties and warning against misusing them",
@@ -570,7 +566,7 @@
       98,
       100
      ],
-     "path": "006-chapter-on-walimah/004-51-obligation-of-being-grateful-to-allahs-bounties-and-warni.mdx"
+     "path": "005-chapter-on-walimah/004-51-obligation-of-being-grateful-to-allahs-bounties-and-warni.mdx"
     },
     {
      "title": "Advising people in wedding occasions",
@@ -580,7 +576,7 @@
       101,
       101
      ],
-     "path": "006-chapter-on-walimah/005-advising-people-in-wedding-occasions.mdx"
+     "path": "005-chapter-on-walimah/005-advising-people-in-wedding-occasions.mdx"
     },
     {
      "title": "Indications of the Book and Sunnah on prohibiting and warning against singing and amusements",
@@ -590,7 +586,7 @@
       102,
       116
      ],
-     "path": "006-chapter-on-walimah/006-indications-of-the-book-and-sunnah-on-prohibiting-and-warnin/index.mdx",
+     "path": "005-chapter-on-walimah/006-indications-of-the-book-and-sunnah-on-prohibiting-and-warnin/index.mdx",
      "children": [
       {
        "title": "A doubtful matter that should be refuted",
@@ -598,11 +594,1699 @@
        "number": null,
        "book_pages": [
         117,
-        121
+        147
        ],
-       "path": "006-chapter-on-walimah/006-indications-of-the-book-and-sunnah-on-prohibiting-and-warnin/001-a-doubtful-matter-that-should-be-refuted.mdx"
+       "path": "005-chapter-on-walimah/006-indications-of-the-book-and-sunnah-on-prohibiting-and-warnin/001-a-doubtful-matter-that-should-be-refuted.mdx"
       }
      ]
+    },
+    {
+     "title": "The ruling on singing",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      148,
+      149
+     ],
+     "path": "005-chapter-on-walimah/007-the-ruling-on-singing.mdx"
+    },
+    {
+     "title": "Ruling on listening to songs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      149,
+      152
+     ],
+     "path": "005-chapter-on-walimah/008-ruling-on-listening-to-songs.mdx"
+    },
+    {
+     "title": "Ruling on listening to music",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      152,
+      153
+     ],
+     "path": "005-chapter-on-walimah/009-ruling-on-listening-to-music.mdx"
+    },
+    {
+     "title": "Ruling on songs in Islam",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      154,
+      163
+     ],
+     "path": "005-chapter-on-walimah/010-ruling-on-songs-in-islam.mdx"
+    },
+    {
+     "title": "Ruling of singing and gathering people to listen to musical instruments and songs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      164,
+      168
+     ],
+     "path": "005-chapter-on-walimah/011-ruling-of-singing-and-gathering-people-to-listen-to-musical.mdx"
+    },
+    {
+     "title": "Ruling on listening to religious and national songs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      168,
+      170
+     ],
+     "path": "005-chapter-on-walimah/012-ruling-on-listening-to-religious-and-national-songs.mdx"
+    },
+    {
+     "title": "Ruling on listening to emotional songs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      170,
+      171
+     ],
+     "path": "005-chapter-on-walimah/013-ruling-on-listening-to-emotional-songs.mdx"
+    },
+    {
+     "title": "Ruling on unlawful matters that happen on wedding days",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      172,
+      173
+     ],
+     "path": "005-chapter-on-walimah/014-ruling-on-unlawful-matters-that-happen-on-wedding-days.mdx"
+    },
+    {
+     "title": "Advice for women who listen to songs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      173,
+      175
+     ],
+     "path": "005-chapter-on-walimah/015-advice-for-women-who-listen-to-songs.mdx"
+    },
+    {
+     "title": "Prohibition of free intermixing (of men and women) in parties and treatment through music",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      176,
+      177
+     ],
+     "path": "005-chapter-on-walimah/016-prohibition-of-free-intermixing-of-men-and-women-in-parties.mdx"
+    },
+    {
+     "title": "Permissibility of women's beating the Duff during weddings",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      178,
+      178
+     ],
+     "path": "005-chapter-on-walimah/017-permissibility-of-womens-beating-the-duff-during-weddings.mdx"
+    },
+    {
+     "title": "Putting water on the grave of the first wife on the wedding night with the second is Bid\\`ah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      179,
+      179
+     ],
+     "path": "005-chapter-on-walimah/018-putting-water-on-the-grave-of-the-first-wife-on-the-wedding.mdx"
+    }
+   ]
+  },
+  {
+   "title": "The book of living with women",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    180,
+    180
+   ],
+   "path": "006-the-book-of-living-with-women/index.mdx",
+   "children": [
+    {
+     "title": "Obedience shoulonly be in good",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      180,
+      183
+     ],
+     "path": "006-the-book-of-living-with-women/001-obedience-shoulonly-be-in-good.mdx"
+    },
+    {
+     "title": "The Obligation Of Obeying husbands in whatever is not sinful",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      183,
+      184
+     ],
+     "path": "006-the-book-of-living-with-women/002-the-obligation-of-obeying-husbands-in-whatever-is-not-sinful.mdx"
+    },
+    {
+     "title": "70- It is not permissible to wear clothes which shows the skin",
+     "level": 2,
+     "number": 70,
+     "book_pages": [
+      184,
+      185
+     ],
+     "path": "006-the-book-of-living-with-women/003-70-it-is-not-permissible-to-wear-clothes-which-shows-the-ski.mdx"
+    },
+    {
+     "title": "Practicing anal sex with wives is a grave sin",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      186,
+      187
+     ],
+     "path": "006-the-book-of-living-with-women/004-practicing-anal-sex-with-wives-is-a-grave-sin.mdx"
+    },
+    {
+     "title": "Being intimate with a menstruating woman without having sexual intercourse",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      187,
+      187
+     ],
+     "path": "006-the-book-of-living-with-women/005-being-intimate-with-a-menstruating-woman-without-having-sexu.mdx"
+    },
+    {
+     "title": "Is it permissible for a man to take some drugs that alleviate his sexual desire",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      188,
+      188
+     ],
+     "path": "006-the-book-of-living-with-women/006-is-it-permissible-for-a-man-to-take-some-drugs-that-alleviat.mdx"
+    },
+    {
+     "title": "The permissibility of a husband forcing his working wife to stay at home",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      188,
+      189
+     ],
+     "path": "006-the-book-of-living-with-women/007-the-permissibility-of-a-husband-forcing-his-working-wife-to.mdx"
+    },
+    {
+     "title": "It is better for a woman to work at her home",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      189,
+      190
+     ],
+     "path": "006-the-book-of-living-with-women/008-it-is-better-for-a-woman-to-work-at-her-home.mdx"
+    },
+    {
+     "title": "The ruling on using contraceptive means for birth planning",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      191,
+      191
+     ],
+     "path": "006-the-book-of-living-with-women/009-the-ruling-on-using-contraceptive-means-for-birth-planning.mdx"
+    },
+    {
+     "title": "It is better not to perform artificial insemination",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      192,
+      192
+     ],
+     "path": "006-the-book-of-living-with-women/010-it-is-better-not-to-perform-artificial-insemination.mdx"
+    },
+    {
+     "title": "Using contraceptive pills",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      193,
+      196
+     ],
+     "path": "006-the-book-of-living-with-women/011-using-contraceptive-pills.mdx"
+    },
+    {
+     "title": "If necessary, it is permissible to take contraceptive pills",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      196,
+      197
+     ],
+     "path": "006-the-book-of-living-with-women/012-if-necessary-it-is-permissible-to-take-contraceptive-pills.mdx"
+    },
+    {
+     "title": "The ruling on hysterectomy for contraception",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      197,
+      197
+     ],
+     "path": "006-the-book-of-living-with-women/013-the-ruling-on-hysterectomy-for-contraception.mdx"
+    },
+    {
+     "title": "82- Permissibility of tubal ligation when necessary",
+     "level": 2,
+     "number": 82,
+     "book_pages": [
+      198,
+      199
+     ],
+     "path": "006-the-book-of-living-with-women/014-82-permissibility-of-tubal-ligation-when-necessary.mdx"
+    },
+    {
+     "title": "83- The ruling on a Nashiz wife",
+     "level": 2,
+     "number": 83,
+     "book_pages": [
+      200,
+      203
+     ],
+     "path": "006-the-book-of-living-with-women/015-83-the-ruling-on-a-nashiz-wife.mdx"
+    },
+    {
+     "title": "It is obligatory not to abort the baby",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      204,
+      204
+     ],
+     "path": "006-the-book-of-living-with-women/016-it-is-obligatory-not-to-abort-the-baby.mdx"
+    },
+    {
+     "title": "The child is for the husband",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      205,
+      205
+     ],
+     "path": "006-the-book-of-living-with-women/017-the-child-is-for-the-husband.mdx"
+    },
+    {
+     "title": "An illegitimate child is attributed to his mother",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      206,
+      206
+     ],
+     "path": "006-the-book-of-living-with-women/018-an-illegitimate-child-is-attributed-to-his-mother.mdx"
+    },
+    {
+     "title": "Permissibility of having sexual intercourse with one's wife after concluding the marriage contract",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      207,
+      207
+     ],
+     "path": "006-the-book-of-living-with-women/019-permissibility-of-having-sexual-intercourse-with-ones-wife-a.mdx"
+    },
+    {
+     "title": "An Inquiry",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      207,
+      208
+     ],
+     "path": "006-the-book-of-living-with-women/020-an-inquiry.mdx"
+    },
+    {
+     "title": "That which is permissible for a husband to have from his wife after a marriage contract",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      208,
+      209
+     ],
+     "path": "006-the-book-of-living-with-women/021-that-which-is-permissible-for-a-husband-to-have-from-his-wif.mdx"
+    },
+    {
+     "title": "The ruling on a woman's traveling with her husband before consummating marriage",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      209,
+      209
+     ],
+     "path": "006-the-book-of-living-with-women/022-the-ruling-on-a-womans-traveling-with-her-husband-before-con.mdx"
+    },
+    {
+     "title": "91- Marital relationships",
+     "level": 2,
+     "number": 91,
+     "book_pages": [
+      210,
+      216
+     ],
+     "path": "006-the-book-of-living-with-women/023-91-marital-relationships.mdx"
+    },
+    {
+     "title": "Overcharged dowries are the cause of marriage delay",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      217,
+      218
+     ],
+     "path": "006-the-book-of-living-with-women/024-overcharged-dowries-are-the-cause-of-marriage-delay.mdx"
+    },
+    {
+     "title": "The virtue of hastening to get married",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      218,
+      219
+     ],
+     "path": "006-the-book-of-living-with-women/025-the-virtue-of-hastening-to-get-married.mdx"
+    },
+    {
+     "title": "There is no Shar\\`i basis for specifying the limits of dowries",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      219,
+      221
+     ],
+     "path": "006-the-book-of-living-with-women/026-there-is-no-shar-i-basis-for-specifying-the-limits-of-dowrie.mdx"
+    },
+    {
+     "title": "Recommending marriage at an early age",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      222,
+      222
+     ],
+     "path": "006-the-book-of-living-with-women/027-recommending-marriage-at-an-early-age.mdx"
+    },
+    {
+     "title": "Permissibility of adopting from the East or West things of benefit to Muslims while avoiding what may harm",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      222,
+      223
+     ],
+     "path": "006-the-book-of-living-with-women/028-permissibility-of-adopting-from-the-east-or-west-things-of-b.mdx"
+    },
+    {
+     "title": "Marrying Muslim women only is more proper",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      223,
+      224
+     ],
+     "path": "006-the-book-of-living-with-women/029-marrying-muslim-women-only-is-more-proper.mdx"
+    },
+    {
+     "title": "The condition for marrying a Jew or a Christian woman is that she be chaste",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      224,
+      225
+     ],
+     "path": "006-the-book-of-living-with-women/030-the-condition-for-marrying-a-jew-or-a-christian-woman-is-tha.mdx"
+    },
+    {
+     "title": "The ruling on a wife's gift to her husband",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      225,
+      226
+     ],
+     "path": "006-the-book-of-living-with-women/031-the-ruling-on-a-wifes-gift-to-her-husband.mdx"
+    },
+    {
+     "title": "The merits of being good to daughters",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      227,
+      227
+     ],
+     "path": "006-the-book-of-living-with-women/032-the-merits-of-being-good-to-daughters.mdx"
+    },
+    {
+     "title": "Treating Women well",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      227,
+      229
+     ],
+     "path": "006-the-book-of-living-with-women/033-treating-women-well.mdx"
+    },
+    {
+     "title": "Obligation on husbands to be kind to their wives",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      230,
+      231
+     ],
+     "path": "006-the-book-of-living-with-women/034-obligation-on-husbands-to-be-kind-to-their-wives.mdx"
+    },
+    {
+     "title": "Presence of a housemaid without a Mahram",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      231,
+      232
+     ],
+     "path": "006-the-book-of-living-with-women/035-presence-of-a-housemaid-without-a-mahram.mdx"
+    },
+    {
+     "title": "Ruling on remaining away from one's wife",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      233,
+      234
+     ],
+     "path": "006-the-book-of-living-with-women/036-ruling-on-remaining-away-from-ones-wife.mdx"
+    },
+    {
+     "title": "Ruling on staying away from one's wife for provision",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      234,
+      234
+     ],
+     "path": "006-the-book-of-living-with-women/037-ruling-on-staying-away-from-ones-wife-for-provision.mdx"
+    },
+    {
+     "title": "Obligation of being fair among wives",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      235,
+      238
+     ],
+     "path": "006-the-book-of-living-with-women/038-obligation-of-being-fair-among-wives.mdx"
+    },
+    {
+     "title": "polygyny and rights of women in Islam",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      238,
+      242
+     ],
+     "path": "006-the-book-of-living-with-women/039-polygyny-and-rights-of-women-in-islam.mdx"
+    },
+    {
+     "title": "There is no contradiction in the Ayahs of polygyny",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      242,
+      243
+     ],
+     "path": "006-the-book-of-living-with-women/040-there-is-no-contradiction-in-the-ayahs-of-polygyny.mdx"
+    },
+    {
+     "title": "113- The Islamic ruling on one who renounces polygyny",
+     "level": 2,
+     "number": 113,
+     "book_pages": [
+      244,
+      251
+     ],
+     "path": "006-the-book-of-living-with-women/041-113-the-islamic-ruling-on-one-who-renounces-polygyny.mdx"
+    },
+    {
+     "title": "Ruling on a husband who does not treat his wife kindly",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      252,
+      253
+     ],
+     "path": "006-the-book-of-living-with-women/042-ruling-on-a-husband-who-does-not-treat-his-wife-kindly.mdx"
+    },
+    {
+     "title": "Husbands must live with their wives honorably",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      253,
+      255
+     ],
+     "path": "006-the-book-of-living-with-women/043-husbands-must-live-with-their-wives-honorably.mdx"
+    },
+    {
+     "title": "Deserting one's spouse",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      255,
+      256
+     ],
+     "path": "006-the-book-of-living-with-women/044-deserting-ones-spouse.mdx"
+    },
+    {
+     "title": "Sending two arbiters when there is discord between a married couple",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      256,
+      258
+     ],
+     "path": "006-the-book-of-living-with-women/045-sending-two-arbiters-when-there-is-discord-between-a-married.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on Khul\\`",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    259,
+    259
+   ],
+   "path": "007-book-on-khul/index.mdx",
+   "children": [
+    {
+     "title": "Separating a couple when the wife hates the husband",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      259,
+      260
+     ],
+     "path": "007-book-on-khul/001-separating-a-couple-when-the-wife-hates-the-husband.mdx"
+    },
+    {
+     "title": "119- Ruling on triple (irrevocable) divorce in return for compensation",
+     "level": 2,
+     "number": 119,
+     "book_pages": [
+      261,
+      262
+     ],
+     "path": "007-book-on-khul/002-119-ruling-on-triple-irrevocable-divorce-in-return-for-compe.mdx"
+    },
+    {
+     "title": "Ruling on remarrying one's divorcee by Kul\\`",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      263,
+      265
+     ],
+     "path": "007-book-on-khul/003-ruling-on-remarrying-ones-divorcee-by-kul.mdx"
+    },
+    {
+     "title": "Khul\\` as a minor irrevocable divorce",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      265,
+      266
+     ],
+     "path": "007-book-on-khul/004-khul-as-a-minor-irrevocable-divorce.mdx"
+    },
+    {
+     "title": "122- Waiving the remaining part of Mahr is equivalent to Khul\\`",
+     "level": 2,
+     "number": 122,
+     "book_pages": [
+      266,
+      268
+     ],
+     "path": "007-book-on-khul/005-122-waiving-the-remaining-part-of-mahr-is-equivalent-to-khul.mdx"
+    },
+    {
+     "title": "133- Talaq in return for compensation is considered minor irrevocable divorce",
+     "level": 2,
+     "number": 133,
+     "book_pages": [
+      268,
+      269
+     ],
+     "path": "007-book-on-khul/006-133-talaq-in-return-for-compensation-is-considered-minor-irr.mdx"
+    },
+    {
+     "title": "Ruling on divorce in return for compensation before consummating marriage",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      269,
+      270
+     ],
+     "path": "007-book-on-khul/007-ruling-on-divorce-in-return-for-compensation-before-consumma.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Divorce",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    271,
+    271
+   ],
+   "path": "008-chapter-on-divorce/index.mdx",
+   "children": [
+    {
+     "title": "125- Talaq which complies with the Sunnah and ruling on uttering the divorce three times in one session or in case of anger",
+     "level": 2,
+     "number": 125,
+     "book_pages": [
+      271,
+      275
+     ],
+     "path": "008-chapter-on-divorce/001-125-talaq-which-complies-with-the-sunnah-and-ruling-on-utter.mdx"
+    },
+    {
+     "title": "Ruling on divorcing a pregnant woman",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      276,
+      277
+     ],
+     "path": "008-chapter-on-divorce/002-ruling-on-divorcing-a-pregnant-woman.mdx"
+    },
+    {
+     "title": "127- A question about the occurrence of divorce during menstruation and Tuhr in which a man has had intercourse with his wife",
+     "level": 2,
+     "number": 127,
+     "book_pages": [
+      278,
+      279
+     ],
+     "path": "008-chapter-on-divorce/003-127-a-question-about-the-occurrence-of-divorce-during-menstr.mdx"
+    },
+    {
+     "title": "128- The ruling on divorce during menstruation and Tuhr in which a man has had intercourse with his wife, swearing by divorce, and divorce initiated by an infuriated man",
+     "level": 2,
+     "number": 128,
+     "book_pages": [
+      280,
+      282
+     ],
+     "path": "008-chapter-on-divorce/004-128-the-ruling-on-divorce-during-menstruation-and-tuhr-in-wh.mdx"
+    },
+    {
+     "title": "129- Divorcing a menstruating woman is valid and the person who initiates it is sinful",
+     "level": 2,
+     "number": 129,
+     "book_pages": [
+      283,
+      283
+     ],
+     "path": "008-chapter-on-divorce/005-129-divorcing-a-menstruating-woman-is-valid-and-the-person-w.mdx"
+    },
+    {
+     "title": "130- Ruling on divorce in a period of Tuhr during which sexual intercourse has occurred",
+     "level": 2,
+     "number": 130,
+     "book_pages": [
+      284,
+      284
+     ],
+     "path": "008-chapter-on-divorce/006-130-ruling-on-divorce-in-a-period-of-tuhr-during-which-sexua.mdx"
+    },
+    {
+     "title": "131- Ruling on divorcing a wife in her postpartum period",
+     "level": 2,
+     "number": 131,
+     "book_pages": [
+      285,
+      286
+     ],
+     "path": "008-chapter-on-divorce/007-131-ruling-on-divorcing-a-wife-in-her-postpartum-period.mdx"
+    },
+    {
+     "title": "132- Talaq occurs verbally and in writing",
+     "level": 2,
+     "number": 132,
+     "book_pages": [
+      287,
+      287
+     ],
+     "path": "008-chapter-on-divorce/008-132-talaq-occurs-verbally-and-in-writing.mdx"
+    },
+    {
+     "title": "133-Divorcing the wife for no offense is Islamically unacceptable even if in compliance with the command of the mother",
+     "level": 2,
+     "number": 133,
+     "book_pages": [
+      288,
+      289
+     ],
+     "path": "008-chapter-on-divorce/009-133-divorcing-the-wife-for-no-offense-is-islamically-unaccep.mdx"
+    },
+    {
+     "title": "134- Ruling on the husband waiving his right to initiate Talaq to his wife",
+     "level": 2,
+     "number": 134,
+     "book_pages": [
+      290,
+      293
+     ],
+     "path": "008-chapter-on-divorce/010-134-ruling-on-the-husband-waiving-his-right-to-initiate-tala.mdx"
+    },
+    {
+     "title": "135- The Wakil is not allowed to record more than one Talaq unless the authorizer permits him",
+     "level": 2,
+     "number": 135,
+     "book_pages": [
+      294,
+      295
+     ],
+     "path": "008-chapter-on-divorce/011-135-the-wakil-is-not-allowed-to-record-more-than-one-talaq-u.mdx"
+    },
+    {
+     "title": "136- Ruling on the husband saying: \"Write her divorce paper\" as authorization",
+     "level": 2,
+     "number": 136,
+     "book_pages": [
+      296,
+      297
+     ],
+     "path": "008-chapter-on-divorce/012-136-ruling-on-the-husband-saying-write-her-divorce-paper-as.mdx"
+    },
+    {
+     "title": "137- Ruling on a husband who denied being married as a joke",
+     "level": 2,
+     "number": 137,
+     "book_pages": [
+      298,
+      299
+     ],
+     "path": "008-chapter-on-divorce/013-137-ruling-on-a-husband-who-denied-being-married-as-a-joke.mdx"
+    },
+    {
+     "title": "138- Ruling on divorcing in jest",
+     "level": 2,
+     "number": 138,
+     "book_pages": [
+      300,
+      300
+     ],
+     "path": "008-chapter-on-divorce/014-138-ruling-on-divorcing-in-jest.mdx"
+    },
+    {
+     "title": "139- Non-obligation of obeying the mother in divorcing the wife who has done nothing to offend the husband",
+     "level": 2,
+     "number": 139,
+     "book_pages": [
+      301,
+      301
+     ],
+     "path": "008-chapter-on-divorce/015-139-non-obligation-of-obeying-the-mother-in-divorcing-the-wi.mdx"
+    },
+    {
+     "title": "140- The case when both spouses disagree concerning the formula used in Talaq",
+     "level": 2,
+     "number": 140,
+     "book_pages": [
+      302,
+      303
+     ],
+     "path": "008-chapter-on-divorce/016-140-the-case-when-both-spouses-disagree-concerning-the-formu.mdx"
+    },
+    {
+     "title": "141- Ruling on the husband saying: \"She is divorced\" thrice while intending irrevocable triple Talaq",
+     "level": 2,
+     "number": 141,
+     "book_pages": [
+      304,
+      306
+     ],
+     "path": "008-chapter-on-divorce/017-141-ruling-on-the-husband-saying-she-is-divorced-thrice-whil.mdx"
+    },
+    {
+     "title": "142- No Talaq takes place through implicit words unless accompanied by intention",
+     "level": 2,
+     "number": 142,
+     "book_pages": [
+      307,
+      308
+     ],
+     "path": "008-chapter-on-divorce/018-142-no-talaq-takes-place-through-implicit-words-unless-accom.mdx"
+    },
+    {
+     "title": "143- The preponderant scholarly opinion is that only one Talaq takes place through implicit words of divorce",
+     "level": 2,
+     "number": 143,
+     "book_pages": [
+      309,
+      310
+     ],
+     "path": "008-chapter-on-divorce/019-143-the-preponderant-scholarly-opinion-is-that-only-one-tala.mdx"
+    },
+    {
+     "title": "144- Implicit words of Talaq supported by indicative evidence counts as Talaq",
+     "level": 2,
+     "number": 144,
+     "book_pages": [
+      311,
+      312
+     ],
+     "path": "008-chapter-on-divorce/020-144-implicit-words-of-talaq-supported-by-indicative-evidence.mdx"
+    },
+    {
+     "title": "145- Intention is rejected if it contradicts an explicit pronouncement of Talaq",
+     "level": 2,
+     "number": 145,
+     "book_pages": [
+      313,
+      314
+     ],
+     "path": "008-chapter-on-divorce/021-145-intention-is-rejected-if-it-contradicts-an-explicit-pron.mdx"
+    },
+    {
+     "title": "146- Ruling on saying: \"Take her and her furniture as I can no longer stand her\"",
+     "level": 2,
+     "number": 146,
+     "book_pages": [
+      315,
+      316
+     ],
+     "path": "008-chapter-on-divorce/022-146-ruling-on-saying-take-her-and-her-furniture-as-i-can-no.mdx"
+    },
+    {
+     "title": "147- Saying: \"You are no longer lawful to me\" is among implicit words of Talaq",
+     "level": 2,
+     "number": 147,
+     "book_pages": [
+      317,
+      317
+     ],
+     "path": "008-chapter-on-divorce/023-147-saying-you-are-no-longer-lawful-to-me-is-among-implicit.mdx"
+    },
+    {
+     "title": "148- Ruling on saying to the wife: \"You are free\"",
+     "level": 2,
+     "number": 148,
+     "book_pages": [
+      318,
+      319
+     ],
+     "path": "008-chapter-on-divorce/024-148-ruling-on-saying-to-the-wife-you-are-free.mdx"
+    },
+    {
+     "title": "149- Issue on Talaq not taking effect through implicit words unless the intention exists",
+     "level": 2,
+     "number": 149,
+     "book_pages": [
+      320,
+      321
+     ],
+     "path": "008-chapter-on-divorce/025-149-issue-on-talaq-not-taking-effect-through-implicit-words.mdx"
+    },
+    {
+     "title": "150- Talaq does not take place by mere intention without pronouncing or writing it",
+     "level": 2,
+     "number": 150,
+     "book_pages": [
+      322,
+      322
+     ],
+     "path": "008-chapter-on-divorce/026-150-talaq-does-not-take-place-by-mere-intention-without-pron.mdx"
+    },
+    {
+     "title": "151- Ruling on the husband saying to his wife: \"Cover your hair before me and go away\"",
+     "level": 2,
+     "number": 151,
+     "book_pages": [
+      323,
+      324
+     ],
+     "path": "008-chapter-on-divorce/027-151-ruling-on-the-husband-saying-to-his-wife-cover-your-hair.mdx"
+    },
+    {
+     "title": "152- Ruling on saying: \"Your daughter is not under my custody\"",
+     "level": 2,
+     "number": 152,
+     "book_pages": [
+      325,
+      326
+     ],
+     "path": "008-chapter-on-divorce/028-152-ruling-on-saying-your-daughter-is-not-under-my-custody.mdx"
+    },
+    {
+     "title": "153- Ruling on the husband saying to his wife: \"Take your belongings and go to your parents\"",
+     "level": 2,
+     "number": 153,
+     "book_pages": [
+      327,
+      328
+     ],
+     "path": "008-chapter-on-divorce/029-153-ruling-on-the-husband-saying-to-his-wife-take-your-belon.mdx"
+    },
+    {
+     "title": "154- Ruling on saying: \"You are forbidden to me and I cannot stand you\"",
+     "level": 2,
+     "number": 154,
+     "book_pages": [
+      329,
+      330
+     ],
+     "path": "008-chapter-on-divorce/030-154-ruling-on-saying-you-are-forbidden-to-me-and-i-cannot-st.mdx"
+    },
+    {
+     "title": "155- Ruling on the husband saying to his wife: \"Cover your face\"",
+     "level": 2,
+     "number": 155,
+     "book_pages": [
+      331,
+      332
+     ],
+     "path": "008-chapter-on-divorce/031-155-ruling-on-the-husband-saying-to-his-wife-cover-your-face.mdx"
+    },
+    {
+     "title": "156- Ruling on saying: \"You are divorced thrice\"",
+     "level": 2,
+     "number": 156,
+     "book_pages": [
+      333,
+      333
+     ],
+     "path": "008-chapter-on-divorce/032-156-ruling-on-saying-you-are-divorced-thrice.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on different scholarly opinions on numbers of Talaq",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    334,
+    334
+   ],
+   "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/index.mdx",
+   "children": [
+    {
+     "title": "157- Ruling on the husband saying to his wife: \"You are unlawful to me; you are divorced, divorced, divorced\"",
+     "level": 2,
+     "number": 157,
+     "book_pages": [
+      334,
+      338
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/001-157-ruling-on-the-husband-saying-to-his-wife-you-are-unlawfu.mdx"
+    },
+    {
+     "title": "158- Ruling on repeating the pronouncement of Talaq to assert it or make it comprehensible",
+     "level": 2,
+     "number": 158,
+     "book_pages": [
+      339,
+      340
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/002-158-ruling-on-repeating-the-pronouncement-of-talaq-to-assert.mdx"
+    },
+    {
+     "title": "159- Ruling on saying to the wife: \"You are divorced, you are divorced\"",
+     "level": 2,
+     "number": 159,
+     "book_pages": [
+      341,
+      342
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/003-159-ruling-on-saying-to-the-wife-you-are-divorced-you-are-di.mdx"
+    },
+    {
+     "title": "160- Ruling on saying \"You are divorced, divorced, divorced\", i.e. three times, but not intending three times of divorce",
+     "level": 2,
+     "number": 160,
+     "book_pages": [
+      343,
+      344
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/004-160-ruling-on-saying-you-are-divorced-divorced-divorced-i-e.mdx"
+    },
+    {
+     "title": "161- Repeating the utterance of Talaq to make it comprehensible counts as only one",
+     "level": 2,
+     "number": 161,
+     "book_pages": [
+      345,
+      346
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/005-161-repeating-the-utterance-of-talaq-to-make-it-comprehensib.mdx"
+    },
+    {
+     "title": "162- The pronouncements of divorce after the first one are meant for emphasis",
+     "level": 2,
+     "number": 162,
+     "book_pages": [
+      347,
+      348
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/006-162-the-pronouncements-of-divorce-after-the-first-one-are-me.mdx"
+    },
+    {
+     "title": "163- Ruling on uttering the words \"You are divorced, you are divorced, you are divorced\" while the husband does not intend a three-fold divorce or any other",
+     "level": 2,
+     "number": 163,
+     "book_pages": [
+      349,
+      350
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/007-163-ruling-on-uttering-the-words-you-are-divorced-you-are-di.mdx"
+    },
+    {
+     "title": "164- Ruling on whoever says to his wife: \"You are divorced, you are divorced, you are divorced and unlawful to me\"",
+     "level": 2,
+     "number": 164,
+     "book_pages": [
+      351,
+      352
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/008-164-ruling-on-whoever-says-to-his-wife-you-are-divorced-you.mdx"
+    },
+    {
+     "title": "165- Ruling on a man who divorced his wife by saying: \"You are divorced; divorced; divorced\" with the intention to confirm divorce",
+     "level": 2,
+     "number": 165,
+     "book_pages": [
+      353,
+      354
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/009-165-ruling-on-a-man-who-divorced-his-wife-by-saying-you-are.mdx"
+    },
+    {
+     "title": "166- Utterance of Talaq three times because of outrage and without intending to make more than one Talaq",
+     "level": 2,
+     "number": 166,
+     "book_pages": [
+      355,
+      355
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/010-166-utterance-of-talaq-three-times-because-of-outrage-and-wi.mdx"
+    },
+    {
+     "title": "The ruling on one who divorces by saying: \"You are divorced, you are divorced, you are divorced\"",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      356,
+      357
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/011-the-ruling-on-one-who-divorces-by-saying-you-are-divorced-yo.mdx"
+    },
+    {
+     "title": "168- Ruling on saying: \"I divorce you three, three\"",
+     "level": 2,
+     "number": 168,
+     "book_pages": [
+      358,
+      359
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/012-168-ruling-on-saying-i-divorce-you-three-three.mdx"
+    },
+    {
+     "title": "169- Ruling on a husband telling his wife three times: \"You are Taliq according to all Madh-habs.\"",
+     "level": 2,
+     "number": 169,
+     "book_pages": [
+      360,
+      361
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/013-169-ruling-on-a-husband-telling-his-wife-three-times-you-are.mdx"
+    },
+    {
+     "title": "170- Ruling on saying: \"You are divorced, you are divorced, you are divorced\"",
+     "level": 2,
+     "number": 170,
+     "book_pages": [
+      362,
+      363
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/014-170-ruling-on-saying-you-are-divorced-you-are-divorced-you-a.mdx"
+    },
+    {
+     "title": "171- Ruling on Talaq-ul-Battah and triple divorce",
+     "level": 2,
+     "number": 171,
+     "book_pages": [
+      364,
+      365
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/015-171-ruling-on-talaq-ul-battah-and-triple-divorce.mdx"
+    },
+    {
+     "title": "173- Prohibition is not decided by the husband but by the purified Shari\\`ah",
+     "level": 2,
+     "number": 173,
+     "book_pages": [
+      366,
+      367
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/016-173-prohibition-is-not-decided-by-the-husband-but-by-the-pur.mdx"
+    },
+    {
+     "title": "Ruling on coerced divorce",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      368,
+      369
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/017-ruling-on-coerced-divorce.mdx"
+    },
+    {
+     "title": "Ruling on divorce during a fit of acute anger",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      370,
+      371
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/018-ruling-on-divorce-during-a-fit-of-acute-anger.mdx"
+    },
+    {
+     "title": "Ordinary anger does not prevent divorce",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      372,
+      374
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/019-ordinary-anger-does-not-prevent-divorce.mdx"
+    },
+    {
+     "title": "176- A question about whether an angry man is considered coerced",
+     "level": 2,
+     "number": 176,
+     "book_pages": [
+      375,
+      376
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/020-176-a-question-about-whether-an-angry-man-is-considered-coer.mdx"
+    },
+    {
+     "title": "177- Ruling on a man divorcing his wife in a state of anger",
+     "level": 2,
+     "number": 177,
+     "book_pages": [
+      377,
+      378
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/021-177-ruling-on-a-man-divorcing-his-wife-in-a-state-of-anger.mdx"
+    },
+    {
+     "title": "178- A question about divorce by an angry person",
+     "level": 2,
+     "number": 178,
+     "book_pages": [
+      379,
+      380
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/022-178-a-question-about-divorce-by-an-angry-person.mdx"
+    },
+    {
+     "title": "179- Ruling on Talaq uttered by a person who loses his reason in extreme anger",
+     "level": 2,
+     "number": 179,
+     "book_pages": [
+      381,
+      382
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/023-179-ruling-on-talaq-uttered-by-a-person-who-loses-his-reason.mdx"
+    },
+    {
+     "title": "A question on divorce of an angry person",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      383,
+      383
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/024-a-question-on-divorce-of-an-angry-person.mdx"
+    },
+    {
+     "title": "181- Divorce does not take effect in case of extreme anger",
+     "level": 2,
+     "number": 181,
+     "book_pages": [
+      384,
+      385
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/025-181-divorce-does-not-take-effect-in-case-of-extreme-anger.mdx"
+    },
+    {
+     "title": "The soundest opinion is that divorce of an angry person does not take effect",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      386,
+      387
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/026-the-soundest-opinion-is-that-divorce-of-an-angry-person-does.mdx"
+    },
+    {
+     "title": "183- Divorce does not take place due to intense anger and compulsion",
+     "level": 2,
+     "number": 183,
+     "book_pages": [
+      388,
+      389
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/027-183-divorce-does-not-take-place-due-to-intense-anger-and-com.mdx"
+    },
+    {
+     "title": "184- Divorce by an angry person does not take effect even if he repeats it",
+     "level": 2,
+     "number": 184,
+     "book_pages": [
+      390,
+      390
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/028-184-divorce-by-an-angry-person-does-not-take-effect-even-if.mdx"
+    },
+    {
+     "title": "Discussion on the evidence of the ruling on triple divorce in one phrase",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      391,
+      392
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/029-discussion-on-the-evidence-of-the-ruling-on-triple-divorce-i.mdx"
+    },
+    {
+     "title": "186- The supporting evidence that triple divorce in one pronouncement is considered one occurrence of divorce",
+     "level": 2,
+     "number": 186,
+     "book_pages": [
+      393,
+      394
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/030-186-the-supporting-evidence-that-triple-divorce-in-one-prono.mdx"
+    },
+    {
+     "title": "187- Ruling on triple divorce",
+     "level": 2,
+     "number": 187,
+     "book_pages": [
+      395,
+      396
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/031-187-ruling-on-triple-divorce.mdx"
+    },
+    {
+     "title": "188- A man divorcing his wife three times has to be examined in detail",
+     "level": 2,
+     "number": 188,
+     "book_pages": [
+      397,
+      401
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/032-188-a-man-divorcing-his-wife-three-times-has-to-be-examined.mdx"
+    },
+    {
+     "title": "Ruling on divorce in three successive pronouncements",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      402,
+      403
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/033-ruling-on-divorce-in-three-successive-pronouncements.mdx"
+    },
+    {
+     "title": "190- Ruling on whoever divorces by saying: <Quote>\"She is divorced\"</Quote> three times",
+     "level": 2,
+     "number": 190,
+     "book_pages": [
+      404,
+      406
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/034-190-ruling-on-whoever-divorces-by-saying-quote-she-is-divorc.mdx"
+    },
+    {
+     "title": "191- Ruling on the irrevocable divorce",
+     "level": 2,
+     "number": 191,
+     "book_pages": [
+      407,
+      408
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/035-191-ruling-on-the-irrevocable-divorce.mdx"
+    },
+    {
+     "title": "193- Ruling on dictating a triple divorce in writing",
+     "level": 2,
+     "number": 193,
+     "book_pages": [
+      409,
+      410
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/036-193-ruling-on-dictating-a-triple-divorce-in-writing.mdx"
+    },
+    {
+     "title": "193- Ruling on giving triple divorce to execute irrevocable one",
+     "level": 2,
+     "number": 193,
+     "book_pages": [
+      411,
+      412
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/037-193-ruling-on-giving-triple-divorce-to-execute-irrevocable-o.mdx"
+    },
+    {
+     "title": "194- Triple divorce before consummation of marriage",
+     "level": 2,
+     "number": 194,
+     "book_pages": [
+      413,
+      414
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/038-194-triple-divorce-before-consummation-of-marriage.mdx"
+    },
+    {
+     "title": "Ruling on a triple divorce and considering the wife as unlawful as a mother",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      415,
+      416
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/039-ruling-on-a-triple-divorce-and-considering-the-wife-as-unlaw.mdx"
+    },
+    {
+     "title": "196- Ruling on a husband saying to his wife: \"You are divorced three times irrevocably\"",
+     "level": 2,
+     "number": 196,
+     "book_pages": [
+      417,
+      418
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/040-196-ruling-on-a-husband-saying-to-his-wife-you-are-divorced.mdx"
+    },
+    {
+     "title": "197- Triple Talaq with one pronouncement is one divorce",
+     "level": 2,
+     "number": 197,
+     "book_pages": [
+      419,
+      422
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/041-197-triple-talaq-with-one-pronouncement-is-one-divorce.mdx"
+    },
+    {
+     "title": "198- Question: a man divorced his wife three times to be safe from her evil",
+     "level": 2,
+     "number": 198,
+     "book_pages": [
+      423,
+      424
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/042-198-question-a-man-divorced-his-wife-three-times-to-be-safe.mdx"
+    },
+    {
+     "title": "Ruling on a man saying to his wife: \"You are divorced thirty-thousand times\"",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      425,
+      426
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/043-ruling-on-a-man-saying-to-his-wife-you-are-divorced-thirty-t.mdx"
+    },
+    {
+     "title": "300- Ruling on saying to one's wife: You are divorced as many as the fronds and the grains of dust",
+     "level": 2,
+     "number": 300,
+     "book_pages": [
+      427,
+      428
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/044-300-ruling-on-saying-to-ones-wife-you-are-divorced-as-many-a.mdx"
+    },
+    {
+     "title": "201- Question on triple divorce",
+     "level": 2,
+     "number": 201,
+     "book_pages": [
+      429,
+      429
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/045-201-question-on-triple-divorce.mdx"
+    },
+    {
+     "title": "202- Ruling on triple divorce before consummation of marriage",
+     "level": 2,
+     "number": 202,
+     "book_pages": [
+      430,
+      431
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/046-202-ruling-on-triple-divorce-before-consummation-of-marriage.mdx"
+    },
+    {
+     "title": "203- Ruling on saying: You are divorced three times and forbidden to me but lawful to others",
+     "level": 2,
+     "number": 203,
+     "book_pages": [
+      432,
+      433
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/047-203-ruling-on-saying-you-are-divorced-three-times-and-forbid.mdx"
+    },
+    {
+     "title": "204- Ruling on doubting the number of pronouncements of divorce",
+     "level": 2,
+     "number": 204,
+     "book_pages": [
+      434,
+      435
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/048-204-ruling-on-doubting-the-number-of-pronouncements-of-divor.mdx"
+    },
+    {
+     "title": "205- Triple divorce in one pronouncement is counted as one time of divorce",
+     "level": 2,
+     "number": 205,
+     "book_pages": [
+      436,
+      437
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/049-205-triple-divorce-in-one-pronouncement-is-counted-as-one-ti.mdx"
+    },
+    {
+     "title": "206- Impermissibility of triple divorce",
+     "level": 2,
+     "number": 206,
+     "book_pages": [
+      438,
+      439
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/050-206-impermissibility-of-triple-divorce.mdx"
+    },
+    {
+     "title": "307- Whoever pronounces triple divorce has to repent",
+     "level": 2,
+     "number": 307,
+     "book_pages": [
+      440,
+      441
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/051-307-whoever-pronounces-triple-divorce-has-to-repent.mdx"
+    },
+    {
+     "title": "208 - Triple divorce is unlawful and the husband has to repent",
+     "level": 2,
+     "number": 208,
+     "book_pages": [
+      442,
+      443
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/052-208-triple-divorce-is-unlawful-and-the-husband-has-to-repent.mdx"
+    },
+    {
+     "title": "209 - Triple divorce is counted only one",
+     "level": 2,
+     "number": 209,
+     "book_pages": [
+      444,
+      444
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/053-209-triple-divorce-is-counted-only-one.mdx"
+    },
+    {
+     "title": "210- Regarding triple divorce",
+     "level": 2,
+     "number": 210,
+     "book_pages": [
+      445,
+      446
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/054-210-regarding-triple-divorce.mdx"
+    },
+    {
+     "title": "Ruling on divorcing a wife twice in one pronouncement",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      447,
+      448
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/055-ruling-on-divorcing-a-wife-twice-in-one-pronouncement.mdx"
+    },
+    {
+     "title": "Ruling on a husband who divorced his wife seventy times in one pronouncement",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      449,
+      450
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/056-ruling-on-a-husband-who-divorced-his-wife-seventy-times-in-o.mdx"
+    },
+    {
+     "title": "213- Ruling on divorcing one's wife by saying: \"I give you a triple divorce. I give you a triple divorce\"",
+     "level": 2,
+     "number": 213,
+     "book_pages": [
+      451,
+      452
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/057-213-ruling-on-divorcing-ones-wife-by-saying-i-give-you-a-tri.mdx"
+    },
+    {
+     "title": "214- A husband gave his wife a triple divorce one year ago and did not give her any other divorce before or after this",
+     "level": 2,
+     "number": 214,
+     "book_pages": [
+      453,
+      453
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/058-214-a-husband-gave-his-wife-a-triple-divorce-one-year-ago-an.mdx"
+    },
+    {
+     "title": "215- Regarding triple divorce",
+     "level": 2,
+     "number": 215,
+     "book_pages": [
+      454,
+      455
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/059-215-regarding-triple-divorce.mdx"
+    },
+    {
+     "title": "216- Ruling on divorcing one's wife by saying to her: \"You are divorced as many as the number of palm fronds\"",
+     "level": 2,
+     "number": 216,
+     "book_pages": [
+      456,
+      456
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/060-216-ruling-on-divorcing-ones-wife-by-saying-to-her-you-are-d.mdx"
+    },
+    {
+     "title": "217- Ruling on giving one's wife Talaq-ul-Battah",
+     "level": 2,
+     "number": 217,
+     "book_pages": [
+      457,
+      457
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/061-217-ruling-on-giving-ones-wife-talaq-ul-battah.mdx"
+    },
+    {
+     "title": "218- Regarding triple divorce",
+     "level": 2,
+     "number": 218,
+     "book_pages": [
+      458,
+      458
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/062-218-regarding-triple-divorce.mdx"
+    },
+    {
+     "title": "219- Triple divorce with one pronouncement at two times",
+     "level": 2,
+     "number": 219,
+     "book_pages": [
+      459,
+      460
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/063-219-triple-divorce-with-one-pronouncement-at-two-times.mdx"
+    },
+    {
+     "title": "220- Triple divorce with one pronouncement",
+     "level": 2,
+     "number": 220,
+     "book_pages": [
+      461,
+      462
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/064-220-triple-divorce-with-one-pronouncement.mdx"
+    },
+    {
+     "title": "Issue on triple Talaq with one pronouncement",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      463,
+      464
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/065-issue-on-triple-talaq-with-one-pronouncement.mdx"
+    },
+    {
+     "title": "222- Different wording of Talaq that indicates repetition not confirmation",
+     "level": 2,
+     "number": 222,
+     "book_pages": [
+      465,
+      466
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/066-222-different-wording-of-talaq-that-indicates-repetition-not.mdx"
+    },
+    {
+     "title": "223- Issue on triple Talaq with one pronouncement",
+     "level": 2,
+     "number": 223,
+     "book_pages": [
+      467,
+      468
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/067-223-issue-on-triple-talaq-with-one-pronouncement.mdx"
+    },
+    {
+     "title": "224- Triple divorce with one pronouncement",
+     "level": 2,
+     "number": 224,
+     "book_pages": [
+      469,
+      470
+     ],
+     "path": "009-chapter-on-different-scholarly-opinions-on-numbers-of-talaq/068-224-triple-divorce-with-one-pronouncement.mdx"
     }
    ]
   }

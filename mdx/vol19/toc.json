@@ -1,7 +1,7 @@
 {
  "volume": 19,
  "source_pdf": "en_19_Majmoo_alFatawa_IbnBaz.pdf",
- "pages_converted": 207,
+ "pages_converted": 329,
  "sections": [
   {
    "title": "Volume 19: continued from the previous volume",
@@ -1691,6 +1691,1184 @@
       298
      ],
      "path": "005-chapter-on-loans/013-impermissibility-of-settling-a-loan-unless-it-is-at-the-same.mdx"
+    },
+    {
+     "title": "172. A debtor has to repay their debts according to the time of transaction",
+     "level": 2,
+     "number": 172,
+     "book_pages": [
+      299,
+      300
+     ],
+     "path": "005-chapter-on-loans/014-172-a-debtor-has-to-repay-their-debts-according-to-the-time.mdx"
+    },
+    {
+     "title": "Ruling on giving discounts when installments are paid in full",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      301,
+      301
+     ],
+     "path": "005-chapter-on-loans/015-ruling-on-giving-discounts-when-installments-are-paid-in-ful.mdx"
+    },
+    {
+     "title": "Ruling on getting a bank loan",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      301,
+      303
+     ],
+     "path": "005-chapter-on-loans/016-ruling-on-getting-a-bank-loan.mdx"
+    },
+    {
+     "title": "When does a deceased debtor become absolved of their debt",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      304,
+      305
+     ],
+     "path": "005-chapter-on-loans/017-when-does-a-deceased-debtor-become-absolved-of-their-debt.mdx"
+    },
+    {
+     "title": "It is not necessary to hasten in paying the Real Estate Bank installments if the deceased's heirs or any others are committed to paying them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      305,
+      305
+     ],
+     "path": "005-chapter-on-loans/018-it-is-not-necessary-to-hasten-in-paying-the-real-estate-bank.mdx"
+    },
+    {
+     "title": "Ruling on a person who dies without informing anyone about his debts",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      306,
+      306
+     ],
+     "path": "005-chapter-on-loans/019-ruling-on-a-person-who-dies-without-informing-anyone-about-h.mdx"
+    },
+    {
+     "title": "Ruling on demanding increase on a debt that was used in trade",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      306,
+      307
+     ],
+     "path": "005-chapter-on-loans/020-ruling-on-demanding-increase-on-a-debt-that-was-used-in-trad.mdx"
+    },
+    {
+     "title": "Permissibility of collective savings for public benefit",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      307,
+      308
+     ],
+     "path": "005-chapter-on-loans/021-permissibility-of-collective-savings-for-public-benefit.mdx"
+    },
+    {
+     "title": "It is not permissible to pay off a loan in another currency if the two parties stipulate this",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      308,
+      309
+     ],
+     "path": "005-chapter-on-loans/022-it-is-not-permissible-to-pay-off-a-loan-in-another-currency.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on mortgage.",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    310,
+    310
+   ],
+   "path": "006-chapter-on-mortgage/index.mdx",
+   "children": [
+    {
+     "title": "It is not permissible to dispose of mortgaged property",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      310,
+      310
+     ],
+     "path": "006-chapter-on-mortgage/001-it-is-not-permissible-to-dispose-of-mortgaged-property.mdx"
+    },
+    {
+     "title": "There is no harm in mortgaging a productive property",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      310,
+      311
+     ],
+     "path": "006-chapter-on-mortgage/002-there-is-no-harm-in-mortgaging-a-productive-property.mdx"
+    }
+   ]
+  },
+  {
+   "title": "A Chapter on Insurance",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    312,
+    312
+   ],
+   "path": "007-a-chapter-on-insurance/index.mdx",
+   "children": [
+    {
+     "title": "183- Ruling on Health insurance",
+     "level": 2,
+     "number": 183,
+     "book_pages": [
+      312,
+      313
+     ],
+     "path": "007-a-chapter-on-insurance/001-183-ruling-on-health-insurance.mdx"
+    },
+    {
+     "title": "Ruling on life and property insurance",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      314,
+      314
+     ],
+     "path": "007-a-chapter-on-insurance/002-ruling-on-life-and-property-insurance.mdx"
+    },
+    {
+     "title": "Ruling on car insurance",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      314,
+      315
+     ],
+     "path": "007-a-chapter-on-insurance/003-ruling-on-car-insurance.mdx"
+    },
+    {
+     "title": "Guarantee is not incumbent on those who do not neglect safeguarding trusts",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      315,
+      316
+     ],
+     "path": "007-a-chapter-on-insurance/004-guarantee-is-not-incumbent-on-those-who-do-not-neglect-safeg.mdx"
+    }
+   ]
+  },
+  {
+   "title": "A Chapter on Compromise",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    317,
+    317
+   ],
+   "path": "008-a-chapter-on-compromise/index.mdx",
+   "children": [
+    {
+     "title": "Compelling the person who does not accept compromise to remove the harm he caused",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      317,
+      319
+     ],
+     "path": "008-a-chapter-on-compromise/001-compelling-the-person-who-does-not-accept-compromise-to-remo.mdx"
+    }
+   ]
+  },
+  {
+   "title": "A Chapter on",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    320,
+    320
+   ],
+   "path": "009-a-chapter-on/index.mdx",
+   "children": [
+    {
+     "title": "Deputizing someone to deal with Riba-based finances",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      320,
+      320
+     ],
+     "path": "009-a-chapter-on/001-deputizing-someone-to-deal-with-riba-based-finances.mdx"
+    },
+    {
+     "title": "189- An trustee is not permitted to pay off his debt from the Zakah money he is entrusted with",
+     "level": 2,
+     "number": 189,
+     "book_pages": [
+      321,
+      321
+     ],
+     "path": "009-a-chapter-on/002-189-an-trustee-is-not-permitted-to-pay-off-his-debt-from-the.mdx"
+    },
+    {
+     "title": "Is it permissible for a representative to take possession of the surplus money of one who authorized him to manage it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      322,
+      322
+     ],
+     "path": "009-a-chapter-on/003-is-it-permissible-for-a-representative-to-take-possession-of.mdx"
+    }
+   ]
+  },
+  {
+   "title": "A Chapter on partnership",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    323,
+    323
+   ],
+   "path": "010-a-chapter-on-partnership/index.mdx",
+   "children": [
+    {
+     "title": "The claim of division cannot be heard if the two parties were satisfied for a long period of time",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      323,
+      324
+     ],
+     "path": "010-a-chapter-on-partnership/001-the-claim-of-division-cannot-be-heard-if-the-two-parties-wer.mdx"
+    },
+    {
+     "title": "The ruling on taking part in companies that deal in Riba",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      325,
+      327
+     ],
+     "path": "010-a-chapter-on-partnership/002-the-ruling-on-taking-part-in-companies-that-deal-in-riba.mdx"
+    },
+    {
+     "title": "Getting rid of shares yielding unlawful gains",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      328,
+      328
+     ],
+     "path": "010-a-chapter-on-partnership/003-getting-rid-of-shares-yielding-unlawful-gains.mdx"
+    }
+   ]
+  },
+  {
+   "title": "A Chapter on Musaqah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    329,
+    329
+   ],
+   "path": "011-a-chapter-on-musaqah/index.mdx",
+   "children": [
+    {
+     "title": "196- Ownership of land is not assumed due to cultivating it",
+     "level": 2,
+     "number": 196,
+     "book_pages": [
+      329,
+      330
+     ],
+     "path": "011-a-chapter-on-musaqah/001-196-ownership-of-land-is-not-assumed-due-to-cultivating-it.mdx"
+    },
+    {
+     "title": "Ruling on renting Agricultural Lands",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      331,
+      331
+     ],
+     "path": "011-a-chapter-on-musaqah/002-ruling-on-renting-agricultural-lands.mdx"
+    }
+   ]
+  },
+  {
+   "title": "The Book of Leasing",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    332,
+    332
+   ],
+   "path": "012-the-book-of-leasing/index.mdx",
+   "children": [
+    {
+     "title": "The Ruling on Taking rent money in advance or delaying it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      332,
+      335
+     ],
+     "path": "012-the-book-of-leasing/001-the-ruling-on-taking-rent-money-in-advance-or-delaying-it.mdx"
+    },
+    {
+     "title": "The Ruling on Leasing buildings within the Haram (the Sacred Mosque in Makkah)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      336,
+      336
+     ],
+     "path": "012-the-book-of-leasing/002-the-ruling-on-leasing-buildings-within-the-haram-the-sacred.mdx"
+    },
+    {
+     "title": "Ruling on receiving wages for shaving people's beards",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      337,
+      338
+     ],
+     "path": "012-the-book-of-leasing/003-ruling-on-receiving-wages-for-shaving-peoples-beards.mdx"
+    },
+    {
+     "title": "The ruling on receiving a fee for reciting the Qur'an to cure the sick",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      338,
+      340
+     ],
+     "path": "012-the-book-of-leasing/004-the-ruling-on-receiving-a-fee-for-reciting-the-quran-to-cure.mdx"
+    },
+    {
+     "title": "Receiving a Fee for Teaching the Qur'an",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      340,
+      340
+     ],
+     "path": "012-the-book-of-leasing/005-receiving-a-fee-for-teaching-the-quran.mdx"
+    },
+    {
+     "title": "Taking Fees for carrying out Entry Procedures is Permissible on Certain Conditions",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      341,
+      342
+     ],
+     "path": "012-the-book-of-leasing/006-taking-fees-for-carrying-out-entry-procedures-is-permissible.mdx"
+    },
+    {
+     "title": "Impermissibility of using company cars without permission",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      342,
+      342
+     ],
+     "path": "012-the-book-of-leasing/007-impermissibility-of-using-company-cars-without-permission.mdx"
+    },
+    {
+     "title": "A Negligent Public Servant's Salary is Doubtful",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      342,
+      343
+     ],
+     "path": "012-the-book-of-leasing/008-a-negligent-public-servants-salary-is-doubtful.mdx"
+    },
+    {
+     "title": "Ruling on receiving a transfer allowance without performing it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      343,
+      343
+     ],
+     "path": "012-the-book-of-leasing/009-ruling-on-receiving-a-transfer-allowance-without-performing.mdx"
+    },
+    {
+     "title": "The ruling on receiving salaries without working",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      344,
+      344
+     ],
+     "path": "012-the-book-of-leasing/010-the-ruling-on-receiving-salaries-without-working.mdx"
+    },
+    {
+     "title": "Ruling on an employee who receives a family travel allowance while no travel takes place",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      345,
+      345
+     ],
+     "path": "012-the-book-of-leasing/011-ruling-on-an-employee-who-receives-a-family-travel-allowance.mdx"
+    },
+    {
+     "title": "Ruling on working in places that stipulate shaving the beard",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      345,
+      347
+     ],
+     "path": "012-the-book-of-leasing/012-ruling-on-working-in-places-that-stipulate-shaving-the-beard.mdx"
+    },
+    {
+     "title": "Selling and Working in wine-making factories is an abominable Munkar",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      348,
+      350
+     ],
+     "path": "012-the-book-of-leasing/013-selling-and-working-in-wine-making-factories-is-an-abominabl.mdx"
+    },
+    {
+     "title": "Cooking, hairdressing, shoe-making and cleaning are permissible jobs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      350,
+      351
+     ],
+     "path": "012-the-book-of-leasing/014-cooking-hairdressing-shoe-making-and-cleaning-are-permissibl.mdx"
+    },
+    {
+     "title": "Impermissibility of assuming the identity of another person in order to work as a Mu'adhin",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      351,
+      352
+     ],
+     "path": "012-the-book-of-leasing/015-impermissibility-of-assuming-the-identity-of-another-person.mdx"
+    },
+    {
+     "title": "Muslims must fulfill the trust and enjoin goodness in their workplaces",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      352,
+      355
+     ],
+     "path": "012-the-book-of-leasing/016-muslims-must-fulfill-the-trust-and-enjoin-goodness-in-their.mdx"
+    },
+    {
+     "title": "It is obligatory on employees to record times of their arrival and departure",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      355,
+      356
+     ],
+     "path": "012-the-book-of-leasing/017-it-is-obligatory-on-employees-to-record-times-of-their-arriv.mdx"
+    },
+    {
+     "title": "Obligation of keeping working hours",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      356,
+      357
+     ],
+     "path": "012-the-book-of-leasing/018-obligation-of-keeping-working-hours.mdx"
+    },
+    {
+     "title": "It is impermissible to use another person on your behalf make functional checks and tests",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      357,
+      357
+     ],
+     "path": "012-the-book-of-leasing/019-it-is-impermissible-to-use-another-person-on-your-behalf-mak.mdx"
+    },
+    {
+     "title": "Ruling on receiving commission",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      358,
+      358
+     ],
+     "path": "012-the-book-of-leasing/020-ruling-on-receiving-commission.mdx"
+    },
+    {
+     "title": "Giving gifts to managers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      359,
+      359
+     ],
+     "path": "012-the-book-of-leasing/021-giving-gifts-to-managers.mdx"
+    },
+    {
+     "title": "Persons in positions of leadership are responsible for those under them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      359,
+      360
+     ],
+     "path": "012-the-book-of-leasing/022-persons-in-positions-of-leadership-are-responsible-for-those.mdx"
+    },
+    {
+     "title": "Ruling on excusing oneself from work for an urgent matter",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      360,
+      361
+     ],
+     "path": "012-the-book-of-leasing/023-ruling-on-excusing-oneself-from-work-for-an-urgent-matter.mdx"
+    },
+    {
+     "title": "221 - It is not permissible to rent bad movies",
+     "level": 2,
+     "number": 221,
+     "book_pages": [
+      362,
+      362
+     ],
+     "path": "012-the-book-of-leasing/024-221-it-is-not-permissible-to-rent-bad-movies.mdx"
+    },
+    {
+     "title": "Ruling on private tuition",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      363,
+      363
+     ],
+     "path": "012-the-book-of-leasing/025-ruling-on-private-tuition.mdx"
+    },
+    {
+     "title": "It is impermissible to commit fraud to participate in employment competition",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      364,
+      364
+     ],
+     "path": "012-the-book-of-leasing/026-it-is-impermissible-to-commit-fraud-to-participate-in-employ.mdx"
+    },
+    {
+     "title": "Ruling on forging a certificate to get a job",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      364,
+      365
+     ],
+     "path": "012-the-book-of-leasing/027-ruling-on-forging-a-certificate-to-get-a-job.mdx"
+    },
+    {
+     "title": "Hiring a non-Muslim for work",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      365,
+      366
+     ],
+     "path": "012-the-book-of-leasing/028-hiring-a-non-muslim-for-work.mdx"
+    },
+    {
+     "title": "The ruling on men and women working in the same place",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      366,
+      366
+     ],
+     "path": "012-the-book-of-leasing/029-the-ruling-on-men-and-women-working-in-the-same-place.mdx"
+    },
+    {
+     "title": "The worship of somebody who works in a bank is valid",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      367,
+      368
+     ],
+     "path": "012-the-book-of-leasing/030-the-worship-of-somebody-who-works-in-a-bank-is-valid.mdx"
+    },
+    {
+     "title": "Free real estate transactions are in conformity with the Shari\\`ah and public interest",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      369,
+      372
+     ],
+     "path": "012-the-book-of-leasing/031-free-real-estate-transactions-are-in-conformity-with-the-sha.mdx"
+    },
+    {
+     "title": "Ruling on working in usurious banks",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      373,
+      375
+     ],
+     "path": "012-the-book-of-leasing/032-ruling-on-working-in-usurious-banks.mdx"
+    },
+    {
+     "title": "230- Ruling on renting properties to banks",
+     "level": 2,
+     "number": 230,
+     "book_pages": [
+      376,
+      377
+     ],
+     "path": "012-the-book-of-leasing/033-230-ruling-on-renting-properties-to-banks.mdx"
+    },
+    {
+     "title": "Renting a shop to someone who sells song tapes",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      378,
+      378
+     ],
+     "path": "012-the-book-of-leasing/034-renting-a-shop-to-someone-who-sells-song-tapes.mdx"
+    },
+    {
+     "title": "232. response to the invitation for people to work in banks",
+     "level": 2,
+     "number": 232,
+     "book_pages": [
+      379,
+      380
+     ],
+     "path": "012-the-book-of-leasing/035-232-response-to-the-invitation-for-people-to-work-in-banks.mdx"
+    },
+    {
+     "title": "Ruling on taking a fee for unlawful work",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      381,
+      381
+     ],
+     "path": "012-the-book-of-leasing/036-ruling-on-taking-a-fee-for-unlawful-work.mdx"
+    },
+    {
+     "title": "Ruling on working in banks that deal with Riba",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      382,
+      384
+     ],
+     "path": "012-the-book-of-leasing/037-ruling-on-working-in-banks-that-deal-with-riba.mdx"
+    },
+    {
+     "title": "Ruling on those compelled under certain circumstances to work in banks",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      384,
+      385
+     ],
+     "path": "012-the-book-of-leasing/038-ruling-on-those-compelled-under-certain-circumstances-to-wor.mdx"
+    },
+    {
+     "title": "It is impermissible to work in banks even if for repaying debts",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      386,
+      386
+     ],
+     "path": "012-the-book-of-leasing/039-it-is-impermissible-to-work-in-banks-even-if-for-repaying-de.mdx"
+    },
+    {
+     "title": "Ruling on giving one's daughter in marriage to someone who works in a bank",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      387,
+      387
+     ],
+     "path": "012-the-book-of-leasing/040-ruling-on-giving-ones-daughter-in-marriage-to-someone-who-wo.mdx"
+    },
+    {
+     "title": "working in banks is not permissible and obligates Tawbah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      387,
+      388
+     ],
+     "path": "012-the-book-of-leasing/041-working-in-banks-is-not-permissible-and-obligates-tawbah.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Stakes",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    389,
+    389
+   ],
+   "path": "013-stakes/index.mdx",
+   "children": [
+    {
+     "title": "Playing cards and chess is not permissible",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      389,
+      393
+     ],
+     "path": "013-stakes/001-playing-cards-and-chess-is-not-permissible.mdx"
+    },
+    {
+     "title": "Ruling on boxing, bullfighting, and freestyle wrestling",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      393,
+      393
+     ],
+     "path": "013-stakes/002-ruling-on-boxing-bullfighting-and-freestyle-wrestling/index.mdx",
+     "children": [
+      {
+       "title": "The third decree regarding the issue of boxing, freestyle wrestling and bullfighting:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        394,
+        395
+       ],
+       "path": "013-stakes/002-ruling-on-boxing-bullfighting-and-freestyle-wrestling/001-the-third-decree-regarding-the-issue-of-boxing-freestyle-wre.mdx"
+      },
+      {
+       "title": "First: Boxing",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        395,
+        396
+       ],
+       "path": "013-stakes/002-ruling-on-boxing-bullfighting-and-freestyle-wrestling/002-first-boxing.mdx"
+      },
+      {
+       "title": "Second: Freestyle wrestling",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        396,
+        396
+       ],
+       "path": "013-stakes/002-ruling-on-boxing-bullfighting-and-freestyle-wrestling/003-second-freestyle-wrestling.mdx"
+      },
+      {
+       "title": "Third: Bullfighting",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        396,
+        397
+       ],
+       "path": "013-stakes/002-ruling-on-boxing-bullfighting-and-freestyle-wrestling/004-third-bullfighting.mdx"
+      },
+      {
+       "title": "Fourth: Provoking fights between animals",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        397,
+        397
+       ],
+       "path": "013-stakes/002-ruling-on-boxing-bullfighting-and-freestyle-wrestling/005-fourth-provoking-fights-between-animals.mdx"
+      }
+     ]
+    },
+    {
+     "title": "Ruling on some shops offering prizes for those who buy their goods",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      398,
+      399
+     ],
+     "path": "013-stakes/003-ruling-on-some-shops-offering-prizes-for-those-who-buy-their.mdx"
+    },
+    {
+     "title": "Ruling on participating in competitions that stipulate sending coupons",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      400,
+      401
+     ],
+     "path": "013-stakes/004-ruling-on-participating-in-competitions-that-stipulate-sendi.mdx"
+    },
+    {
+     "title": "Car drawing on purchase coupons is gambling",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      401,
+      402
+     ],
+     "path": "013-stakes/005-car-drawing-on-purchase-coupons-is-gambling.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Al-Ghasb (usurpation)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    403,
+    403
+   ],
+   "path": "014-chapter-on-al-ghasb-usurpation/index.mdx",
+   "children": [
+    {
+     "title": "Ruling on smuggling books and cassette tapes",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      403,
+      404
+     ],
+     "path": "014-chapter-on-al-ghasb-usurpation/001-ruling-on-smuggling-books-and-cassette-tapes.mdx"
+    },
+    {
+     "title": "Impermissibility of making telephone calls from the central without the permission of its owners",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      404,
+      404
+     ],
+     "path": "014-chapter-on-al-ghasb-usurpation/002-impermissibility-of-making-telephone-calls-from-the-central.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Shuf\\`ah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    405,
+    405
+   ],
+   "path": "015-chapter-on-shuf-ah/index.mdx",
+   "children": [
+    {
+     "title": "248- Shuf\\`ah in private utilities and in indivisible real-estate",
+     "level": 2,
+     "number": 248,
+     "book_pages": [
+      405,
+      408
+     ],
+     "path": "015-chapter-on-shuf-ah/001-248-shuf-ah-in-private-utilities-and-in-indivisible-real-est.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Trusts",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    409,
+    409
+   ],
+   "path": "016-chapter-on-trusts/index.mdx",
+   "children": [
+    {
+     "title": "Ruling on giving one's heir some money without asking him to repay it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      409,
+      410
+     ],
+     "path": "016-chapter-on-trusts/001-ruling-on-giving-ones-heir-some-money-without-asking-him-to.mdx"
+    },
+    {
+     "title": "Ruling on borrowing from trust fund",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      410,
+      411
+     ],
+     "path": "016-chapter-on-trusts/002-ruling-on-borrowing-from-trust-fund.mdx"
+    },
+    {
+     "title": "Ruling on investing a deposit without the knowledge of its owner",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      411,
+      412
+     ],
+     "path": "016-chapter-on-trusts/003-ruling-on-investing-a-deposit-without-the-knowledge-of-its-o.mdx"
+    },
+    {
+     "title": "Ruling on depositing money in usurious banks without receiving interest",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      412,
+      413
+     ],
+     "path": "016-chapter-on-trusts/004-ruling-on-depositing-money-in-usurious-banks-without-receivi.mdx"
+    },
+    {
+     "title": "Ruling on depositing money in usurious banks",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      414,
+      417
+     ],
+     "path": "016-chapter-on-trusts/005-ruling-on-depositing-money-in-usurious-banks.mdx"
+    },
+    {
+     "title": "Ruling on Depositing moneys in Banks",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      417,
+      418
+     ],
+     "path": "016-chapter-on-trusts/006-ruling-on-depositing-moneys-in-banks.mdx"
+    },
+    {
+     "title": "Depositing in Banks is permissible in case of Necessity",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      418,
+      419
+     ],
+     "path": "016-chapter-on-trusts/007-depositing-in-banks-is-permissible-in-case-of-necessity.mdx"
+    },
+    {
+     "title": "ruling on depositing money in banks in non-Islamic countries",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      419,
+      422
+     ],
+     "path": "016-chapter-on-trusts/008-ruling-on-depositing-money-in-banks-in-non-islamic-countries.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on revitalizing barren lands",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    423,
+    423
+   ],
+   "path": "017-chapter-on-revitalizing-barren-lands/index.mdx",
+   "children": [
+    {
+     "title": "Ruling on barren lands",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      423,
+      426
+     ],
+     "path": "017-chapter-on-revitalizing-barren-lands/001-ruling-on-barren-lands.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Luqatah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    427,
+    427
+   ],
+   "path": "018-chapter-on-luqatah/index.mdx",
+   "children": [
+    {
+     "title": "Luqatah should be announced for one full year",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      427,
+      430
+     ],
+     "path": "018-chapter-on-luqatah/001-luqatah-should-be-announced-for-one-full-year.mdx"
+    },
+    {
+     "title": "The ruling on Al-Luqatah if it is not declared",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      430,
+      431
+     ],
+     "path": "018-chapter-on-luqatah/002-the-ruling-on-al-luqatah-if-it-is-not-declared.mdx"
+    },
+    {
+     "title": "Ruling on anyone who takes a pair of shoes in place of his lost one in Al-Haram",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      431,
+      432
+     ],
+     "path": "018-chapter-on-luqatah/003-ruling-on-anyone-who-takes-a-pair-of-shoes-in-place-of-his-l.mdx"
+    },
+    {
+     "title": "Obligation of notifying gatherings of people of a lost item for a year",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      432,
+      433
+     ],
+     "path": "018-chapter-on-luqatah/004-obligation-of-notifying-gatherings-of-people-of-a-lost-item.mdx"
+    },
+    {
+     "title": "Luqatah should not be declared inside Masjids",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      433,
+      433
+     ],
+     "path": "018-chapter-on-luqatah/005-luqatah-should-not-be-declared-inside-masjids.mdx"
+    },
+    {
+     "title": "266- It is not permissible for the owner of pigeons to take the pigeons of others",
+     "level": 2,
+     "number": 266,
+     "book_pages": [
+      434,
+      434
+     ],
+     "path": "018-chapter-on-luqatah/006-266-it-is-not-permissible-for-the-owner-of-pigeons-to-take-t.mdx"
+    },
+    {
+     "title": "Obligation of making a Luqatah known, even after disposing of it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      435,
+      436
+     ],
+     "path": "018-chapter-on-luqatah/007-obligation-of-making-a-luqatah-known-even-after-disposing-of.mdx"
+    },
+    {
+     "title": "Possessing Al-Luqatah after declaring it and being not reclaimed by anyone",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      436,
+      437
+     ],
+     "path": "018-chapter-on-luqatah/008-possessing-al-luqatah-after-declaring-it-and-being-not-recla.mdx"
+    },
+    {
+     "title": "Ruling on disposing of a Luqatah found in Haram",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      437,
+      437
+     ],
+     "path": "018-chapter-on-luqatah/009-ruling-on-disposing-of-a-luqatah-found-in-haram.mdx"
+    },
+    {
+     "title": "Al-Luqatah of a small amount need not be declared",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      438,
+      438
+     ],
+     "path": "018-chapter-on-luqatah/010-al-luqatah-of-a-small-amount-need-not-be-declared.mdx"
+    },
+    {
+     "title": "Al-Luqata found in Haram",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      438,
+      440
+     ],
+     "path": "018-chapter-on-luqatah/011-al-luqata-found-in-haram.mdx"
+    },
+    {
+     "title": "The impermissibility of picking up Al-Luqatah of Al-Haram without a prior public declaration",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      440,
+      441
+     ],
+     "path": "018-chapter-on-luqatah/012-the-impermissibility-of-picking-up-al-luqatah-of-al-haram-wi.mdx"
+    },
+    {
+     "title": "The permissibility of picking up Al-Luqatah of Al-Haram if it is of little value",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      441,
+      442
+     ],
+     "path": "018-chapter-on-luqatah/013-the-permissibility-of-picking-up-al-luqatah-of-al-haram-if-i.mdx"
+    },
+    {
+     "title": "It is a must to declare Al-Luqatah in the places where the people gather",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      442,
+      443
+     ],
+     "path": "018-chapter-on-luqatah/014-it-is-a-must-to-declare-al-luqatah-in-the-places-where-the-p.mdx"
+    },
+    {
+     "title": "The one who disposes of a lost thing and sells it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      443,
+      444
+     ],
+     "path": "018-chapter-on-luqatah/015-the-one-who-disposes-of-a-lost-thing-and-sells-it.mdx"
     }
    ]
   }

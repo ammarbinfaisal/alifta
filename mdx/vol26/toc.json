@@ -1,0 +1,410 @@
+{
+ "volume": 26,
+ "source_pdf": "en_26_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 57,
+ "sections": [
+  {
+   "title": "Volume 26: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    null,
+    null
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r.mdx"
+  },
+  {
+   "title": "Book on Adhkar (invocations and Remembrances said at certain times on a regular basis) and Supplications",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    1,
+    1
+   ],
+   "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/index.mdx",
+   "children": [
+    {
+     "title": "1- Tuhfat Al-Akhyar is a book about the supplications and Adhkar that were mentioned in the Qur'an and the Sunnah",
+     "level": 2,
+     "number": 1,
+     "book_pages": [
+      1,
+      1
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/001-1-tuhfat-al-akhyar-is-a-book-about-the-supplications-and-adh/index.mdx",
+     "children": [
+      {
+       "title": "Introduction:",
+       "level": 3,
+       "number": null,
+       "book_pages": [
+        1,
+        22
+       ],
+       "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/001-1-tuhfat-al-akhyar-is-a-book-about-the-supplications-and-adh/001-introduction.mdx"
+      }
+     ]
+    },
+    {
+     "title": "2- Chapter on permissible authenticated invocations after ending the five daily Prayers",
+     "level": 2,
+     "number": 2,
+     "book_pages": [
+      23,
+      24
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/002-2-chapter-on-permissible-authenticated-invocations-after-end.mdx"
+    },
+    {
+     "title": "3- Chapter on Adhkar (invocations and Remembrances said at certain times on a regular basis) of the morning and the evening.",
+     "level": 2,
+     "number": 3,
+     "book_pages": [
+      25,
+      34
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/003-3-chapter-on-adhkar-invocations-and-remembrances-said-at-cer.mdx"
+    },
+    {
+     "title": "4- Chapter on what is to be said upon entering home",
+     "level": 2,
+     "number": 4,
+     "book_pages": [
+      35,
+      35
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/004-4-chapter-on-what-is-to-be-said-upon-entering-home.mdx"
+    },
+    {
+     "title": "5- Chapter on what is to be said upon leaving home to go to the Masjid (mosque) or elsewhere",
+     "level": 2,
+     "number": 5,
+     "book_pages": [
+      36,
+      37
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/005-5-chapter-on-what-is-to-be-said-upon-leaving-home-to-go-to-t.mdx"
+    },
+    {
+     "title": "6- Chapter on the permissible supplications to be said upon entering and leaving mosques",
+     "level": 2,
+     "number": 6,
+     "book_pages": [
+      37,
+      38
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/006-6-chapter-on-the-permissible-supplications-to-be-said-upon-e.mdx"
+    },
+    {
+     "title": "7- Chapter on lawful supplications to be said at sleeping and waking up",
+     "level": 2,
+     "number": 7,
+     "book_pages": [
+      38,
+      43
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/007-7-chapter-on-lawful-supplications-to-be-said-at-sleeping-and.mdx"
+    },
+    {
+     "title": "8- Chapter on the permissible Adhkar (invocations and Remembrances said at certain times on a regular basis) to be said before and after drinking and eating",
+     "level": 2,
+     "number": 8,
+     "book_pages": [
+      44,
+      45
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/008-8-chapter-on-the-permissible-adhkar-invocations-and-remembra.mdx"
+    },
+    {
+     "title": "9- Chapter on the permissible Adhkar (invocations and Remembrances said at certain times on a regular basis) upon entering or leaving a country",
+     "level": 2,
+     "number": 9,
+     "book_pages": [
+      46,
+      46
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/009-9-chapter-on-the-permissible-adhkar-invocations-and-remembra.mdx"
+    },
+    {
+     "title": "9- Chapter on the permissible Adhkar (invocations and Remembrances said at certain times on a regular basis) before and after Adhan (call to Prayer)",
+     "level": 2,
+     "number": 9,
+     "book_pages": [
+      47,
+      49
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/010-9-chapter-on-the-permissible-adhkar-invocations-and-remembra.mdx"
+    },
+    {
+     "title": "11- Chapter on the permissibility of initiating and answering salutation, saying \"Yarhamuka Allah\" when one sneezes and visiting the sick",
+     "level": 2,
+     "number": 11,
+     "book_pages": [
+      49,
+      52
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/011-11-chapter-on-the-permissibility-of-initiating-and-answering.mdx"
+    },
+    {
+     "title": "12- Chapter to end this message with a word about advice because of its persisting need",
+     "level": 2,
+     "number": 12,
+     "book_pages": [
+      52,
+      53
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/012-12-chapter-to-end-this-message-with-a-word-about-advice-beca.mdx"
+    },
+    {
+     "title": "13- Excellence of Dhikr [Remembrance of Allah]",
+     "level": 2,
+     "number": 13,
+     "book_pages": [
+      54,
+      56
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/013-13-excellence-of-dhikr-remembrance-of-allah.mdx"
+    },
+    {
+     "title": "14- The explanation of the Hadith which reads: <Hadith>Allah has angels traveling around the earth.</Hadith>",
+     "level": 2,
+     "number": 14,
+     "book_pages": [
+      57,
+      58
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/014-14-the-explanation-of-the-hadith-which-reads-hadith-allah-ha.mdx"
+    },
+    {
+     "title": "15- Dhikr by heart is Mashru\\` anytime and everywhere",
+     "level": 2,
+     "number": 15,
+     "book_pages": [
+      59,
+      59
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/015-15-dhikr-by-heart-is-mashru-anytime-and-everywhere.mdx"
+    },
+    {
+     "title": "16- Reciting the Qur'an at work times",
+     "level": 2,
+     "number": 16,
+     "book_pages": [
+      59,
+      60
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/016-16-reciting-the-quran-at-work-times.mdx"
+    },
+    {
+     "title": "17- Authenticity of the Hadith which states: \"Whoever wants to meet Allah and talk to Him confidentially...\"",
+     "level": 2,
+     "number": 17,
+     "book_pages": [
+      60,
+      60
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/017-17-authenticity-of-the-hadith-which-states-whoever-wants-to.mdx"
+    },
+    {
+     "title": "18- Authenticity of the saying which reads: \"There may be a person who recites the Qur'an but is cursed by the Qur'an\"",
+     "level": 2,
+     "number": 18,
+     "book_pages": [
+      61,
+      61
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/018-18-authenticity-of-the-saying-which-reads-there-may-be-a-per.mdx"
+    },
+    {
+     "title": "19- Ruling on invoking Allah when reciting hope or awe-inspiring Ayahs",
+     "level": 2,
+     "number": 19,
+     "book_pages": [
+      62,
+      64
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/019-19-ruling-on-invoking-allah-when-reciting-hope-or-awe-inspir.mdx"
+    },
+    {
+     "title": "20- Day and night supplication",
+     "level": 2,
+     "number": 20,
+     "book_pages": [
+      65,
+      65
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/020-20-day-and-night-supplication.mdx"
+    },
+    {
+     "title": "21- Adhkar to be said after Fajr and Maghrib Prayer",
+     "level": 2,
+     "number": 21,
+     "book_pages": [
+      66,
+      68
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/021-21-adhkar-to-be-said-after-fajr-and-maghrib-prayer.mdx"
+    },
+    {
+     "title": "22- Virtue of sitting after the Fajr Prayer remembering Allah",
+     "level": 2,
+     "number": 22,
+     "book_pages": [
+      69,
+      69
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/022-22-virtue-of-sitting-after-the-fajr-prayer-remembering-allah.mdx"
+    },
+    {
+     "title": "The ruling on repetition of some Dhikr after Maghrib and Fajr Prayers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      69,
+      71
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/023-the-ruling-on-repetition-of-some-dhikr-after-maghrib-and-faj.mdx"
+    },
+    {
+     "title": "24- A question about the supplications of the evening",
+     "level": 2,
+     "number": 24,
+     "book_pages": [
+      72,
+      72
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/024-24-a-question-about-the-supplications-of-the-evening.mdx"
+    },
+    {
+     "title": "25- The ruling if Adhkar (invocations and Remembrances said at certain times on a regular basis) were said after their due time",
+     "level": 2,
+     "number": 25,
+     "book_pages": [
+      72,
+      73
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/025-25-the-ruling-if-adhkar-invocations-and-remembrances-said-at.mdx"
+    },
+    {
+     "title": "26- The issue of Glorifying Allah",
+     "level": 2,
+     "number": 26,
+     "book_pages": [
+      73,
+      75
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/026-26-the-issue-of-glorifying-allah.mdx"
+    },
+    {
+     "title": "27- What is the degree of authenticity in the following Hadith: \"Exalted be Allah as much as what He created and as much as what He will create...\"",
+     "level": 2,
+     "number": 27,
+     "book_pages": [
+      76,
+      77
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/027-27-what-is-the-degree-of-authenticity-in-the-following-hadit.mdx"
+    },
+    {
+     "title": "28- Merits of memorizing Allah's Names",
+     "level": 2,
+     "number": 28,
+     "book_pages": [
+      77,
+      81
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/028-28-merits-of-memorizing-allahs-names.mdx"
+    },
+    {
+     "title": "29- One of the treasures of Jannah: La hawla wala quwwata illa billah",
+     "level": 2,
+     "number": 29,
+     "book_pages": [
+      82,
+      82
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/029-29-one-of-the-treasures-of-jannah-la-hawla-wala-quwwata-illa.mdx"
+    },
+    {
+     "title": "30- Ruling on a person seeing a Ru'ya (true dream) that he hates",
+     "level": 2,
+     "number": 30,
+     "book_pages": [
+      83,
+      83
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/030-30-ruling-on-a-person-seeing-a-ruya-true-dream-that-he-hates.mdx"
+    },
+    {
+     "title": "31- Nightmares",
+     "level": 2,
+     "number": 31,
+     "book_pages": [
+      84,
+      85
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/031-31-nightmares.mdx"
+    },
+    {
+     "title": "32- If a person dreams of something he hates",
+     "level": 2,
+     "number": 32,
+     "book_pages": [
+      85,
+      86
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/032-32-if-a-person-dreams-of-something-he-hates.mdx"
+    },
+    {
+     "title": "33- An inquiry about Du\\`a' after finishing obligatory Salah",
+     "level": 2,
+     "number": 33,
+     "book_pages": [
+      86,
+      87
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/033-33-an-inquiry-about-du-a-after-finishing-obligatory-salah.mdx"
+    },
+    {
+     "title": "34- Manner of Takbir on the days of Tashriq",
+     "level": 2,
+     "number": 34,
+     "book_pages": [
+      88,
+      88
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/034-34-manner-of-takbir-on-the-days-of-tashriq.mdx"
+    },
+    {
+     "title": "35- Restricted and unrestricted Takbir on the Days of Tashriq",
+     "level": 2,
+     "number": 35,
+     "book_pages": [
+      89,
+      89
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/035-35-restricted-and-unrestricted-takbir-on-the-days-of-tashriq.mdx"
+    },
+    {
+     "title": "36- An inquiry about Takbir on the Days of Tashriq and its duration",
+     "level": 2,
+     "number": 36,
+     "book_pages": [
+      89,
+      90
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/036-36-an-inquiry-about-takbir-on-the-days-of-tashriq-and-its-du.mdx"
+    }
+   ]
+  }
+ ]
+}

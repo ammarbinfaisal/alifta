@@ -1,0 +1,1112 @@
+{
+ "volume": 25,
+ "source_pdf": "en_25_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 153,
+ "sections": [
+  {
+   "title": "Volume 25: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    1,
+    3
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/index.mdx",
+   "children": [
+    {
+     "title": "Preface",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      3,
+      4
+     ],
+     "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r/001-preface.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on Hadith and its sciences",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    5,
+    5
+   ],
+   "path": "002-book-on-hadith-and-its-sciences/index.mdx",
+   "children": [
+    {
+     "title": "1- Status of Sunnah in Islam and as a source of legislation",
+     "level": 2,
+     "number": 1,
+     "book_pages": [
+      5,
+      29
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/001-1-status-of-sunnah-in-islam-and-as-a-source-of-legislation.mdx"
+    },
+    {
+     "title": "2- Obligation of applying the Sunnah of the Messenger of Allah (peace be upon him) and the Kufr of those who deny it",
+     "level": 2,
+     "number": 2,
+     "book_pages": [
+      30,
+      49
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/002-2-obligation-of-applying-the-sunnah-of-the-messenger-of-alla.mdx"
+    },
+    {
+     "title": "3- What is the Degree of Authenticity of the Hadith which states: <Hadith>Whoever introduces a good practice in Islam will have its reward and the reward of those who follow it until the Day of Resurrection</Hadith>",
+     "level": 2,
+     "number": 3,
+     "book_pages": [
+      49,
+      53
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/003-3-what-is-the-degree-of-authenticity-of-the-hadith-which-sta.mdx"
+    },
+    {
+     "title": "Revelation of Hadith",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      54,
+      55
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/004-revelation-of-hadith.mdx"
+    },
+    {
+     "title": "5- Reward for reading Hadiths",
+     "level": 2,
+     "number": 5,
+     "book_pages": [
+      56,
+      58
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/005-5-reward-for-reading-hadiths.mdx"
+    },
+    {
+     "title": "6- Meaning of Hadith",
+     "level": 2,
+     "number": 6,
+     "book_pages": [
+      58,
+      61
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/006-6-meaning-of-hadith.mdx"
+    },
+    {
+     "title": "7- Hadith-ul-Ahad",
+     "level": 2,
+     "number": 7,
+     "book_pages": [
+      61,
+      62
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/007-7-hadith-ul-ahad.mdx"
+    },
+    {
+     "title": "8- Most well-known books of Hadith",
+     "level": 2,
+     "number": 8,
+     "book_pages": [
+      62,
+      63
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/008-8-most-well-known-books-of-hadith.mdx"
+    },
+    {
+     "title": "9- Studying the sciences of Hadith",
+     "level": 2,
+     "number": 9,
+     "book_pages": [
+      64,
+      64
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/009-9-studying-the-sciences-of-hadith.mdx"
+    },
+    {
+     "title": "10- Books explaining Hadiths",
+     "level": 2,
+     "number": 10,
+     "book_pages": [
+      64,
+      65
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/010-10-books-explaining-hadiths.mdx"
+    },
+    {
+     "title": "11- Jarh, Ta\\`dil and investigating Hadith still remain",
+     "level": 2,
+     "number": 11,
+     "book_pages": [
+      65,
+      66
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/011-11-jarh-ta-dil-and-investigating-hadith-still-remain.mdx"
+    },
+    {
+     "title": "12- Ruling on the Hadith speaking about virtuous deeds while its Sanad is not sound",
+     "level": 2,
+     "number": 12,
+     "book_pages": [
+      66,
+      68
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/012-12-ruling-on-the-hadith-speaking-about-virtuous-deeds-while.mdx"
+    },
+    {
+     "title": "Ranking authentic Hadiths as Weak contradicts scholars",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      69,
+      70
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/013-ranking-authentic-hadiths-as-weak-contradicts-scholars.mdx"
+    },
+    {
+     "title": "14- This is my opinion regarding Shaykh Al-Albany",
+     "level": 2,
+     "number": 14,
+     "book_pages": [
+      71,
+      73
+     ],
+     "path": "002-book-on-hadith-and-its-sciences/014-14-this-is-my-opinion-regarding-shaykh-al-albany.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of Iman",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    74,
+    74
+   ],
+   "path": "003-book-of-iman/index.mdx",
+   "children": [
+    {
+     "title": "15- Explanation of the Hadith: \"I have been commanded to fight against people until they testify that there is no god but Allah...",
+     "level": 2,
+     "number": 15,
+     "book_pages": [
+      74,
+      78
+     ],
+     "path": "003-book-of-iman/001-15-explanation-of-the-hadith-i-have-been-commanded-to-fight.mdx"
+    },
+    {
+     "title": "16- Explanation of Hadith: <Hadith>Whoever says: 'La ilaha illa Allah' will enter Jannah.</Hadith>",
+     "level": 2,
+     "number": 16,
+     "book_pages": [
+      79,
+      83
+     ],
+     "path": "003-book-of-iman/002-16-explanation-of-hadith-hadith-whoever-says-la-ilaha-illa-a.mdx"
+    },
+    {
+     "title": "17- Explanation of Hadith <Hadith>Din is based on Nasihah...</Hadith>",
+     "level": 2,
+     "number": 17,
+     "book_pages": [
+      83,
+      88
+     ],
+     "path": "003-book-of-iman/003-17-explanation-of-hadith-hadith-din-is-based-on-nasihah-hadi.mdx"
+    },
+    {
+     "title": "18- Explanation of Hadith that reads: <Hadith>nor is there any Hamah i.e. a kind of birds that the Arabs used to see as a bad omen, nor is there any bad omen in the month of Safar.</Hadith>",
+     "level": 2,
+     "number": 18,
+     "book_pages": [
+      88,
+      93
+     ],
+     "path": "003-book-of-iman/004-18-explanation-of-hadith-that-reads-hadith-nor-is-there-any.mdx"
+    },
+    {
+     "title": "19- Interpretation of the Hadith which states, <Hadith>Whoever wears an amulet commits an act of Shirk</Hadith>",
+     "level": 2,
+     "number": 19,
+     "book_pages": [
+      94,
+      95
+     ],
+     "path": "003-book-of-iman/005-19-interpretation-of-the-hadith-which-states-hadith-whoever.mdx"
+    },
+    {
+     "title": "Reconciliation between two Hadiths on Ruqyah, amulets and love charms",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      95,
+      97
+     ],
+     "path": "003-book-of-iman/006-reconciliation-between-two-hadiths-on-ruqyah-amulets-and-lov.mdx"
+    },
+    {
+     "title": "21- Reconciliation between two Hadiths concerning bad omen",
+     "level": 2,
+     "number": 21,
+     "book_pages": [
+      98,
+      98
+     ],
+     "path": "003-book-of-iman/007-21-reconciliation-between-two-hadiths-concerning-bad-omen.mdx"
+    },
+    {
+     "title": "22- Reconciliation between two Hadiths pertinent to Infection",
+     "level": 2,
+     "number": 22,
+     "book_pages": [
+      99,
+      101
+     ],
+     "path": "003-book-of-iman/008-22-reconciliation-between-two-hadiths-pertinent-to-infection.mdx"
+    },
+    {
+     "title": "23- Meaning of the Hadith: \"Two (practices) of people are tantamount to Kufr",
+     "level": 2,
+     "number": 23,
+     "book_pages": [
+      101,
+      102
+     ],
+     "path": "003-book-of-iman/009-23-meaning-of-the-hadith-two-practices-of-people-are-tantamo.mdx"
+    },
+    {
+     "title": "24- Conciliation between Hadith about strangeness of Islam and Hadith concerning the survival of the triumphant group",
+     "level": 2,
+     "number": 24,
+     "book_pages": [
+      103,
+      104
+     ],
+     "path": "003-book-of-iman/010-24-conciliation-between-hadith-about-strangeness-of-islam-an.mdx"
+    },
+    {
+     "title": "25- Explanation of Hadith, \"Islam began as something strange...\"",
+     "level": 2,
+     "number": 25,
+     "book_pages": [
+      105,
+      105
+     ],
+     "path": "003-book-of-iman/011-25-explanation-of-hadith-islam-began-as-something-strange.mdx"
+    },
+    {
+     "title": "26- The degree of authenticity of the Hadith: \"None of you (truly) believes until their desire is in accordance with what I have brought.\"",
+     "level": 2,
+     "number": 26,
+     "book_pages": [
+      106,
+      106
+     ],
+     "path": "003-book-of-iman/012-26-the-degree-of-authenticity-of-the-hadith-none-of-you-trul.mdx"
+    },
+    {
+     "title": "27- Explanation of the Hadith which reads: <Hadith>A man becomes a believer in the morning and a disbeliever in the evening</Hadith>",
+     "level": 2,
+     "number": 27,
+     "book_pages": [
+      107,
+      109
+     ],
+     "path": "003-book-of-iman/013-27-explanation-of-the-hadith-which-reads-hadith-a-man-become.mdx"
+    },
+    {
+     "title": "28- Explanation of the Hadith: <Hadith>\"The knots of Islam will be undone one by one.\"</Hadith>",
+     "level": 2,
+     "number": 28,
+     "book_pages": [
+      109,
+      118
+     ],
+     "path": "003-book-of-iman/014-28-explanation-of-the-hadith-hadith-the-knots-of-islam-will.mdx"
+    },
+    {
+     "title": "29- Abandonment of means on the pretext of the Hadith of the seventy thousand",
+     "level": 2,
+     "number": 29,
+     "book_pages": [
+      118,
+      121
+     ],
+     "path": "003-book-of-iman/015-29-abandonment-of-means-on-the-pretext-of-the-hadith-of-the.mdx"
+    },
+    {
+     "title": "30- Impermissibility of testifying to people's entrance to Jannah or Hell except those whom the Messenger of Allah (peace be upon him) testified to their virtue",
+     "level": 2,
+     "number": 30,
+     "book_pages": [
+      121,
+      124
+     ],
+     "path": "003-book-of-iman/016-30-impermissibility-of-testifying-to-peoples-entrance-to-jan.mdx"
+    },
+    {
+     "title": "31- What is the authenticity of the two Hadiths on seeing the Prophet (peace be upon him) in dream",
+     "level": 2,
+     "number": 31,
+     "book_pages": [
+      124,
+      126
+     ],
+     "path": "003-book-of-iman/017-31-what-is-the-authenticity-of-the-two-hadiths-on-seeing-the.mdx"
+    },
+    {
+     "title": "32- Reconciling the two Hadith about Allah's Hand",
+     "level": 2,
+     "number": 32,
+     "book_pages": [
+      126,
+      127
+     ],
+     "path": "003-book-of-iman/018-32-reconciling-the-two-hadith-about-allahs-hand.mdx"
+    },
+    {
+     "title": "33- What is the authenticity of the Hadith that reads:",
+     "level": 2,
+     "number": 33,
+     "book_pages": [
+      127,
+      128
+     ],
+     "path": "003-book-of-iman/019-33-what-is-the-authenticity-of-the-hadith-that-reads.mdx"
+    },
+    {
+     "title": "34- The Hadith stating that the Prophet (peace be upon him) was created from light is fabricated",
+     "level": 2,
+     "number": 34,
+     "book_pages": [
+      129,
+      130
+     ],
+     "path": "003-book-of-iman/020-34-the-hadith-stating-that-the-prophet-peace-be-upon-him-was.mdx"
+    },
+    {
+     "title": "35- The Hadith \"seven persons whom Allah will cover with His Shade when there will be no shade other than His\" exculsive to men?",
+     "level": 2,
+     "number": 35,
+     "book_pages": [
+      131,
+      132
+     ],
+     "path": "003-book-of-iman/021-35-the-hadith-seven-persons-whom-allah-will-cover-with-his-s.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of Taharah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    133,
+    133
+   ],
+   "path": "004-book-of-taharah/index.mdx",
+   "children": [
+    {
+     "title": "-3602 What is the authenticity of the Hadith",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      133,
+      135
+     ],
+     "path": "004-book-of-taharah/001-3602-what-is-the-authenticity-of-the-hadith.mdx"
+    },
+    {
+     "title": "37- What is the authenticity of Hadith:",
+     "level": 2,
+     "number": 37,
+     "book_pages": [
+      135,
+      136
+     ],
+     "path": "004-book-of-taharah/002-37-what-is-the-authenticity-of-hadith.mdx"
+    },
+    {
+     "title": "38- Ruling on invalidation of Wudu' due to passing wind and nose bleeding while performing Salah",
+     "level": 2,
+     "number": 38,
+     "book_pages": [
+      137,
+      138
+     ],
+     "path": "004-book-of-taharah/003-38-ruling-on-invalidation-of-wudu-due-to-passing-wind-and-no.mdx"
+    },
+    {
+     "title": "Explanation of the Hadith 'Your menstruation is not in your hand.'",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      138,
+      140
+     ],
+     "path": "004-book-of-taharah/004-explanation-of-the-hadith-your-menstruation-is-not-in-your-h.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of Salah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    141,
+    141
+   ],
+   "path": "005-book-of-salah/index.mdx",
+   "children": [
+    {
+     "title": "40- Ma'mum's recitation of Surah-Al-Fatihah behind the Imam",
+     "level": 2,
+     "number": 40,
+     "book_pages": [
+      141,
+      145
+     ],
+     "path": "005-book-of-salah/001-40-mamums-recitation-of-surah-al-fatihah-behind-the-imam.mdx"
+    },
+    {
+     "title": "41- Explanation of the Hadith: <Hadith>The best rows for women are the last.</Hadith>",
+     "level": 2,
+     "number": 41,
+     "book_pages": [
+      145,
+      146
+     ],
+     "path": "005-book-of-salah/002-41-explanation-of-the-hadith-hadith-the-best-rows-for-women.mdx"
+    },
+    {
+     "title": "42- Reconciling between the saying of the Prophet (peace be upon him): <Hadith>O Mu\\`adh, are you putting the people to trials?</Hadith> and what he (peace be upon him) did when reciting both Surah Al-Baqarah and Al \\`Imran during Salah (Prayer).",
+     "level": 2,
+     "number": 42,
+     "book_pages": [
+      146,
+      147
+     ],
+     "path": "005-book-of-salah/003-42-reconciling-between-the-saying-of-the-prophet-peace-be-up.mdx"
+    },
+    {
+     "title": "43- Matching between the Hadiths reported in the manner of prostration",
+     "level": 2,
+     "number": 43,
+     "book_pages": [
+      148,
+      151
+     ],
+     "path": "005-book-of-salah/004-43-matching-between-the-hadiths-reported-in-the-manner-of-pr.mdx"
+    },
+    {
+     "title": "44- What is the authenticity of the Hadith: <Hadith>\"If the one who passes in front of a praying person were to know what (sin) is (incurred) upon him...\"</Hadith>",
+     "level": 2,
+     "number": 44,
+     "book_pages": [
+      151,
+      152
+     ],
+     "path": "005-book-of-salah/005-44-what-is-the-authenticity-of-the-hadith-hadith-if-the-one.mdx"
+    },
+    {
+     "title": "45- Ruling on Women's passing in front of men performing prayer in Al-Masjid Al-Haram",
+     "level": 2,
+     "number": 45,
+     "book_pages": [
+      152,
+      153
+     ],
+     "path": "005-book-of-salah/006-45-ruling-on-womens-passing-in-front-of-men-performing-praye.mdx"
+    },
+    {
+     "title": "46- Ruling on a woman presence in front of someone praying",
+     "level": 2,
+     "number": 46,
+     "book_pages": [
+      154,
+      154
+     ],
+     "path": "005-book-of-salah/007-46-ruling-on-a-woman-presence-in-front-of-someone-praying.mdx"
+    },
+    {
+     "title": "47- Explanation of the Hadith <Hadith>\"When Iqamah (call to start the prayer) is announced, then no prayer should be observed save the obligatory prayer.\"</Hadith>",
+     "level": 2,
+     "number": 47,
+     "book_pages": [
+      154,
+      156
+     ],
+     "path": "005-book-of-salah/008-47-explanation-of-the-hadith-hadith-when-iqamah-call-to-star.mdx"
+    },
+    {
+     "title": "48- What is meant by the end of Salah?",
+     "level": 2,
+     "number": 48,
+     "book_pages": [
+      156,
+      159
+     ],
+     "path": "005-book-of-salah/009-48-what-is-meant-by-the-end-of-salah.mdx"
+    },
+    {
+     "title": "The ruling on Praying alone in a row behind the congregation",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      159,
+      161
+     ],
+     "path": "005-book-of-salah/010-the-ruling-on-praying-alone-in-a-row-behind-the-congregation.mdx"
+    },
+    {
+     "title": "50- The ruling on someone leaning on the palm of his hand when performing Salah",
+     "level": 2,
+     "number": 50,
+     "book_pages": [
+      161,
+      162
+     ],
+     "path": "005-book-of-salah/011-50-the-ruling-on-someone-leaning-on-the-palm-of-his-hand-whe.mdx"
+    },
+    {
+     "title": "51- What is the authenticity of the Hadith that says: Salah is invalidated by making more than three movements (outside its requirements)",
+     "level": 2,
+     "number": 51,
+     "book_pages": [
+      162,
+      164
+     ],
+     "path": "005-book-of-salah/012-51-what-is-the-authenticity-of-the-hadith-that-says-salah-is.mdx"
+    },
+    {
+     "title": "52- What is the authenticity of the Hadith of Salat-ul-Hajah",
+     "level": 2,
+     "number": 52,
+     "book_pages": [
+      165,
+      165
+     ],
+     "path": "005-book-of-salah/013-52-what-is-the-authenticity-of-the-hadith-of-salat-ul-hajah.mdx"
+    },
+    {
+     "title": "53- Changing the prayer spot when offering the supererogatory prayer after finishing the obligatory one",
+     "level": 2,
+     "number": 53,
+     "book_pages": [
+      166,
+      166
+     ],
+     "path": "005-book-of-salah/014-53-changing-the-prayer-spot-when-offering-the-supererogatory.mdx"
+    },
+    {
+     "title": "54- Changing the spots of salah when performing Supererogatory Prayer",
+     "level": 2,
+     "number": 54,
+     "book_pages": [
+      166,
+      167
+     ],
+     "path": "005-book-of-salah/015-54-changing-the-spots-of-salah-when-performing-supererogator.mdx"
+    },
+    {
+     "title": "55- The explanation of the Hadith that the Prophet (peace be upon him) <Hadith>prayed at Al-Madinah eight and seven Rak\\`ahs combined</Hadith>",
+     "level": 2,
+     "number": 55,
+     "book_pages": [
+      167,
+      170
+     ],
+     "path": "005-book-of-salah/016-55-the-explanation-of-the-hadith-that-the-prophet-peace-be-u.mdx"
+    },
+    {
+     "title": "56- What should one do if Satan confuses him while offering Salah",
+     "level": 2,
+     "number": 56,
+     "book_pages": [
+      170,
+      170
+     ],
+     "path": "005-book-of-salah/017-56-what-should-one-do-if-satan-confuses-him-while-offering-s.mdx"
+    },
+    {
+     "title": "57- What is the authenticity of the Hadith: <Hadith>Whoever sits after the Fajr Prayer and remembers Allah until the sun rises, then offers two Rak\\`ahs, he will have a reward like that of making a full Hajj.</Hadith> ?",
+     "level": 2,
+     "number": 57,
+     "book_pages": [
+      171,
+      171
+     ],
+     "path": "005-book-of-salah/018-57-what-is-the-authenticity-of-the-hadith-hadith-whoever-sit.mdx"
+    },
+    {
+     "title": "58- A question about joining the congregation behind an Imam at any time of the prayer.",
+     "level": 2,
+     "number": 58,
+     "book_pages": [
+      172,
+      173
+     ],
+     "path": "005-book-of-salah/019-58-a-question-about-joining-the-congregation-behind-an-imam.mdx"
+    },
+    {
+     "title": "59- Ruling on sneezing during Salah and saying “Al-Hamdulillah”",
+     "level": 2,
+     "number": 59,
+     "book_pages": [
+      173,
+      173
+     ],
+     "path": "005-book-of-salah/020-59-ruling-on-sneezing-during-salah-and-saying-al-hamdulillah.mdx"
+    },
+    {
+     "title": "60- The ruling on making Istighfar and sending Allah's blessings upon His Messenger (peace be upon him) during Salah",
+     "level": 2,
+     "number": 60,
+     "book_pages": [
+      174,
+      174
+     ],
+     "path": "005-book-of-salah/021-60-the-ruling-on-making-istighfar-and-sending-allahs-blessin.mdx"
+    },
+    {
+     "title": "61- The description of Taslim after Salah",
+     "level": 2,
+     "number": 61,
+     "book_pages": [
+      175,
+      176
+     ],
+     "path": "005-book-of-salah/022-61-the-description-of-taslim-after-salah.mdx"
+    },
+    {
+     "title": "62- What is the authenticity of the Hadith that says: <Hadith>Offer the Fajr (Dawn) Prayer when the dawn has begun to break, for it is greater in reward.</Hadith>",
+     "level": 2,
+     "number": 62,
+     "book_pages": [
+      176,
+      177
+     ],
+     "path": "005-book-of-salah/023-62-what-is-the-authenticity-of-the-hadith-that-says-hadith-o.mdx"
+    },
+    {
+     "title": "63- What is the authenticity of the Hadith <Hadith>Whoever observes the Salah with the Imam until he finishes it...</Hadith>",
+     "level": 2,
+     "number": 63,
+     "book_pages": [
+      177,
+      178
+     ],
+     "path": "005-book-of-salah/024-63-what-is-the-authenticity-of-the-hadith-hadith-whoever-obs.mdx"
+    },
+    {
+     "title": "64- Explanation of the Hadith which states, <Hadith>Observe of the prayer what you can catch (with the Imam), and complete that which you have missed thereof</Hadith>",
+     "level": 2,
+     "number": 64,
+     "book_pages": [
+      178,
+      178
+     ],
+     "path": "005-book-of-salah/025-64-explanation-of-the-hadith-which-states-hadith-observe-of.mdx"
+    },
+    {
+     "title": "Making up for missed Salah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      179,
+      181
+     ],
+     "path": "005-book-of-salah/026-making-up-for-missed-salah.mdx"
+    },
+    {
+     "title": "66- Explanation of the Hadith saying: <Hadith>The Messenger of Allah (peace be upon him) used to pray four Rak\\`ahs incomparable in perfection and long submission.</Hadith>",
+     "level": 2,
+     "number": 66,
+     "book_pages": [
+      181,
+      184
+     ],
+     "path": "005-book-of-salah/027-66-explanation-of-the-hadith-saying-hadith-the-messenger-of.mdx"
+    },
+    {
+     "title": "67- Hadith <Hadith>In every night, there is an hour in which Du\\`a' will be answered</Hadith>",
+     "level": 2,
+     "number": 67,
+     "book_pages": [
+      185,
+      185
+     ],
+     "path": "005-book-of-salah/028-67-hadith-hadith-in-every-night-there-is-an-hour-in-which-du.mdx"
+    },
+    {
+     "title": "68- Hadith \"There is no Salah after the \\`Asr Prayer.... except in Makkah\"",
+     "level": 2,
+     "number": 68,
+     "book_pages": [
+      186,
+      187
+     ],
+     "path": "005-book-of-salah/029-68-hadith-there-is-no-salah-after-the-asr-prayer-except-in-m.mdx"
+    },
+    {
+     "title": "69- An Athar reported on missing the Jumu\\`ah Prayer",
+     "level": 2,
+     "number": 69,
+     "book_pages": [
+      187,
+      188
+     ],
+     "path": "005-book-of-salah/030-69-an-athar-reported-on-missing-the-jumu-ah-prayer.mdx"
+    },
+    {
+     "title": "70- Ruling on offering Salah immediately following another",
+     "level": 2,
+     "number": 70,
+     "book_pages": [
+      189,
+      190
+     ],
+     "path": "005-book-of-salah/031-70-ruling-on-offering-salah-immediately-following-another.mdx"
+    },
+    {
+     "title": "71- Ruling on establishing Jumu\\`ah Prayer in villages",
+     "level": 2,
+     "number": 71,
+     "book_pages": [
+      190,
+      194
+     ],
+     "path": "005-book-of-salah/032-71-ruling-on-establishing-jumu-ah-prayer-in-villages.mdx"
+    },
+    {
+     "title": "72- Authenticity of the Hadith stipulating the presence of forty people in order for Jumu\\`ah (Friday) Prayer to be established",
+     "level": 2,
+     "number": 72,
+     "book_pages": [
+      195,
+      195
+     ],
+     "path": "005-book-of-salah/033-72-authenticity-of-the-hadith-stipulating-the-presence-of-fo.mdx"
+    },
+    {
+     "title": "73- Reciting Surah Al-Kahf on Fridays",
+     "level": 2,
+     "number": 73,
+     "book_pages": [
+      196,
+      196
+     ],
+     "path": "005-book-of-salah/034-73-reciting-surah-al-kahf-on-fridays.mdx"
+    },
+    {
+     "title": "74- Ruling on reciting Surah Al-Kahf on Thursday night",
+     "level": 2,
+     "number": 74,
+     "book_pages": [
+      196,
+      197
+     ],
+     "path": "005-book-of-salah/035-74-ruling-on-reciting-surah-al-kahf-on-thursday-night.mdx"
+    },
+    {
+     "title": "75- Time when Du\\`a' is answered on Fridays",
+     "level": 2,
+     "number": 75,
+     "book_pages": [
+      197,
+      199
+     ],
+     "path": "005-book-of-salah/036-75-time-when-du-a-is-answered-on-fridays.mdx"
+    },
+    {
+     "title": "79- Degree of authenticity of: \"Women have no share in the funeral\"",
+     "level": 2,
+     "number": 79,
+     "book_pages": [
+      199,
+      200
+     ],
+     "path": "005-book-of-salah/037-79-degree-of-authenticity-of-women-have-no-share-in-the-fune.mdx"
+    },
+    {
+     "title": "77- How can we reconcile between the Hadith on forbidding offering Funeral Prayer and burial during three times of the day and the Hadith on the haste in burial?",
+     "level": 2,
+     "number": 77,
+     "book_pages": [
+      200,
+      201
+     ],
+     "path": "005-book-of-salah/038-77-how-can-we-reconcile-between-the-hadith-on-forbidding-off.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on Zakah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    202,
+    202
+   ],
+   "path": "006-book-on-zakah/index.mdx",
+   "children": [
+    {
+     "title": "78- Ruling on paying Zakah to poor relatives",
+     "level": 2,
+     "number": 78,
+     "book_pages": [
+      202,
+      204
+     ],
+     "path": "006-book-on-zakah/001-78-ruling-on-paying-zakah-to-poor-relatives.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on Sawm",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    205,
+    205
+   ],
+   "path": "007-book-on-sawm/index.mdx",
+   "children": [
+    {
+     "title": "79- Explanation of: <Hadith>Whoever provides for the Iftar of a person observing Sawm...</Hadith>",
+     "level": 2,
+     "number": 79,
+     "book_pages": [
+      205,
+      207
+     ],
+     "path": "007-book-on-sawm/001-79-explanation-of-hadith-whoever-provides-for-the-iftar-of-a.mdx"
+    },
+    {
+     "title": "80- Explanation of: <Hadith>Whoever dies while missing some days of Sawm, his Waliy must observe Sawm on his behalf.</Hadith>",
+     "level": 2,
+     "number": 80,
+     "book_pages": [
+      208,
+      210
+     ],
+     "path": "007-book-on-sawm/002-80-explanation-of-hadith-whoever-dies-while-missing-some-day.mdx"
+    },
+    {
+     "title": "81- Doubling reward of Salah in Makkah",
+     "level": 2,
+     "number": 81,
+     "book_pages": [
+      211,
+      211
+     ],
+     "path": "007-book-on-sawm/003-81-doubling-reward-of-salah-in-makkah.mdx"
+    },
+    {
+     "title": "82- Ruling on observing Sawm on Saturday only",
+     "level": 2,
+     "number": 82,
+     "book_pages": [
+      212,
+      213
+     ],
+     "path": "007-book-on-sawm/004-82-ruling-on-observing-sawm-on-saturday-only.mdx"
+    },
+    {
+     "title": "83- Explanation of: <Hadith>Whoever misses a single day of Sawm intentionally during Ramadan, Allah will not accept their Sawm.</Hadith>",
+     "level": 2,
+     "number": 83,
+     "book_pages": [
+      214,
+      215
+     ],
+     "path": "007-book-on-sawm/005-83-explanation-of-hadith-whoever-misses-a-single-day-of-sawm.mdx"
+    },
+    {
+     "title": "84- Reconciling between the two Hadiths of Hafsah and \\`Aishah concerning the Prophet's Fasting on the first ten days of Dhul- Hijjah",
+     "level": 2,
+     "number": 84,
+     "book_pages": [
+      215,
+      217
+     ],
+     "path": "007-book-on-sawm/006-84-reconciling-between-the-two-hadiths-of-hafsah-and-aishah.mdx"
+    },
+    {
+     "title": "85- Degree of authenticity of: <Hadith>There should be no I \\`tikaf except in the three Masjids</Hadith>",
+     "level": 2,
+     "number": 85,
+     "book_pages": [
+      217,
+      218
+     ],
+     "path": "007-book-on-sawm/007-85-degree-of-authenticity-of-hadith-there-should-be-no-i-tik.mdx"
+    },
+    {
+     "title": "86- Reconciling between the Hadith: <Hadith>When Sha \\`ban is halfway through, do not fast</Hadith> and the Hadith: <Hadith>The most preferred month for him (peace be upon him) was Sha \\`ban and he (peace be upon him) joined it with Ramadan</Hadith>",
+     "level": 2,
+     "number": 86,
+     "book_pages": [
+      219,
+      220
+     ],
+     "path": "007-book-on-sawm/008-86-reconciling-between-the-hadith-hadith-when-sha-ban-is-hal.mdx"
+    },
+    {
+     "title": "87- Reconciliation between the Hadith which states: <Hadith>Sawm on the Day of \\`Arafah atones for the sins of the past year,</Hadith> and the fact that he (peace be upon him) did not observe Sawm on this day",
+     "level": 2,
+     "number": 87,
+     "book_pages": [
+      220,
+      221
+     ],
+     "path": "007-book-on-sawm/009-87-reconciliation-between-the-hadith-which-states-hadith-saw.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of Hajj",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    222,
+    222
+   ],
+   "path": "008-book-of-hajj/index.mdx",
+   "children": [
+    {
+     "title": "88- Authenticity of the statement in Hadith: provision and means of transportation in Hajj",
+     "level": 2,
+     "number": 88,
+     "book_pages": [
+      222,
+      225
+     ],
+     "path": "008-book-of-hajj/001-88-authenticity-of-the-statement-in-hadith-provision-and-mea.mdx"
+    },
+    {
+     "title": "89- The Prophet entered into the state of Ihram after offering Salah",
+     "level": 2,
+     "number": 89,
+     "book_pages": [
+      226,
+      226
+     ],
+     "path": "008-book-of-hajj/002-89-the-prophet-entered-into-the-state-of-ihram-after-offerin.mdx"
+    },
+    {
+     "title": "90- Talbiyah after entering into the state of Ihram",
+     "level": 2,
+     "number": 90,
+     "book_pages": [
+      226,
+      227
+     ],
+     "path": "008-book-of-hajj/003-90-talbiyah-after-entering-into-the-state-of-ihram.mdx"
+    },
+    {
+     "title": "91- Ibn \\`Abbas's opinion on those who perform Ifrad Hajj without bringing Hady",
+     "level": 2,
+     "number": 91,
+     "book_pages": [
+      227,
+      227
+     ],
+     "path": "008-book-of-hajj/004-91-ibn-abbass-opinion-on-those-who-perform-ifrad-hajj-withou.mdx"
+    },
+    {
+     "title": "92- The correct view is that the Mutamatti\\` has to Perform two times of Sa\\`y",
+     "level": 2,
+     "number": 92,
+     "book_pages": [
+      228,
+      229
+     ],
+     "path": "008-book-of-hajj/005-92-the-correct-view-is-that-the-mutamatti-has-to-perform-two.mdx"
+    },
+    {
+     "title": "93- The meaning of the Hadith in which the Prophet (peace be upon him) said: \"O, Allah! Have mercy upon those who shave their hairs\"",
+     "level": 2,
+     "number": 93,
+     "book_pages": [
+      229,
+      230
+     ],
+     "path": "008-book-of-hajj/006-93-the-meaning-of-the-hadith-in-which-the-prophet-peace-be-u.mdx"
+    },
+    {
+     "title": "94- The degree of authenticity of the Hadith: \"Do not throw the pebbles until sunrise.\"",
+     "level": 2,
+     "number": 94,
+     "book_pages": [
+      231,
+      231
+     ],
+     "path": "008-book-of-hajj/007-94-the-degree-of-authenticity-of-the-hadith-do-not-throw-the.mdx"
+    },
+    {
+     "title": "95- When may a pilgrim end the state of Ihram on the Day of \\`Eid",
+     "level": 2,
+     "number": 95,
+     "book_pages": [
+      231,
+      234
+     ],
+     "path": "008-book-of-hajj/008-95-when-may-a-pilgrim-end-the-state-of-ihram-on-the-day-of-e.mdx"
+    },
+    {
+     "title": "96- Ruling on one who does not perform Tawaf till the evening of the Day of Sacrifice (10th of Dhul-Hijjah)",
+     "level": 2,
+     "number": 96,
+     "book_pages": [
+      234,
+      236
+     ],
+     "path": "008-book-of-hajj/009-96-ruling-on-one-who-does-not-perform-tawaf-till-the-evening.mdx"
+    },
+    {
+     "title": "97- A Case on spending the Day of Nahr without offering Tawaf",
+     "level": 2,
+     "number": 97,
+     "book_pages": [
+      236,
+      237
+     ],
+     "path": "008-book-of-hajj/010-97-a-case-on-spending-the-day-of-nahr-without-offering-tawaf.mdx"
+    },
+    {
+     "title": "98- Authenticity of the Hadith which states: \"When you throw the pebbles and shave your head, it is permissible for you to wear perfume\"",
+     "level": 2,
+     "number": 98,
+     "book_pages": [
+      237,
+      239
+     ],
+     "path": "008-book-of-hajj/011-98-authenticity-of-the-hadith-which-states-when-you-throw-th.mdx"
+    },
+    {
+     "title": "99- What is the degree of authenticity of the Hadith: \"Whoever does not perform Tawaf before the evening of the \\`Eid day, should enter the state of Ihram from anew\"?",
+     "level": 2,
+     "number": 99,
+     "book_pages": [
+      239,
+      240
+     ],
+     "path": "008-book-of-hajj/012-99-what-is-the-degree-of-authenticity-of-the-hadith-whoever.mdx"
+    }
+   ]
+  }
+ ]
+}

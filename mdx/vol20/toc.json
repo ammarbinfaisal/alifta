@@ -1,7 +1,7 @@
 {
  "volume": 20,
  "source_pdf": "en_20_Majmoo_alFatawa_IbnBaz.pdf",
- "pages_converted": 131,
+ "pages_converted": 294,
  "sections": [
   {
    "title": "Volume 20: continued from the previous volume",
@@ -190,19 +190,29 @@
    "number": null,
    "book_pages": [
     26,
-    27
+    26
    ],
    "path": "003-chapter-on-gifts-and-grants/index.mdx",
    "children": [
+    {
+     "title": "Urging Muslims to donate some of their property to help the needy Muslims",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      26,
+      26
+     ],
+     "path": "003-chapter-on-gifts-and-grants/001-urging-muslims-to-donate-some-of-their-property-to-help-the.mdx"
+    },
     {
      "title": "Urging Muslims to donate some of their property to help needy Muslims",
      "level": 2,
      "number": null,
      "book_pages": [
-      28,
+      26,
       37
      ],
-     "path": "003-chapter-on-gifts-and-grants/001-urging-muslims-to-donate-some-of-their-property-to-help-need.mdx"
+     "path": "003-chapter-on-gifts-and-grants/002-urging-muslims-to-donate-some-of-their-property-to-help-need.mdx"
     },
     {
      "title": "A call to support the High Commission for Aid to Bosnia and Herzegovina",
@@ -212,7 +222,7 @@
       38,
       41
      ],
-     "path": "003-chapter-on-gifts-and-grants/002-a-call-to-support-the-high-commission-for-aid-to-bosnia-and.mdx"
+     "path": "003-chapter-on-gifts-and-grants/003-a-call-to-support-the-high-commission-for-aid-to-bosnia-and.mdx"
     },
     {
      "title": "The ruling on a sister's gift to her brother",
@@ -222,7 +232,7 @@
       42,
       42
      ],
-     "path": "003-chapter-on-gifts-and-grants/003-the-ruling-on-a-sisters-gift-to-her-brother.mdx"
+     "path": "003-chapter-on-gifts-and-grants/004-the-ruling-on-a-sisters-gift-to-her-brother.mdx"
     },
     {
      "title": "Sharing money among spouses to meet the family's needs",
@@ -232,7 +242,7 @@
       42,
       43
      ],
-     "path": "003-chapter-on-gifts-and-grants/004-sharing-money-among-spouses-to-meet-the-familys-needs.mdx"
+     "path": "003-chapter-on-gifts-and-grants/005-sharing-money-among-spouses-to-meet-the-familys-needs.mdx"
     },
     {
      "title": "Taking the wife's salary with her consent",
@@ -242,7 +252,7 @@
       43,
       44
      ],
-     "path": "003-chapter-on-gifts-and-grants/005-taking-the-wifes-salary-with-her-consent.mdx"
+     "path": "003-chapter-on-gifts-and-grants/006-taking-the-wifes-salary-with-her-consent.mdx"
     },
     {
      "title": "21- Permissibility of giving a gift to help one's son get married",
@@ -252,7 +262,7 @@
       44,
       45
      ],
-     "path": "003-chapter-on-gifts-and-grants/006-21-permissibility-of-giving-a-gift-to-help-ones-son-get-marr.mdx"
+     "path": "003-chapter-on-gifts-and-grants/007-21-permissibility-of-giving-a-gift-to-help-ones-son-get-marr.mdx"
     },
     {
      "title": "22- Parents are to give their sons double the portion of the gifts that they give their daughters",
@@ -262,7 +272,7 @@
       46,
       49
      ],
-     "path": "003-chapter-on-gifts-and-grants/007-22-parents-are-to-give-their-sons-double-the-portion-of-the.mdx"
+     "path": "003-chapter-on-gifts-and-grants/008-22-parents-are-to-give-their-sons-double-the-portion-of-the.mdx"
     },
     {
      "title": "Obligation of being just with one's children",
@@ -272,7 +282,7 @@
       49,
       50
      ],
-     "path": "003-chapter-on-gifts-and-grants/008-obligation-of-being-just-with-ones-children.mdx"
+     "path": "003-chapter-on-gifts-and-grants/009-obligation-of-being-just-with-ones-children.mdx"
     },
     {
      "title": "Being just to one's children is obligatory",
@@ -282,7 +292,7 @@
       50,
       53
      ],
-     "path": "003-chapter-on-gifts-and-grants/009-being-just-to-ones-children-is-obligatory.mdx"
+     "path": "003-chapter-on-gifts-and-grants/010-being-just-to-ones-children-is-obligatory.mdx"
     },
     {
      "title": "The juristic ruling on giving the house furniture to one's sons and depriving the daughters",
@@ -292,7 +302,7 @@
       54,
       54
      ],
-     "path": "003-chapter-on-gifts-and-grants/010-the-juristic-ruling-on-giving-the-house-furniture-to-ones-so.mdx"
+     "path": "003-chapter-on-gifts-and-grants/011-the-juristic-ruling-on-giving-the-house-furniture-to-ones-so.mdx"
     },
     {
      "title": "29 - The juristic ruling on giving the only son a gift and depriving his sisters",
@@ -302,7 +312,7 @@
       55,
       58
      ],
-     "path": "003-chapter-on-gifts-and-grants/011-29-the-juristic-ruling-on-giving-the-only-son-a-gift-and-dep.mdx"
+     "path": "003-chapter-on-gifts-and-grants/012-29-the-juristic-ruling-on-giving-the-only-son-a-gift-and-dep.mdx"
     },
     {
      "title": "The Ruling On Distributing the property among sons and excluding daughters",
@@ -312,7 +322,7 @@
       58,
       59
      ],
-     "path": "003-chapter-on-gifts-and-grants/012-the-ruling-on-distributing-the-property-among-sons-and-exclu.mdx"
+     "path": "003-chapter-on-gifts-and-grants/013-the-ruling-on-distributing-the-property-among-sons-and-exclu.mdx"
     },
     {
      "title": "There is no blame in interceding for a son",
@@ -322,7 +332,7 @@
       60,
       61
      ],
-     "path": "003-chapter-on-gifts-and-grants/013-there-is-no-blame-in-interceding-for-a-son.mdx"
+     "path": "003-chapter-on-gifts-and-grants/014-there-is-no-blame-in-interceding-for-a-son.mdx"
     },
     {
      "title": "The permissibility of accepting gifts for those who do good deeds",
@@ -332,7 +342,7 @@
       62,
       62
      ],
-     "path": "003-chapter-on-gifts-and-grants/014-the-permissibility-of-accepting-gifts-for-those-who-do-good.mdx"
+     "path": "003-chapter-on-gifts-and-grants/015-the-permissibility-of-accepting-gifts-for-those-who-do-good.mdx"
     },
     {
      "title": "Accepting Gifts",
@@ -342,7 +352,7 @@
       62,
       63
      ],
-     "path": "003-chapter-on-gifts-and-grants/015-accepting-gifts.mdx"
+     "path": "003-chapter-on-gifts-and-grants/016-accepting-gifts.mdx"
     },
     {
      "title": "Teachers' rejecting gifts",
@@ -352,7 +362,7 @@
       63,
       64
      ],
-     "path": "003-chapter-on-gifts-and-grants/016-teachers-rejecting-gifts.mdx"
+     "path": "003-chapter-on-gifts-and-grants/017-teachers-rejecting-gifts.mdx"
     },
     {
      "title": "Permissibility of accepting gifts after completing a job",
@@ -362,7 +372,7 @@
       64,
       64
      ],
-     "path": "003-chapter-on-gifts-and-grants/017-permissibility-of-accepting-gifts-after-completing-a-job.mdx"
+     "path": "003-chapter-on-gifts-and-grants/018-permissibility-of-accepting-gifts-after-completing-a-job.mdx"
     },
     {
      "title": "The prohibition of accepting bribes in the guise of gifts",
@@ -372,7 +382,7 @@
       65,
       66
      ],
-     "path": "003-chapter-on-gifts-and-grants/018-the-prohibition-of-accepting-bribes-in-the-guise-of-gifts.mdx"
+     "path": "003-chapter-on-gifts-and-grants/019-the-prohibition-of-accepting-bribes-in-the-guise-of-gifts.mdx"
     },
     {
      "title": "The Prohibition of taking back or purchasing a gift",
@@ -382,7 +392,7 @@
       66,
       67
      ],
-     "path": "003-chapter-on-gifts-and-grants/019-the-prohibition-of-taking-back-or-purchasing-a-gift.mdx"
+     "path": "003-chapter-on-gifts-and-grants/020-the-prohibition-of-taking-back-or-purchasing-a-gift.mdx"
     },
     {
      "title": "The prohibition of taking a gift back except for what a father gives to his child",
@@ -392,7 +402,7 @@
       67,
       68
      ],
-     "path": "003-chapter-on-gifts-and-grants/020-the-prohibition-of-taking-a-gift-back-except-for-what-a-fath.mdx"
+     "path": "003-chapter-on-gifts-and-grants/021-the-prohibition-of-taking-a-gift-back-except-for-what-a-fath.mdx"
     },
     {
      "title": "Ruling on a father taking back a gift from his son",
@@ -402,7 +412,7 @@
       68,
       69
      ],
-     "path": "003-chapter-on-gifts-and-grants/021-ruling-on-a-father-taking-back-a-gift-from-his-son.mdx"
+     "path": "003-chapter-on-gifts-and-grants/022-ruling-on-a-father-taking-back-a-gift-from-his-son.mdx"
     },
     {
      "title": "Prohibition of asking one's parents to carry out their promise of giving him a gift",
@@ -412,7 +422,7 @@
       69,
       70
      ],
-     "path": "003-chapter-on-gifts-and-grants/022-prohibition-of-asking-ones-parents-to-carry-out-their-promis.mdx"
+     "path": "003-chapter-on-gifts-and-grants/023-prohibition-of-asking-ones-parents-to-carry-out-their-promis.mdx"
     },
     {
      "title": "Guardians may only take what is equal to living expenses from the Sadaqah given to an orphan",
@@ -422,7 +432,7 @@
       70,
       71
      ],
-     "path": "003-chapter-on-gifts-and-grants/023-guardians-may-only-take-what-is-equal-to-living-expenses-fro.mdx"
+     "path": "003-chapter-on-gifts-and-grants/024-guardians-may-only-take-what-is-equal-to-living-expenses-fro.mdx"
     },
     {
      "title": "Ruling on blood donation",
@@ -432,7 +442,7 @@
       71,
       71
      ],
-     "path": "003-chapter-on-gifts-and-grants/024-ruling-on-blood-donation.mdx"
+     "path": "003-chapter-on-gifts-and-grants/025-ruling-on-blood-donation.mdx"
     }
    ]
   },
@@ -839,18 +849,18 @@
         138
        ],
        "path": "005-chapter-on-inheritance/018-81-a-chapter-on-grandfathers-and-brothers/001-chapter-on-al-akdariyyah-case.mdx"
-      },
-      {
-       "title": "Chapter on calculating the prescribed shares of inheritance",
-       "level": 3,
-       "number": null,
-       "book_pages": [
-        139,
-        148
-       ],
-       "path": "005-chapter-on-inheritance/018-81-a-chapter-on-grandfathers-and-brothers/002-chapter-on-calculating-the-prescribed-shares-of-inheritance.mdx"
       }
      ]
+    },
+    {
+     "title": "Chapter on calculating the prescribed shares of inheritance",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      139,
+      148
+     ],
+     "path": "005-chapter-on-inheritance/019-chapter-on-calculating-the-prescribed-shares-of-inheritance.mdx"
     },
     {
      "title": "84- Chapter on Munasakhah",
@@ -860,7 +870,7 @@
       149,
       153
      ],
-     "path": "005-chapter-on-inheritance/019-84-chapter-on-munasakhah.mdx"
+     "path": "005-chapter-on-inheritance/020-84-chapter-on-munasakhah.mdx"
     },
     {
      "title": "Chapter on distributing estates among heirs",
@@ -870,7 +880,7 @@
       153,
       160
      ],
-     "path": "005-chapter-on-inheritance/020-chapter-on-distributing-estates-among-heirs.mdx"
+     "path": "005-chapter-on-inheritance/021-chapter-on-distributing-estates-among-heirs.mdx"
     },
     {
      "title": "86- Chapter on the inheritance share of \"Khuntha Mushkal\", fetus and missing person",
@@ -880,19 +890,17 @@
       160,
       166
      ],
-     "path": "005-chapter-on-inheritance/021-86-chapter-on-the-inheritance-share-of-khuntha-mushkal-fetus/index.mdx",
-     "children": [
-      {
-       "title": "Chapter on the Ruling of pregnancy",
-       "level": 3,
-       "number": null,
-       "book_pages": [
-        167,
-        170
-       ],
-       "path": "005-chapter-on-inheritance/021-86-chapter-on-the-inheritance-share-of-khuntha-mushkal-fetus/001-chapter-on-the-ruling-of-pregnancy.mdx"
-      }
-     ]
+     "path": "005-chapter-on-inheritance/022-86-chapter-on-the-inheritance-share-of-khuntha-mushkal-fetus.mdx"
+    },
+    {
+     "title": "Chapter on the Ruling of pregnancy",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      167,
+      170
+     ],
+     "path": "005-chapter-on-inheritance/023-chapter-on-the-ruling-of-pregnancy.mdx"
     },
     {
      "title": "88- Chapter on the rulings of a missing person",
@@ -902,7 +910,7 @@
       171,
       173
      ],
-     "path": "005-chapter-on-inheritance/022-88-chapter-on-the-rulings-of-a-missing-person.mdx"
+     "path": "005-chapter-on-inheritance/024-88-chapter-on-the-rulings-of-a-missing-person.mdx"
     },
     {
      "title": "89- Chapter on the inheritance of the drowned and their likes",
@@ -912,7 +920,7 @@
       173,
       177
      ],
-     "path": "005-chapter-on-inheritance/023-89-chapter-on-the-inheritance-of-the-drowned-and-their-likes.mdx"
+     "path": "005-chapter-on-inheritance/025-89-chapter-on-the-inheritance-of-the-drowned-and-their-likes.mdx"
     },
     {
      "title": "91- Book of cognates' portion of inheritance",
@@ -922,7 +930,7 @@
       183,
       191
      ],
-     "path": "005-chapter-on-inheritance/024-91-book-of-cognates-portion-of-inheritance.mdx"
+     "path": "005-chapter-on-inheritance/026-91-book-of-cognates-portion-of-inheritance.mdx"
     }
    ]
   },
@@ -955,6 +963,930 @@
       196
      ],
      "path": "006-chapter-on-the-exclusion-from-inheritance/002-the-sister-excludes-the-sons-of-a-brother-from-inheritance.mdx"
+    },
+    {
+     "title": "The full or paternal Sister excludes the sons of brothers from Inheritance",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      197,
+      198
+     ],
+     "path": "006-chapter-on-the-exclusion-from-inheritance/003-the-full-or-paternal-sister-excludes-the-sons-of-brothers-fr.mdx"
+    },
+    {
+     "title": "Full brothers deprive paternal brothers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      199,
+      200
+     ],
+     "path": "006-chapter-on-the-exclusion-from-inheritance/004-full-brothers-deprive-paternal-brothers.mdx"
+    },
+    {
+     "title": "A full Brother deprives paternal brothers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      201,
+      201
+     ],
+     "path": "006-chapter-on-the-exclusion-from-inheritance/005-a-full-brother-deprives-paternal-brothers.mdx"
+    },
+    {
+     "title": "The Grandchildren of one's son deprive one's brothers and sisters",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      202,
+      202
+     ],
+     "path": "006-chapter-on-the-exclusion-from-inheritance/006-the-grandchildren-of-ones-son-deprive-ones-brothers-and-sist.mdx"
+    },
+    {
+     "title": "Maternal brothers and sisters inherit in the presence of the mother and the full brothers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      203,
+      203
+     ],
+     "path": "006-chapter-on-the-exclusion-from-inheritance/007-maternal-brothers-and-sisters-inherit-in-the-presence-of-the.mdx"
+    },
+    {
+     "title": "One's Grandchildren from their sons cannot inherit in the presence of their uncles",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      204,
+      204
+     ],
+     "path": "006-chapter-on-the-exclusion-from-inheritance/008-ones-grandchildren-from-their-sons-cannot-inherit-in-the-pre.mdx"
+    },
+    {
+     "title": "The sons of the full paternal uncle deprive the sons of the paternal uncle on the father's side",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      205,
+      206
+     ],
+     "path": "006-chapter-on-the-exclusion-from-inheritance/009-the-sons-of-the-full-paternal-uncle-deprive-the-sons-of-the.mdx"
+    },
+    {
+     "title": "The daughters of a full brother do not inherit their deceased uncle with the presence of males",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      206,
+      206
+     ],
+     "path": "006-chapter-on-the-exclusion-from-inheritance/010-the-daughters-of-a-full-brother-do-not-inherit-their-decease.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Agnates",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    207,
+    207
+   ],
+   "path": "007-chapter-on-agnates/index.mdx",
+   "children": [
+    {
+     "title": "If the prescribed shares have consumed the whole estate, then the agnate relatives have no share",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      207,
+      207
+     ],
+     "path": "007-chapter-on-agnates/001-if-the-prescribed-shares-have-consumed-the-whole-estate-then.mdx"
+    },
+    {
+     "title": "Sisters (of the deceased) are deemed to be gnates with the Presence of daughters",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      208,
+      209
+     ],
+     "path": "007-chapter-on-agnates/002-sisters-of-the-deceased-are-deemed-to-be-gnates-with-the-pre.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Distributing the Estates",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    210,
+    210
+   ],
+   "path": "008-chapter-on-distributing-the-estates/index.mdx",
+   "children": [
+    {
+     "title": "The rights that should be taken from the estate and the cost of the preparation of the deceased",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      210,
+      213
+     ],
+     "path": "008-chapter-on-distributing-the-estates/001-the-rights-that-should-be-taken-from-the-estate-and-the-cost.mdx"
+    },
+    {
+     "title": "105. The property of the deceased belongs to their heirs and is not to be spent on charitable projects",
+     "level": 2,
+     "number": 105,
+     "book_pages": [
+      214,
+      215
+     ],
+     "path": "008-chapter-on-distributing-the-estates/002-105-the-property-of-the-deceased-belongs-to-their-heirs-and.mdx"
+    },
+    {
+     "title": "106. It is not permissible to dispose of the money of the deceased without the permission of the heirs",
+     "level": 2,
+     "number": 106,
+     "book_pages": [
+      216,
+      217
+     ],
+     "path": "008-chapter-on-distributing-the-estates/003-106-it-is-not-permissible-to-dispose-of-the-money-of-the-dec.mdx"
+    },
+    {
+     "title": "Turning ill-gotten money back to the heirs of the deceased owner",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      218,
+      218
+     ],
+     "path": "008-chapter-on-distributing-the-estates/004-turning-ill-gotten-money-back-to-the-heirs-of-the-deceased-o.mdx"
+    },
+    {
+     "title": "108. The Diyah (blood money) of a murdered person is integrated into his inheritance",
+     "level": 2,
+     "number": 108,
+     "book_pages": [
+      219,
+      220
+     ],
+     "path": "008-chapter-on-distributing-the-estates/005-108-the-diyah-blood-money-of-a-murdered-person-is-integrated.mdx"
+    },
+    {
+     "title": "110. It is impermissible to deprive women of their inheritance by trickery",
+     "level": 2,
+     "number": 110,
+     "book_pages": [
+      221,
+      223
+     ],
+     "path": "008-chapter-on-distributing-the-estates/006-110-it-is-impermissible-to-deprive-women-of-their-inheritanc.mdx"
+    },
+    {
+     "title": "Distributing Inheritance after Settling Debts",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      224,
+      225
+     ],
+     "path": "008-chapter-on-distributing-the-estates/007-distributing-inheritance-after-settling-debts.mdx"
+    },
+    {
+     "title": "The religious ruling of giving Sadaqah from an inheritance without the inheritors' knowledge",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      225,
+      226
+     ],
+     "path": "008-chapter-on-distributing-the-estates/008-the-religious-ruling-of-giving-sadaqah-from-an-inheritance-w.mdx"
+    },
+    {
+     "title": "Repaying a debt is given priority over distributing inheritance",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      226,
+      227
+     ],
+     "path": "008-chapter-on-distributing-the-estates/009-repaying-a-debt-is-given-priority-over-distributing-inherita.mdx"
+    },
+    {
+     "title": "The soul of the (dead) believer is suspended by his debt",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      227,
+      228
+     ],
+     "path": "008-chapter-on-distributing-the-estates/010-the-soul-of-the-dead-believer-is-suspended-by-his-debt.mdx"
+    },
+    {
+     "title": "A person who dies while in debt does his soul remain hanging?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      228,
+      229
+     ],
+     "path": "008-chapter-on-distributing-the-estates/011-a-person-who-dies-while-in-debt-does-his-soul-remain-hanging.mdx"
+    },
+    {
+     "title": "When does the deceased debtor become absolved of the debt?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      230,
+      230
+     ],
+     "path": "008-chapter-on-distributing-the-estates/012-when-does-the-deceased-debtor-become-absolved-of-the-debt.mdx"
+    },
+    {
+     "title": "It is not a prerequisite to expedite the repayment of Real Estate Bank installments if the heirs or others conform to defraying them",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      231,
+      231
+     ],
+     "path": "008-chapter-on-distributing-the-estates/013-it-is-not-a-prerequisite-to-expedite-the-repayment-of-real-e.mdx"
+    },
+    {
+     "title": "Are the loans taken by the deceased from the Real Estate Bank regarded as debts that should be repaid ?",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      232,
+      232
+     ],
+     "path": "008-chapter-on-distributing-the-estates/014-are-the-loans-taken-by-the-deceased-from-the-real-estate-ban.mdx"
+    },
+    {
+     "title": "The permissibility of demanding due inheritance from a relative",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      232,
+      233
+     ],
+     "path": "008-chapter-on-distributing-the-estates/015-the-permissibility-of-demanding-due-inheritance-from-a-relat.mdx"
+    },
+    {
+     "title": "It is impermissible to exclusively give inheritance to a specific son",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      233,
+      234
+     ],
+     "path": "008-chapter-on-distributing-the-estates/016-it-is-impermissible-to-exclusively-give-inheritance-to-a-spe.mdx"
+    },
+    {
+     "title": "121. No bequest is to be made to an heir",
+     "level": 2,
+     "number": 121,
+     "book_pages": [
+      235,
+      236
+     ],
+     "path": "008-chapter-on-distributing-the-estates/017-121-no-bequest-is-to-be-made-to-an-heir.mdx"
+    },
+    {
+     "title": "122- A Person died Leaving behind his parents, his wife, and four daughters",
+     "level": 2,
+     "number": 122,
+     "book_pages": [
+      237,
+      238
+     ],
+     "path": "008-chapter-on-distributing-the-estates/018-122-a-person-died-leaving-behind-his-parents-his-wife-and-fo.mdx"
+    },
+    {
+     "title": "A Deceased man left behind his wife, two maternal half sisters, a full brother and a full sister",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      239,
+      239
+     ],
+     "path": "008-chapter-on-distributing-the-estates/019-a-deceased-man-left-behind-his-wife-two-maternal-half-sister.mdx"
+    },
+    {
+     "title": "A Deceased person eft a father, a daughter, a full brother, two paternal half brothers, and a full Sister",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      240,
+      240
+     ],
+     "path": "008-chapter-on-distributing-the-estates/020-a-deceased-person-eft-a-father-a-daughter-a-full-brother-two.mdx"
+    },
+    {
+     "title": "A Person died Leaving a wife, two daughters and a maternal half brother",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      241,
+      242
+     ],
+     "path": "008-chapter-on-distributing-the-estates/021-a-person-died-leaving-a-wife-two-daughters-and-a-maternal-ha.mdx"
+    },
+    {
+     "title": "There is no harm on a person who donates his inheritance from his father to his brothers",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      242,
+      243
+     ],
+     "path": "008-chapter-on-distributing-the-estates/022-there-is-no-harm-on-a-person-who-donates-his-inheritance-fro.mdx"
+    },
+    {
+     "title": "The ruling of a woman's spending from the money of her dead husband during her mourning days",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      244,
+      244
+     ],
+     "path": "008-chapter-on-distributing-the-estates/023-the-ruling-of-a-womans-spending-from-the-money-of-her-dead-h.mdx"
+    },
+    {
+     "title": "Impermissibility of bequeathing more than one-third of one's wealth unless heirs consent to it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      245,
+      246
+     ],
+     "path": "008-chapter-on-distributing-the-estates/024-impermissibility-of-bequeathing-more-than-one-third-of-ones.mdx"
+    },
+    {
+     "title": "It is impermissible to assign a certain part of inheritance for a specific heir",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      246,
+      247
+     ],
+     "path": "008-chapter-on-distributing-the-estates/025-it-is-impermissible-to-assign-a-certain-part-of-inheritance.mdx"
+    },
+    {
+     "title": "Making peace among the heirs is permissible",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      247,
+      248
+     ],
+     "path": "008-chapter-on-distributing-the-estates/026-making-peace-among-the-heirs-is-permissible.mdx"
+    },
+    {
+     "title": "131- A deceased man leaving behind a wife, a sister and a paternal uncle's daughter",
+     "level": 2,
+     "number": 131,
+     "book_pages": [
+      249,
+      250
+     ],
+     "path": "008-chapter-on-distributing-the-estates/027-131-a-deceased-man-leaving-behind-a-wife-a-sister-and-a-pate.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Hermaphrodites",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    251,
+    251
+   ],
+   "path": "009-chapter-on-hermaphrodites/index.mdx",
+   "children": [
+    {
+     "title": "Hermaphrodite should be ruled on after reaching puberty",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      251,
+      252
+     ],
+     "path": "009-chapter-on-hermaphrodites/001-hermaphrodite-should-be-ruled-on-after-reaching-puberty.mdx"
+    }
+   ]
+  },
+  {
+   "title": "A Chapter on the People of other Religions",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    253,
+    253
+   ],
+   "path": "010-a-chapter-on-the-people-of-other-religions/index.mdx",
+   "children": [
+    {
+     "title": "Neither a Muslim inherits from a disbeliever, nor a disbeliever from a Muslim",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      253,
+      254
+     ],
+     "path": "010-a-chapter-on-the-people-of-other-religions/001-neither-a-muslim-inherits-from-a-disbeliever-nor-a-disbeliev.mdx"
+    },
+    {
+     "title": "When a disbeliever embraces Islam, his property (upon his death) becomes the right of his Muslim heirs",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      254,
+      255
+     ],
+     "path": "010-a-chapter-on-the-people-of-other-religions/002-when-a-disbeliever-embraces-islam-his-property-upon-his-deat.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the divorcee",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    256,
+    256
+   ],
+   "path": "011-chapter-on-the-divorcee/index.mdx",
+   "children": [
+    {
+     "title": "A revocable divorced woman has the right to inherit her husband if she is in her \\`Iddah period",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      256,
+      256
+     ],
+     "path": "011-chapter-on-the-divorcee/001-a-revocable-divorced-woman-has-the-right-to-inherit-her-husb.mdx"
+    },
+    {
+     "title": "Ruling on the inheritance of a revocably divorced woman who dies during her \\`Iddah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      257,
+      257
+     ],
+     "path": "011-chapter-on-the-divorcee/002-ruling-on-the-inheritance-of-a-revocably-divorced-woman-who.mdx"
+    },
+    {
+     "title": "A woman's husband dies before consummating marriage",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      258,
+      259
+     ],
+     "path": "011-chapter-on-the-divorcee/003-a-womans-husband-dies-before-consummating-marriage.mdx"
+    },
+    {
+     "title": "a wife inherits from her husband even if she remains disobedient to him until his death",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      259,
+      260
+     ],
+     "path": "011-chapter-on-the-divorcee/004-a-wife-inherits-from-her-husband-even-if-she-remains-disobed.mdx"
+    },
+    {
+     "title": "A person who caused the death of their bequeather with the intention of saving them should be referred to the court to judge in the inheritance if the inheritors claim it",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      260,
+      261
+     ],
+     "path": "011-chapter-on-the-divorcee/005-a-person-who-caused-the-death-of-their-bequeather-with-the-i.mdx"
+    },
+    {
+     "title": "A murderer is not entitled to any share of inheritance",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      261,
+      261
+     ],
+     "path": "011-chapter-on-the-divorcee/006-a-murderer-is-not-entitled-to-any-share-of-inheritance.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of emancipation",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    262,
+    262
+   ],
+   "path": "012-book-of-emancipation/index.mdx",
+   "children": [
+    {
+     "title": "141- Emancipation of a female slave does not affect her marriage, and she has the choice if her husband is a slave",
+     "level": 2,
+     "number": 141,
+     "book_pages": [
+      262,
+      264
+     ],
+     "path": "012-book-of-emancipation/001-141-emancipation-of-a-female-slave-does-not-affect-her-marri.mdx"
+    },
+    {
+     "title": "142- Authorization in the emancipation of a bondsman",
+     "level": 2,
+     "number": 142,
+     "book_pages": [
+      265,
+      266
+     ],
+     "path": "012-book-of-emancipation/002-142-authorization-in-the-emancipation-of-a-bondsman.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on Marriage",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    267,
+    267
+   ],
+   "path": "013-book-on-marriage/index.mdx",
+   "children": [
+    {
+     "title": "143- Prohibited forms of marriage",
+     "level": 2,
+     "number": 143,
+     "book_pages": [
+      267,
+      273
+     ],
+     "path": "013-book-on-marriage/001-143-prohibited-forms-of-marriage.mdx"
+    },
+    {
+     "title": "144- Some forms of marriage contradict with Shar\\`y (legal) marriage, including Mut\\`ah marriage (temporary marriage for a stipulated period)",
+     "level": 2,
+     "number": 144,
+     "book_pages": [
+      273,
+      276
+     ],
+     "path": "013-book-on-marriage/002-144-some-forms-of-marriage-contradict-with-shar-y-legal-marr.mdx"
+    },
+    {
+     "title": "145- The second form of marriage prohibited by Allah and committed by some people is Tahlil marriage",
+     "level": 2,
+     "number": 145,
+     "book_pages": [
+      276,
+      278
+     ],
+     "path": "013-book-on-marriage/003-145-the-second-form-of-marriage-prohibited-by-allah-and-comm.mdx"
+    },
+    {
+     "title": "146- The third kind of invalid marriage is called Shighar marriage (exchange of daughters or sisters for marriage with no mandatory gift to a bride from her groom)",
+     "level": 2,
+     "number": 146,
+     "book_pages": [
+      278,
+      290
+     ],
+     "path": "013-book-on-marriage/004-146-the-third-kind-of-invalid-marriage-is-called-shighar-mar.mdx"
+    },
+    {
+     "title": "157- Mut\\`ah marriage",
+     "level": 2,
+     "number": 157,
+     "book_pages": [
+      291,
+      296
+     ],
+     "path": "013-book-on-marriage/005-157-mut-ah-marriage.mdx"
+    },
+    {
+     "title": "158 - Those who permitted Mut\\`ah marriage built their opinion on the following:",
+     "level": 2,
+     "number": 158,
+     "book_pages": [
+      296,
+      300
+     ],
+     "path": "013-book-on-marriage/006-158-those-who-permitted-mut-ah-marriage-built-their-opinion.mdx"
+    },
+    {
+     "title": "159- Thus, we find ourselves committed to resolve all these matters",
+     "level": 2,
+     "number": 159,
+     "book_pages": [
+      300,
+      351
+     ],
+     "path": "013-book-on-marriage/007-159-thus-we-find-ourselves-committed-to-resolve-all-these-ma.mdx"
+    },
+    {
+     "title": "160 - Illustrating what was stated by \\`Umar ibn Al-Khattab (may Allah be pleased with him) which might be misunderstood as he was the first to prohibit Mut\\`ah marriage (temporary marriage for a stipulated period)",
+     "level": 2,
+     "number": 160,
+     "book_pages": [
+      351,
+      358
+     ],
+     "path": "013-book-on-marriage/008-160-illustrating-what-was-stated-by-umar-ibn-al-khattab-may.mdx"
+    },
+    {
+     "title": "161- Ibn \\`Abbas's view when he permitted Mut\\`ah marriage and whether or not he retracted his view",
+     "level": 2,
+     "number": 161,
+     "book_pages": [
+      358,
+      368
+     ],
+     "path": "013-book-on-marriage/009-161-ibn-abbass-view-when-he-permitted-mut-ah-marriage-and-wh.mdx"
+    },
+    {
+     "title": "162- Confining the permission of Mut\\`ah marriage: when it was permitted, and celibacy when traveling",
+     "level": 2,
+     "number": 162,
+     "book_pages": [
+      368,
+      373
+     ],
+     "path": "013-book-on-marriage/010-162-confining-the-permission-of-mut-ah-marriage-when-it-was.mdx"
+    },
+    {
+     "title": "163- Comment on what was related on the authority of Ibn Mas\\`ud regarding the Temporary Marriage",
+     "level": 2,
+     "number": 163,
+     "book_pages": [
+      373,
+      383
+     ],
+     "path": "013-book-on-marriage/011-163-comment-on-what-was-related-on-the-authority-of-ibn-mas.mdx"
+    },
+    {
+     "title": "164- The answer to what was ascribed to \\`Ata', Ibn Juraij, Malik ibn Anas, Al-Shafi\\`y, Ahmad ibn Hanbal and Ibn Jarir concerning their permitting Mut\\`ah marriage (temporary marriage for a stipulated period):",
+     "level": 2,
+     "number": 164,
+     "book_pages": [
+      383,
+      387
+     ],
+     "path": "013-book-on-marriage/012-164-the-answer-to-what-was-ascribed-to-ata-ibn-juraij-malik.mdx"
+    },
+    {
+     "title": "165- Definition of Mut\\`ah marriage",
+     "level": 2,
+     "number": 165,
+     "book_pages": [
+      387,
+      396
+     ],
+     "path": "013-book-on-marriage/013-165-definition-of-mut-ah-marriage.mdx"
+    },
+    {
+     "title": "166- Encouragement to marry",
+     "level": 2,
+     "number": 166,
+     "book_pages": [
+      397,
+      398
+     ],
+     "path": "013-book-on-marriage/014-166-encouragement-to-marry.mdx"
+    },
+    {
+     "title": "Advice to those who wish to marry but cannot afford the expenses",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      399,
+      400
+     ],
+     "path": "013-book-on-marriage/015-advice-to-those-who-wish-to-marry-but-cannot-afford-the-expe.mdx"
+    },
+    {
+     "title": "There is no Superiority of an Arab over a non-Arab except in terms of Taqwa",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      401,
+      403
+     ],
+     "path": "013-book-on-marriage/016-there-is-no-superiority-of-an-arab-over-a-non-arab-except-in.mdx"
+    },
+    {
+     "title": "Choosing a righteous wife",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      404,
+      405
+     ],
+     "path": "013-book-on-marriage/017-choosing-a-righteous-wife.mdx"
+    },
+    {
+     "title": "Giving priority to marriage over Hajj if remaining single will lead to sin",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      405,
+      405
+     ],
+     "path": "013-book-on-marriage/018-giving-priority-to-marriage-over-hajj-if-remaining-single-wi.mdx"
+    },
+    {
+     "title": "It is impermissible for a Muhrim to contract marriage for himself or on behalf of another person",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      406,
+      406
+     ],
+     "path": "013-book-on-marriage/019-it-is-impermissible-for-a-muhrim-to-contract-marriage-for-hi.mdx"
+    },
+    {
+     "title": "It is permissible to refuse marriage when there is a Shar\\`y excuse",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      406,
+      408
+     ],
+     "path": "013-book-on-marriage/020-it-is-permissible-to-refuse-marriage-when-there-is-a-shar-y.mdx"
+    },
+    {
+     "title": "Prohibition of giving women in marriage without their permission",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      409,
+      409
+     ],
+     "path": "013-book-on-marriage/021-prohibition-of-giving-women-in-marriage-without-their-permis.mdx"
+    },
+    {
+     "title": "A matron should not be married till she is asked for approval and a virgin should not be married till she is asked for her permission",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      410,
+      413
+     ],
+     "path": "013-book-on-marriage/022-a-matron-should-not-be-married-till-she-is-asked-for-approva.mdx"
+    },
+    {
+     "title": "It is not permissible to force a girl to marry a man whom she does not want",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      413,
+      415
+     ],
+     "path": "013-book-on-marriage/023-it-is-not-permissible-to-force-a-girl-to-marry-a-man-whom-sh.mdx"
+    },
+    {
+     "title": "Marrying women to whomever they approve of",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      416,
+      419
+     ],
+     "path": "013-book-on-marriage/024-marrying-women-to-whomever-they-approve-of.mdx"
+    },
+    {
+     "title": "Ruling on delaying the marriage of younger daughter",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      420,
+      421
+     ],
+     "path": "013-book-on-marriage/025-ruling-on-delaying-the-marriage-of-younger-daughter.mdx"
+    },
+    {
+     "title": "Merits of hastening to marry",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      421,
+      422
+     ],
+     "path": "013-book-on-marriage/026-merits-of-hastening-to-marry.mdx"
+    },
+    {
+     "title": "182- Marrying religiously committed and well-mannered suitors",
+     "level": 2,
+     "number": 182,
+     "book_pages": [
+      423,
+      424
+     ],
+     "path": "013-book-on-marriage/027-182-marrying-religiously-committed-and-well-mannered-suitors.mdx"
+    },
+    {
+     "title": "It is not permissible for parents to tolerate neglect of religious matters",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      425,
+      427
+     ],
+     "path": "013-book-on-marriage/028-it-is-not-permissible-for-parents-to-tolerate-neglect-of-rel.mdx"
+    },
+    {
+     "title": "Ruling on illegal kinds of marriage",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      428,
+      428
+     ],
+     "path": "013-book-on-marriage/029-ruling-on-illegal-kinds-of-marriage.mdx"
+    },
+    {
+     "title": "Permissibility of wearing a silver ring",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      428,
+      429
+     ],
+     "path": "013-book-on-marriage/030-permissibility-of-wearing-a-silver-ring.mdx"
+    },
+    {
+     "title": "It is permissible to look at one's fiancée without Khulwah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      429,
+      431
+     ],
+     "path": "013-book-on-marriage/031-it-is-permissible-to-look-at-ones-fianc-e-without-khulwah.mdx"
+    },
+    {
+     "title": "Wearing glasses in front of a suitor",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      431,
+      431
+     ],
+     "path": "013-book-on-marriage/032-wearing-glasses-in-front-of-a-suitor.mdx"
+    },
+    {
+     "title": "Al-Misyar marriage and its conditions",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      431,
+      432
+     ],
+     "path": "013-book-on-marriage/033-al-misyar-marriage-and-its-conditions.mdx"
+    },
+    {
+     "title": "Permissibility of contracting marriage for a couple of the same religion",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      432,
+      432
+     ],
+     "path": "013-book-on-marriage/034-permissibility-of-contracting-marriage-for-a-couple-of-the-s.mdx"
+    },
+    {
+     "title": "Ruling on Tahlil marriage",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      432,
+      433
+     ],
+     "path": "013-book-on-marriage/035-ruling-on-tahlil-marriage.mdx"
+    },
+    {
+     "title": "191- Obedience in that which is good",
+     "level": 2,
+     "number": 191,
+     "book_pages": [
+      434,
+      435
+     ],
+     "path": "013-book-on-marriage/036-191-obedience-in-that-which-is-good.mdx"
     }
    ]
   }
