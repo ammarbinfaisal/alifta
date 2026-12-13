@@ -1,7 +1,7 @@
 {
  "volume": 26,
  "source_pdf": "en_26_Majmoo_alFatawa_IbnBaz.pdf",
- "pages_converted": 195,
+ "pages_converted": 275,
  "sections": [
   {
    "title": "Volume 26: continued from the previous volume",
@@ -862,19 +862,17 @@
       196,
       196
      ],
-     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/082-82-a-question-on-du-a-invocation/index.mdx",
-     "children": [
-      {
-       "title": "Du\\`a' upon riding an animal",
-       "level": 3,
-       "number": null,
-       "book_pages": [
-        196,
-        198
-       ],
-       "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/082-82-a-question-on-du-a-invocation/001-du-a-upon-riding-an-animal.mdx"
-      }
-     ]
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/082-82-a-question-on-du-a-invocation.mdx"
+    },
+    {
+     "title": "Du\\`a' upon riding an animal",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      196,
+      198
+     ],
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/083-du-a-upon-riding-an-animal.mdx"
     },
     {
      "title": "84- Du\\`a' (supplication) upon entering an elevator",
@@ -884,7 +882,7 @@
       198,
       198
      ],
-     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/083-84-du-a-supplication-upon-entering-an-elevator.mdx"
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/084-84-du-a-supplication-upon-entering-an-elevator.mdx"
     },
     {
      "title": "58- The ruling on using hands for greetings",
@@ -894,7 +892,7 @@
       199,
       199
      ],
-     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/084-58-the-ruling-on-using-hands-for-greetings.mdx"
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/085-58-the-ruling-on-using-hands-for-greetings.mdx"
     },
     {
      "title": "86- What is to be said upon sneezing",
@@ -904,7 +902,7 @@
       199,
       200
      ],
-     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/085-86-what-is-to-be-said-upon-sneezing.mdx"
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/086-86-what-is-to-be-said-upon-sneezing.mdx"
     },
     {
      "title": "87- Sunnah in placing the hands in Salah and what to say after rising from Ruku\\`",
@@ -914,7 +912,7 @@
       201,
       202
      ],
-     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/086-87-sunnah-in-placing-the-hands-in-salah-and-what-to-say-afte.mdx"
+     "path": "002-book-on-adhkar-invocations-and-remembrances-said-at-certain/087-87-sunnah-in-placing-the-hands-in-salah-and-what-to-say-afte.mdx"
     }
    ]
   },
@@ -969,14 +967,14 @@
      "path": "003-book-of-da-if-hadith/004-90-degree-the-authenticity-of-the-best-food-in-this-worldly.mdx"
     },
     {
-     "title": "91- The report:",
+     "title": "91- The report: <Hadith>Forgive the slips of noble people.</Hadith>",
      "level": 2,
      "number": 91,
      "book_pages": [
       212,
       212
      ],
-     "path": "003-book-of-da-if-hadith/005-91-the-report.mdx"
+     "path": "003-book-of-da-if-hadith/005-91-the-report-hadith-forgive-the-slips-of-noble-people-hadit.mdx"
     },
     {
      "title": "29- Hadith about the virtue of \\`Aly, Salman, Abu Dhar, and Al-Miqdad",
@@ -1233,9 +1231,9 @@
      "path": "003-book-of-da-if-hadith/028-114-hadith-when-the-public-money-is-abused-the-trust-becomes.mdx"
     },
     {
-     "title": "115 Degree of authenticity of: <Hadith>The generous person becomes close to Allah, close to Jannah...</Hadith>",
+     "title": "115- Degree of authenticity of: <Hadith>The generous person becomes close to Allah, close to Jannah...</Hadith>",
      "level": 2,
-     "number": null,
+     "number": 115,
      "book_pages": [
       246,
       246
@@ -1401,6 +1399,588 @@
       278
      ],
      "path": "003-book-of-da-if-hadith/045-131-the-hadith-of-aishah-that-she-led-some-women-in-the-obli.mdx"
+    },
+    {
+     "title": "132- Hadith: <Hadith>The Prophet (peace be upon him) prayed at the graves of Ibrahim and Musa (peace be upon them)</Hadith>",
+     "level": 2,
+     "number": 132,
+     "book_pages": [
+      278,
+      279
+     ],
+     "path": "003-book-of-da-if-hadith/046-132-hadith-hadith-the-prophet-peace-be-upon-him-prayed-at-th.mdx"
+    },
+    {
+     "title": "133- Hadith: <Hadith>Allah was with nothing else but Him</Hadith>",
+     "level": 2,
+     "number": 133,
+     "book_pages": [
+      279,
+      280
+     ],
+     "path": "003-book-of-da-if-hadith/047-133-hadith-hadith-allah-was-with-nothing-else-but-him-hadith.mdx"
+    },
+    {
+     "title": "134- Hadith: <Hadith>Whoever recites</Hadith> <Quran>Say (O Muhammad <Arabic>صلى الله عليه وسلم</Arabic>): \"He is Allâh, (the) One.</Quran> <Hadith>ten times, Allah will build for them a house in Jannah</Hadith>",
+     "level": 2,
+     "number": 134,
+     "book_pages": [
+      281,
+      282
+     ],
+     "path": "003-book-of-da-if-hadith/048-134-hadith-hadith-whoever-recites-hadith-quran-say-o-muhamma.mdx"
+    },
+    {
+     "title": "135- Hadith: <Hadith>Whoever performs Hajj or \\`Umrah is to go to the Ka\\`bah for farewell Tawaf just before leaving 'Makkah'\"</Hadith>",
+     "level": 2,
+     "number": 135,
+     "book_pages": [
+      283,
+      284
+     ],
+     "path": "003-book-of-da-if-hadith/049-135-hadith-hadith-whoever-performs-hajj-or-umrah-is-to-go-to.mdx"
+    },
+    {
+     "title": "136- The Hadith: \"<Quote>Whoever prays forty Salahs in my Masjid consecutively without missing one of them will enter Jannah</Quote>\"",
+     "level": 2,
+     "number": 136,
+     "book_pages": [
+      285,
+      286
+     ],
+     "path": "003-book-of-da-if-hadith/050-136-the-hadith-quote-whoever-prays-forty-salahs-in-my-masjid.mdx"
+    },
+    {
+     "title": "137- Hadith: <Hadith>Whoever performs Tawaf around the Al-Bayt fifty times will be free from sins...</Hadith>",
+     "level": 2,
+     "number": 137,
+     "book_pages": [
+      286,
+      286
+     ],
+     "path": "003-book-of-da-if-hadith/051-137-hadith-hadith-whoever-performs-tawaf-around-the-al-bayt.mdx"
+    },
+    {
+     "title": "138- The Hadith: <Hadith>on the merits of asking for forgiveness before sleeping</Hadith>",
+     "level": 2,
+     "number": 138,
+     "book_pages": [
+      287,
+      287
+     ],
+     "path": "003-book-of-da-if-hadith/052-138-the-hadith-hadith-on-the-merits-of-asking-for-forgivenes.mdx"
+    },
+    {
+     "title": "139- The Hadith: <Hadith>Two Rak\\`ahs with siwak (tooth-cleansing stick) are better than seventy Rak\\`ahs without it</Hadith>",
+     "level": 2,
+     "number": 139,
+     "book_pages": [
+      288,
+      289
+     ],
+     "path": "003-book-of-da-if-hadith/053-139-the-hadith-hadith-two-rak-ahs-with-siwak-tooth-cleansing.mdx"
+    },
+    {
+     "title": "140- The Hadith: <Hadith>Do not pray behind a person who is alseep or talking.</Hadith>",
+     "level": 2,
+     "number": 140,
+     "book_pages": [
+      289,
+      289
+     ],
+     "path": "003-book-of-da-if-hadith/054-140-the-hadith-hadith-do-not-pray-behind-a-person-who-is-als.mdx"
+    },
+    {
+     "title": "141- The Athar of \\`Umar (may Allah be pleased with him) that supplication is not to be responded until pronouncing the prayer on Prophet Muhammad (peace be upon him)",
+     "level": 2,
+     "number": 141,
+     "book_pages": [
+      289,
+      290
+     ],
+     "path": "003-book-of-da-if-hadith/055-141-the-athar-of-umar-may-allah-be-pleased-with-him-that-sup.mdx"
+    },
+    {
+     "title": "142- The Hadith: <Hadith>Whoever stands on the left side of a row during Salah (Prayer) has a double reward</Hadith>",
+     "level": 2,
+     "number": 142,
+     "book_pages": [
+      290,
+      291
+     ],
+     "path": "003-book-of-da-if-hadith/056-142-the-hadith-hadith-whoever-stands-on-the-left-side-of-a-r.mdx"
+    },
+    {
+     "title": "143- The Hadith: <Hadith>The Salah of a person living near a Masjid is invalid unless he offers it in the Masjid</Hadith>",
+     "level": 2,
+     "number": 143,
+     "book_pages": [
+      291,
+      292
+     ],
+     "path": "003-book-of-da-if-hadith/057-143-the-hadith-hadith-the-salah-of-a-person-living-near-a-ma.mdx"
+    },
+    {
+     "title": "144- The Hadith of <Hadith>pressing the penis after urination</Hadith>",
+     "level": 2,
+     "number": 144,
+     "book_pages": [
+      293,
+      293
+     ],
+     "path": "003-book-of-da-if-hadith/058-144-the-hadith-of-hadith-pressing-the-penis-after-urination.mdx"
+    },
+    {
+     "title": "145- The Hadith: <Hadith>Recite Surah Ya-Sin over those who are dying.</Hadith>",
+     "level": 2,
+     "number": 145,
+     "book_pages": [
+      293,
+      294
+     ],
+     "path": "003-book-of-da-if-hadith/059-145-the-hadith-hadith-recite-surah-ya-sin-over-those-who-are.mdx"
+    },
+    {
+     "title": "146- The Hadith: \"There should be no supererogatory Salah after the 'Asr Prayer until the sun sets...\"",
+     "level": 2,
+     "number": 146,
+     "book_pages": [
+      294,
+      295
+     ],
+     "path": "003-book-of-da-if-hadith/060-146-the-hadith-there-should-be-no-supererogatory-salah-after.mdx"
+    },
+    {
+     "title": "147- Discussing the Athar: <Hadith>Whoever offers four Rak'ahs for the sake of Allah and supplicates Allah, his supplication will be answered.</Hadith>",
+     "level": 2,
+     "number": 147,
+     "book_pages": [
+      295,
+      297
+     ],
+     "path": "003-book-of-da-if-hadith/061-147-discussing-the-athar-hadith-whoever-offers-four-rakahs-f.mdx"
+    },
+    {
+     "title": "148- The Hadith: <Hadith>\"Whoever repeats reciting certain Surahs of the Qur'an will not forget the Qur'an\".</Hadith>",
+     "level": 2,
+     "number": 148,
+     "book_pages": [
+      297,
+      298
+     ],
+     "path": "003-book-of-da-if-hadith/062-148-the-hadith-hadith-whoever-repeats-reciting-certain-surah.mdx"
+    },
+    {
+     "title": "149- The Hadith: <Hadith>Seven kinds of people whom Allah will not speak to... including the person who masturbates</Hadith>",
+     "level": 2,
+     "number": 149,
+     "book_pages": [
+      299,
+      300
+     ],
+     "path": "003-book-of-da-if-hadith/063-149-the-hadith-hadith-seven-kinds-of-people-whom-allah-will.mdx"
+    },
+    {
+     "title": "150- The Hadith: <Hadith>Occurrence of juristic difference is an aspect of mercy</Hadith>",
+     "level": 2,
+     "number": 150,
+     "book_pages": [
+      300,
+      300
+     ],
+     "path": "003-book-of-da-if-hadith/064-150-the-hadith-hadith-occurrence-of-juristic-difference-is-a.mdx"
+    },
+    {
+     "title": "151- The Hadith: <Hadith>Applying one of the prescribed penalties on earth is better for people than forty nights of rain</Hadith>",
+     "level": 2,
+     "number": 151,
+     "book_pages": [
+      300,
+      303
+     ],
+     "path": "003-book-of-da-if-hadith/065-151-the-hadith-hadith-applying-one-of-the-prescribed-penalti.mdx"
+    },
+    {
+     "title": "Hadith: <Hadith>\"Whoever washes a dead body should perform Ghusl and whoever carries the coffin should perform Wudu'.\"</Hadith>",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      303,
+      303
+     ],
+     "path": "003-book-of-da-if-hadith/066-hadith-hadith-whoever-washes-a-dead-body-should-perform-ghus.mdx"
+    },
+    {
+     "title": "153- Citing the Da\\`if Hadith in sermons and admonitions",
+     "level": 2,
+     "number": 153,
+     "book_pages": [
+      304,
+      305
+     ],
+     "path": "003-book-of-da-if-hadith/067-153-citing-the-da-if-hadith-in-sermons-and-admonitions.mdx"
+    },
+    {
+     "title": "154-The knowledge seeker's conduct with scholars",
+     "level": 2,
+     "number": 154,
+     "book_pages": [
+      305,
+      308
+     ],
+     "path": "003-book-of-da-if-hadith/068-154-the-knowledge-seekers-conduct-with-scholars.mdx"
+    },
+    {
+     "title": "155- Kinds of Da\\`if Hadith",
+     "level": 2,
+     "number": 155,
+     "book_pages": [
+      308,
+      309
+     ],
+     "path": "003-book-of-da-if-hadith/069-155-kinds-of-da-if-hadith.mdx"
+    },
+    {
+     "title": "156- Hadith: <Hadith>Whoever sits after the Fajr Prayer remembering Allah until the sun rises...</Hadith>",
+     "level": 2,
+     "number": 156,
+     "book_pages": [
+      310,
+      310
+     ],
+     "path": "003-book-of-da-if-hadith/070-156-hadith-hadith-whoever-sits-after-the-fajr-prayer-remembe.mdx"
+    },
+    {
+     "title": "157- The Hadith: <Hadith>Whoever visits my grave in Madinah and is hopeful of Allah's reward will deserve my intercession...</Hadith>",
+     "level": 2,
+     "number": 157,
+     "book_pages": [
+      310,
+      312
+     ],
+     "path": "003-book-of-da-if-hadith/071-157-the-hadith-hadith-whoever-visits-my-grave-in-madinah-and.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on Mawdu\\` Hadiths",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    313,
+    313
+   ],
+   "path": "004-book-on-mawdu-hadiths/index.mdx",
+   "children": [
+    {
+     "title": "158- Warning against telling lies about Allah's Messenger (peace be upon him) and against some Mawdu\\` Hadiths",
+     "level": 2,
+     "number": 158,
+     "book_pages": [
+      313,
+      321
+     ],
+     "path": "004-book-on-mawdu-hadiths/001-158-warning-against-telling-lies-about-allahs-messenger-peac.mdx"
+    },
+    {
+     "title": "Discussion on the Hadith of <Person>Khalid ibn Al-Walid</Person> in which he asked the Prophet (peace be upon him) about more than twenty questions",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      321,
+      326
+     ],
+     "path": "004-book-on-mawdu-hadiths/002-discussion-on-the-hadith-of-person-khalid-ibn-al-walid-perso.mdx"
+    },
+    {
+     "title": "160- Examine the authenticity of the Hadith: <Hadith>“If it were not for Muhammad, I would not have created you.”</Hadith>",
+     "level": 2,
+     "number": 160,
+     "book_pages": [
+      327,
+      328
+     ],
+     "path": "004-book-on-mawdu-hadiths/003-160-examine-the-authenticity-of-the-hadith-hadith-if-it-were.mdx"
+    },
+    {
+     "title": "161- A flier with fabricated Hadiths",
+     "level": 2,
+     "number": 161,
+     "book_pages": [
+      328,
+      330
+     ],
+     "path": "004-book-on-mawdu-hadiths/004-161-a-flier-with-fabricated-hadiths.mdx"
+    },
+    {
+     "title": "162- Hadith on trimming the beard",
+     "level": 2,
+     "number": 162,
+     "book_pages": [
+      331,
+      333
+     ],
+     "path": "004-book-on-mawdu-hadiths/005-162-hadith-on-trimming-the-beard.mdx"
+    },
+    {
+     "title": "163- Rejecting fabricated Hadith",
+     "level": 2,
+     "number": 163,
+     "book_pages": [
+      334,
+      338
+     ],
+     "path": "004-book-on-mawdu-hadiths/006-163-rejecting-fabricated-hadith.mdx"
+    },
+    {
+     "title": "164- Discussion on the Hadith about a cry that takes place in Ramadan",
+     "level": 2,
+     "number": 164,
+     "book_pages": [
+      339,
+      341
+     ],
+     "path": "004-book-on-mawdu-hadiths/007-164-discussion-on-the-hadith-about-a-cry-that-takes-place-in.mdx"
+    },
+    {
+     "title": "The degree of authenticity of the Hadith: <Hadith>Satan dallies with the dead</Hadith>",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      341,
+      341
+     ],
+     "path": "004-book-on-mawdu-hadiths/008-the-degree-of-authenticity-of-the-hadith-hadith-satan-dallie.mdx"
+    },
+    {
+     "title": "166- The degree of authenticity of the Hadith: <Quote>\"Whoever conveys Allah's Blessings upon me two hundred times on Friday, Allah will forgive their sins for two hundred years\"</Quote>",
+     "level": 2,
+     "number": 166,
+     "book_pages": [
+      342,
+      343
+     ],
+     "path": "004-book-on-mawdu-hadiths/009-166-the-degree-of-authenticity-of-the-hadith-quote-whoever-c.mdx"
+    },
+    {
+     "title": "167- Verifying the authenticity of Hadith: <Quote>\"Whoever invokes Allah's blessings on me a thousand times in one day will not die until they receive glad tidings of being admitted to Jannah.\"</Quote>",
+     "level": 2,
+     "number": 167,
+     "book_pages": [
+      343,
+      344
+     ],
+     "path": "004-book-on-mawdu-hadiths/010-167-verifying-the-authenticity-of-hadith-quote-whoever-invok.mdx"
+    },
+    {
+     "title": "168- Verifying the authenticity of the Hadith: <Quote>\"If you are confused regarding certain matters, seek the help of the dwellers of the graves\"</Quote>",
+     "level": 2,
+     "number": 168,
+     "book_pages": [
+      344,
+      347
+     ],
+     "path": "004-book-on-mawdu-hadiths/011-168-verifying-the-authenticity-of-the-hadith-quote-if-you-ar.mdx"
+    },
+    {
+     "title": "169- Verifying the authenticity of the Hadith: <Quote>\"Do not beat whoever is named Muhammad...\"</Quote>",
+     "level": 2,
+     "number": 169,
+     "book_pages": [
+      347,
+      349
+     ],
+     "path": "004-book-on-mawdu-hadiths/012-169-verifying-the-authenticity-of-the-hadith-quote-do-not-be.mdx"
+    },
+    {
+     "title": "170- Verifying the authenticity of the Hadith: <Quote>\"Learn sorcery but do not practice it\"</Quote>",
+     "level": 2,
+     "number": 170,
+     "book_pages": [
+      349,
+      351
+     ],
+     "path": "004-book-on-mawdu-hadiths/013-170-verifying-the-authenticity-of-the-hadith-quote-learn-sor.mdx"
+    },
+    {
+     "title": "171- Ruling on all recommendations allegedly given by the Messenger (peace be upon him)",
+     "level": 2,
+     "number": 171,
+     "book_pages": [
+      351,
+      353
+     ],
+     "path": "004-book-on-mawdu-hadiths/014-171-ruling-on-all-recommendations-allegedly-given-by-the-mes.mdx"
+    },
+    {
+     "title": "172- How authentic is the Hadith: \"Twelfth Rak\\`ahs should be offered daily\"",
+     "level": 2,
+     "number": 172,
+     "book_pages": [
+      353,
+      356
+     ],
+     "path": "004-book-on-mawdu-hadiths/015-172-how-authentic-is-the-hadith-twelfth-rak-ahs-should-be-of.mdx"
+    },
+    {
+     "title": "173- What about the degree of authenticity of the Hadith: (Those who neglect prayers will be punished with fifteen forms of punishments...)?",
+     "level": 2,
+     "number": 173,
+     "book_pages": [
+      357,
+      359
+     ],
+     "path": "004-book-on-mawdu-hadiths/016-173-what-about-the-degree-of-authenticity-of-the-hadith-thos.mdx"
+    },
+    {
+     "title": "174-Warning against the invalidity of two fliers circulated among people including a Hadith Marfu\\` regarding those who neglect Salah",
+     "level": 2,
+     "number": 174,
+     "book_pages": [
+      360,
+      364
+     ],
+     "path": "004-book-on-mawdu-hadiths/017-174-warning-against-the-invalidity-of-two-fliers-circulated.mdx"
+    },
+    {
+     "title": "175- What about the degree of authenticity of the Hadith: \"Look for seventy excuses for your brother.\"",
+     "level": 2,
+     "number": 175,
+     "book_pages": [
+      365,
+      365
+     ],
+     "path": "004-book-on-mawdu-hadiths/018-175-what-about-the-degree-of-authenticity-of-the-hadith-look.mdx"
+    },
+    {
+     "title": "176- Refuting claims raised against Amir Al-Mu’minin \\`Umar ibn Al-Khattab (may Allah be pleased with him)",
+     "level": 2,
+     "number": 176,
+     "book_pages": [
+      366,
+      368
+     ],
+     "path": "004-book-on-mawdu-hadiths/019-176-refuting-claims-raised-against-amir-al-muminin-umar-ibn.mdx"
+    },
+    {
+     "title": "177- What is the degree of authenticity of this Hadith:",
+     "level": 2,
+     "number": 177,
+     "book_pages": [
+      369,
+      369
+     ],
+     "path": "004-book-on-mawdu-hadiths/020-177-what-is-the-degree-of-authenticity-of-this-hadith.mdx"
+    },
+    {
+     "title": "178- What is the degree of authenticity of the following Hadith: \"Whoever visits my household after my death will have the reward of doing Hajj seventy times to his credit...\"",
+     "level": 2,
+     "number": 178,
+     "book_pages": [
+      369,
+      372
+     ],
+     "path": "004-book-on-mawdu-hadiths/021-178-what-is-the-degree-of-authenticity-of-the-following-hadi.mdx"
+    },
+    {
+     "title": "179- How sound is the following Hadith: \" Whoever performs Hajj to the House but does not visit me has shunned me. \"",
+     "level": 2,
+     "number": 179,
+     "book_pages": [
+      372,
+      374
+     ],
+     "path": "004-book-on-mawdu-hadiths/022-179-how-sound-is-the-following-hadith-whoever-performs-hajj.mdx"
+    },
+    {
+     "title": "180- What about the degree of authenticity of the Hadith: \"Singing is the traveler's supply\"",
+     "level": 2,
+     "number": 180,
+     "book_pages": [
+      375,
+      376
+     ],
+     "path": "004-book-on-mawdu-hadiths/023-180-what-about-the-degree-of-authenticity-of-the-hadith-sing.mdx"
+    },
+    {
+     "title": "181- Ruling on Salat-ul-Tasabih",
+     "level": 2,
+     "number": 181,
+     "book_pages": [
+      376,
+      377
+     ],
+     "path": "004-book-on-mawdu-hadiths/024-181-ruling-on-salat-ul-tasabih.mdx"
+    },
+    {
+     "title": "182- What is the degree of authenticity of the following Hadith: \"Whoever disobeys Me knowingly, I will let those who do not know Me persecute them\"",
+     "level": 2,
+     "number": 182,
+     "book_pages": [
+      377,
+      378
+     ],
+     "path": "004-book-on-mawdu-hadiths/025-182-what-is-the-degree-of-authenticity-of-the-following-hadi.mdx"
+    },
+    {
+     "title": "183- What is the degree of authenticity of the following Hadith: \"If a Muslim raises his building more than seven arms height, a caller will call upon them (saying): \"O transgressor, where to?\"",
+     "level": 2,
+     "number": 183,
+     "book_pages": [
+      378,
+      379
+     ],
+     "path": "004-book-on-mawdu-hadiths/026-183-what-is-the-degree-of-authenticity-of-the-following-hadi.mdx"
+    },
+    {
+     "title": "184- The Hadith: \"Usury does not take place between a Muslim and Al-Harby (non-Muslim fighter)\"",
+     "level": 2,
+     "number": 184,
+     "book_pages": [
+      379,
+      379
+     ],
+     "path": "004-book-on-mawdu-hadiths/027-184-the-hadith-usury-does-not-take-place-between-a-muslim-an.mdx"
+    },
+    {
+     "title": "The Hadith: I am the most eloquent person to speak Arabic albeit from Quraysh",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      380,
+      380
+     ],
+     "path": "004-book-on-mawdu-hadiths/028-the-hadith-i-am-the-most-eloquent-person-to-speak-arabic-alb.mdx"
+    },
+    {
+     "title": "186- The Hadith: \"One scholar is more difficult for Satan to allure than a thousand worshippers.\"",
+     "level": 2,
+     "number": 186,
+     "book_pages": [
+      380,
+      380
+     ],
+     "path": "004-book-on-mawdu-hadiths/029-186-the-hadith-one-scholar-is-more-difficult-for-satan-to-al.mdx"
+    },
+    {
+     "title": "187- The Hadith: \"We have come back from the lesser Jihad to the greater one.\"",
+     "level": 2,
+     "number": 187,
+     "book_pages": [
+      381,
+      381
+     ],
+     "path": "004-book-on-mawdu-hadiths/030-187-the-hadith-we-have-come-back-from-the-lesser-jihad-to-th.mdx"
+    },
+    {
+     "title": "188- The Hadith: \"May Allah curse the looker and the person looked at\"",
+     "level": 2,
+     "number": 188,
+     "book_pages": [
+      382,
+      382
+     ],
+     "path": "004-book-on-mawdu-hadiths/031-188-the-hadith-may-allah-curse-the-looker-and-the-person-loo.mdx"
     }
    ]
   }

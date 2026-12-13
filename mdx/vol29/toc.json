@@ -1,7 +1,7 @@
 {
  "volume": 29,
  "source_pdf": "en_29_Majmoo_alFatawa_IbnBaz.pdf",
- "pages_converted": 77,
+ "pages_converted": 284,
  "sections": [
   {
    "title": "Volume 29: continued from the previous volume",
@@ -777,6 +777,1458 @@
       91
      ],
      "path": "008-chapter-on-ghusl/001-64-some-rulings-of-ghusl-ul-janabah.mdx"
+    },
+    {
+     "title": "65- Obligation of Ghusl on a man who has intercourse with his wife even if he does not ejaculate",
+     "level": 2,
+     "number": 65,
+     "book_pages": [
+      91,
+      92
+     ],
+     "path": "008-chapter-on-ghusl/002-65-obligation-of-ghusl-on-a-man-who-has-intercourse-with-his.mdx"
+    },
+    {
+     "title": "66- A question about taking a bath due to Janabah",
+     "level": 2,
+     "number": 66,
+     "book_pages": [
+      92,
+      93
+     ],
+     "path": "008-chapter-on-ghusl/003-66-a-question-about-taking-a-bath-due-to-janabah.mdx"
+    },
+    {
+     "title": "67- Ruling on performing both Wudu' and Ghusl after major ritual impurity",
+     "level": 2,
+     "number": 67,
+     "book_pages": [
+      93,
+      94
+     ],
+     "path": "008-chapter-on-ghusl/004-67-ruling-on-performing-both-wudu-and-ghusl-after-major-ritu.mdx"
+    },
+    {
+     "title": "68- Ruling on removing nail polish for Wudu' and Ghusl-ul-Janabah",
+     "level": 2,
+     "number": 68,
+     "book_pages": [
+      95,
+      96
+     ],
+     "path": "008-chapter-on-ghusl/005-68-ruling-on-removing-nail-polish-for-wudu-and-ghusl-ul-jana.mdx"
+    },
+    {
+     "title": "Ruling on reciting the Qur'an while in a state of Janabah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      96,
+      96
+     ],
+     "path": "008-chapter-on-ghusl/006-ruling-on-reciting-the-quran-while-in-a-state-of-janabah.mdx"
+    },
+    {
+     "title": "70- A question on reciting the Qur'an by a person in a state of major impurity",
+     "level": 2,
+     "number": 70,
+     "book_pages": [
+      97,
+      97
+     ],
+     "path": "008-chapter-on-ghusl/007-70-a-question-on-reciting-the-quran-by-a-person-in-a-state-o.mdx"
+    },
+    {
+     "title": "71- Ruling on touching clothes and the like by a person in the state of Janabah before performing Ghusl",
+     "level": 2,
+     "number": 71,
+     "book_pages": [
+      97,
+      98
+     ],
+     "path": "008-chapter-on-ghusl/008-71-ruling-on-touching-clothes-and-the-like-by-a-person-in-th.mdx"
+    },
+    {
+     "title": "Ruling on trimming nails before taking a bath of Janabah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      98,
+      98
+     ],
+     "path": "008-chapter-on-ghusl/009-ruling-on-trimming-nails-before-taking-a-bath-of-janabah.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Tayammum",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    99,
+    99
+   ],
+   "path": "009-chapter-on-tayammum/index.mdx",
+   "children": [
+    {
+     "title": "73: The Manner of Tayammum",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      99,
+      100
+     ],
+     "path": "009-chapter-on-tayammum/001-73-the-manner-of-tayammum.mdx"
+    },
+    {
+     "title": "74- Ruling on a person unable to use water and could not get dust",
+     "level": 2,
+     "number": 74,
+     "book_pages": [
+      100,
+      101
+     ],
+     "path": "009-chapter-on-tayammum/002-74-ruling-on-a-person-unable-to-use-water-and-could-not-get.mdx"
+    },
+    {
+     "title": "75- Ruling on Tayammum in the presence of water",
+     "level": 2,
+     "number": 75,
+     "book_pages": [
+      101,
+      101
+     ],
+     "path": "009-chapter-on-tayammum/003-75-ruling-on-tayammum-in-the-presence-of-water.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on removing impurity",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    102,
+    102
+   ],
+   "path": "010-chapter-on-removing-impurity/index.mdx",
+   "children": [
+    {
+     "title": "76- Ruling on droplets of urine on one's body and clothes",
+     "level": 2,
+     "number": 76,
+     "book_pages": [
+      102,
+      104
+     ],
+     "path": "010-chapter-on-removing-impurity/001-76-ruling-on-droplets-of-urine-on-ones-body-and-clothes.mdx"
+    },
+    {
+     "title": "Ruling on cleaning the blood which is discharged from the two orifices",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      104,
+      104
+     ],
+     "path": "010-chapter-on-removing-impurity/002-ruling-on-cleaning-the-blood-which-is-discharged-from-the-tw.mdx"
+    },
+    {
+     "title": "78- Ruling on offering Salah in clothes blotted with Maniy",
+     "level": 2,
+     "number": 78,
+     "book_pages": [
+      104,
+      105
+     ],
+     "path": "010-chapter-on-removing-impurity/003-78-ruling-on-offering-salah-in-clothes-blotted-with-maniy.mdx"
+    },
+    {
+     "title": "Ruling on Taharah of urine and excrement of the edible animals",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      105,
+      106
+     ],
+     "path": "010-chapter-on-removing-impurity/004-ruling-on-taharah-of-urine-and-excrement-of-the-edible-anima.mdx"
+    },
+    {
+     "title": "80- Ruling on a person offering Prayer while there is Najasah (ritual impurity) on their body or garment without being aware of",
+     "level": 2,
+     "number": 80,
+     "book_pages": [
+      107,
+      108
+     ],
+     "path": "010-chapter-on-removing-impurity/005-80-ruling-on-a-person-offering-prayer-while-there-is-najasah.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on menstruation and post-partum bleeding",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    109,
+    109
+   ],
+   "path": "011-chapter-on-menstruation-and-post-partum-bleeding/index.mdx",
+   "children": [
+    {
+     "title": "81- Discussion on the period of Tuhr and menstruation",
+     "level": 2,
+     "number": 81,
+     "book_pages": [
+      109,
+      109
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/001-81-discussion-on-the-period-of-tuhr-and-menstruation.mdx"
+    },
+    {
+     "title": "82- The difference between menstruation blood and the blood of Istihadah",
+     "level": 2,
+     "number": 82,
+     "book_pages": [
+      110,
+      112
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/002-82-the-difference-between-menstruation-blood-and-the-blood-o.mdx"
+    },
+    {
+     "title": "83- Ruling on the Taharah (ritual purification) of a Woman from Menstruation if her customary period comes in intervals",
+     "level": 2,
+     "number": 83,
+     "book_pages": [
+      112,
+      112
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/003-83-ruling-on-the-taharah-ritual-purification-of-a-woman-from.mdx"
+    },
+    {
+     "title": "84- Ruling on Using Medicine to prevent the customary period",
+     "level": 2,
+     "number": 84,
+     "book_pages": [
+      113,
+      113
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/004-84-ruling-on-using-medicine-to-prevent-the-customary-period.mdx"
+    },
+    {
+     "title": "85- Ruling on a Menstruating woman performing Prayer",
+     "level": 2,
+     "number": 85,
+     "book_pages": [
+      113,
+      114
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/005-85-ruling-on-a-menstruating-woman-performing-prayer.mdx"
+    },
+    {
+     "title": "86- Ruling on women's feeling Menstrual Blood after Ablution",
+     "level": 2,
+     "number": 86,
+     "book_pages": [
+      115,
+      115
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/006-86-ruling-on-womens-feeling-menstrual-blood-after-ablution.mdx"
+    },
+    {
+     "title": "87- Ruling on the dark or yellowish discharges after purification",
+     "level": 2,
+     "number": 87,
+     "book_pages": [
+      115,
+      116
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/007-87-ruling-on-the-dark-or-yellowish-discharges-after-purifica.mdx"
+    },
+    {
+     "title": "88- Ruling on feeling emission of menstrual blood during Sa\\`y",
+     "level": 2,
+     "number": 88,
+     "book_pages": [
+      117,
+      118
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/008-88-ruling-on-feeling-emission-of-menstrual-blood-during-sa-y.mdx"
+    },
+    {
+     "title": "89- It is obligatory upon a woman to perform Ghusl (ritual bath) when she observes Kudrah (dusky-colored vaginal discharge during or after menstruation) at the time of the monthly period",
+     "level": 2,
+     "number": 89,
+     "book_pages": [
+      118,
+      119
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/009-89-it-is-obligatory-upon-a-woman-to-perform-ghusl-ritual-bat.mdx"
+    },
+    {
+     "title": "Ruling on reciting Qur'an during menstruation",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      119,
+      125
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/010-ruling-on-reciting-quran-during-menstruation.mdx"
+    },
+    {
+     "title": "91- Ruling on making up for Zhuhr Prayer if the woman is purified at the time of \\`Asr Prayer",
+     "level": 2,
+     "number": 91,
+     "book_pages": [
+      125,
+      127
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/011-91-ruling-on-making-up-for-zhuhr-prayer-if-the-woman-is-puri.mdx"
+    },
+    {
+     "title": "92- When woman in postpartum period becomes pure, she is required to offer Salah and Sawm even if she has not completed forty days",
+     "level": 2,
+     "number": 92,
+     "book_pages": [
+      127,
+      128
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/012-92-when-woman-in-postpartum-period-becomes-pure-she-is-requi.mdx"
+    },
+    {
+     "title": "93- A question about woman's Taharah of menstrual or postpartum blood",
+     "level": 2,
+     "number": 93,
+     "book_pages": [
+      128,
+      129
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/013-93-a-question-about-womans-taharah-of-menstrual-or-postpartu.mdx"
+    },
+    {
+     "title": "94- Ruling on the prayer of a woman who aborted an embryo",
+     "level": 2,
+     "number": 94,
+     "book_pages": [
+      130,
+      131
+     ],
+     "path": "011-chapter-on-menstruation-and-post-partum-bleeding/014-94-ruling-on-the-prayer-of-a-woman-who-aborted-an-embryo.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book on additional matters pertaining to Prayer",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    132,
+    132
+   ],
+   "path": "012-book-on-additional-matters-pertaining-to-prayer.mdx"
+  },
+  {
+   "title": "Chapter on Adhan and Iqamah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    132,
+    132
+   ],
+   "path": "013-chapter-on-adhan-and-iqamah/index.mdx",
+   "children": [
+    {
+     "title": "95- Ruling on delaying Adhan for a lawful excuse",
+     "level": 2,
+     "number": 95,
+     "book_pages": [
+      132,
+      135
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/001-95-ruling-on-delaying-adhan-for-a-lawful-excuse.mdx"
+    },
+    {
+     "title": "96- Saying: \"As-Salatu khairun min an-nawm (Salah is better than sleeping)\" should be in the second Adhan of Fajr",
+     "level": 2,
+     "number": 96,
+     "book_pages": [
+      135,
+      137
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/002-96-saying-as-salatu-khairun-min-an-nawm-salah-is-better-than.mdx"
+    },
+    {
+     "title": "97- Ruling on Adhan of Munfarid",
+     "level": 2,
+     "number": 97,
+     "book_pages": [
+      137,
+      138
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/003-97-ruling-on-adhan-of-munfarid.mdx"
+    },
+    {
+     "title": "98- Issue on Adhan",
+     "level": 2,
+     "number": 98,
+     "book_pages": [
+      138,
+      138
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/004-98-issue-on-adhan.mdx"
+    },
+    {
+     "title": "99- Repetition of Adhan",
+     "level": 2,
+     "number": 99,
+     "book_pages": [
+      139,
+      139
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/005-99-repetition-of-adhan.mdx"
+    },
+    {
+     "title": "100- What should one say when hearing the Mu'adhin announcing the Adhan",
+     "level": 2,
+     "number": 100,
+     "book_pages": [
+      140,
+      142
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/006-100-what-should-one-say-when-hearing-the-muadhin-announcing.mdx"
+    },
+    {
+     "title": "101- A question on saying: \"As-Salatu khairun min an-nawm (Salah is better than sleeping)\"",
+     "level": 2,
+     "number": 101,
+     "book_pages": [
+      142,
+      143
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/007-101-a-question-on-saying-as-salatu-khairun-min-an-nawm-salah.mdx"
+    },
+    {
+     "title": "102- Ruling on saying: \"Hayya \\`Ala Khair-ul-\\`Amal\" (Come to the best work) in Adhan",
+     "level": 2,
+     "number": 102,
+     "book_pages": [
+      143,
+      144
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/008-102-ruling-on-saying-hayya-ala-khair-ul-amal-come-to-the-bes.mdx"
+    },
+    {
+     "title": "103- Ruling on performing Tahiyyat-ul-Masjid while the Adhan is announced",
+     "level": 2,
+     "number": 103,
+     "book_pages": [
+      144,
+      148
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/009-103-ruling-on-performing-tahiyyat-ul-masjid-while-the-adhan.mdx"
+    },
+    {
+     "title": "104- Ruling on offering Salah without saying Iqamah",
+     "level": 2,
+     "number": 104,
+     "book_pages": [
+      148,
+      148
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/010-104-ruling-on-offering-salah-without-saying-iqamah.mdx"
+    },
+    {
+     "title": "105- Ruling on saying: \"May Allah establish it and cause it to continue\" upon completing the Iqamah",
+     "level": 2,
+     "number": 105,
+     "book_pages": [
+      149,
+      149
+     ],
+     "path": "013-chapter-on-adhan-and-iqamah/011-105-ruling-on-saying-may-allah-establish-it-and-cause-it-to.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the conditions of Salah",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    150,
+    150
+   ],
+   "path": "014-chapter-on-the-conditions-of-salah/index.mdx",
+   "children": [
+    {
+     "title": "106- Exhortation to give more attention to Salah",
+     "level": 2,
+     "number": 106,
+     "book_pages": [
+      150,
+      158
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/001-106-exhortation-to-give-more-attention-to-salah.mdx"
+    },
+    {
+     "title": "107- Ruling on a person abandoning Salah out of negligence and laziness",
+     "level": 2,
+     "number": 107,
+     "book_pages": [
+      158,
+      162
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/002-107-ruling-on-a-person-abandoning-salah-out-of-negligence-an.mdx"
+    },
+    {
+     "title": "108- Ruling on the person who abandons Prayer",
+     "level": 2,
+     "number": 108,
+     "book_pages": [
+      162,
+      165
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/003-108-ruling-on-the-person-who-abandons-prayer.mdx"
+    },
+    {
+     "title": "109- Abandoning Prayer equals Kufr and renders one's deeds in vain",
+     "level": 2,
+     "number": 109,
+     "book_pages": [
+      165,
+      166
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/004-109-abandoning-prayer-equals-kufr-and-renders-ones-deeds-in.mdx"
+    },
+    {
+     "title": "110- Ruling on the person who performs Hajj while he neglects salah",
+     "level": 2,
+     "number": 110,
+     "book_pages": [
+      167,
+      167
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/005-110-ruling-on-the-person-who-performs-hajj-while-he-neglects.mdx"
+    },
+    {
+     "title": "111- Ruling on making up for missed Prayers with regard to those who abandon it out of carelessness",
+     "level": 2,
+     "number": 111,
+     "book_pages": [
+      168,
+      169
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/006-111-ruling-on-making-up-for-missed-prayers-with-regard-to-th.mdx"
+    },
+    {
+     "title": "112- Ruling on making up for missed fasts and performing Hajj on behalf of one who died while he was neglecting Prayers",
+     "level": 2,
+     "number": 112,
+     "book_pages": [
+      169,
+      171
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/007-112-ruling-on-making-up-for-missed-fasts-and-performing-hajj.mdx"
+    },
+    {
+     "title": "113- Ruling on the person who fasts Ramadan while he is abandoning Salah",
+     "level": 2,
+     "number": 113,
+     "book_pages": [
+      171,
+      179
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/008-113-ruling-on-the-person-who-fasts-ramadan-while-he-is-aband.mdx"
+    },
+    {
+     "title": "114- Ruling on delaying Fajr (Dawn) Prayer without a legal excuse",
+     "level": 2,
+     "number": 114,
+     "book_pages": [
+      179,
+      181
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/009-114-ruling-on-delaying-fajr-dawn-prayer-without-a-legal-excu.mdx"
+    },
+    {
+     "title": "115- Ruling on backbiting a person who does not perform Salah (Prayer) so as to warn others about him",
+     "level": 2,
+     "number": 115,
+     "book_pages": [
+      181,
+      182
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/010-115-ruling-on-backbiting-a-person-who-does-not-perform-salah.mdx"
+    },
+    {
+     "title": "116- Ruling on saying: Abandoning Prayer is not Kufr (disbelief)",
+     "level": 2,
+     "number": 116,
+     "book_pages": [
+      183,
+      184
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/011-116-ruling-on-saying-abandoning-prayer-is-not-kufr-disbelief.mdx"
+    },
+    {
+     "title": "117- The religious ruling on severing ties with those who give up prayers",
+     "level": 2,
+     "number": 117,
+     "book_pages": [
+      185,
+      188
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/012-117-the-religious-ruling-on-severing-ties-with-those-who-giv.mdx"
+    },
+    {
+     "title": "118- Ruling on the person who abandons Prayer on the pretext that he commits sins",
+     "level": 2,
+     "number": 118,
+     "book_pages": [
+      188,
+      191
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/013-118-ruling-on-the-person-who-abandons-prayer-on-the-pretext.mdx"
+    },
+    {
+     "title": "119- Ruling on the person who died without offering some of the obligatory Salah due to being unconscious",
+     "level": 2,
+     "number": 119,
+     "book_pages": [
+      192,
+      192
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/014-119-ruling-on-the-person-who-died-without-offering-some-of-t.mdx"
+    },
+    {
+     "title": "120- Ruling on Prayer being performed by sinful people",
+     "level": 2,
+     "number": 120,
+     "book_pages": [
+      193,
+      195
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/015-120-ruling-on-prayer-being-performed-by-sinful-people.mdx"
+    },
+    {
+     "title": "121- Those who apostatize from Islam then return to Islam again should not make up for the missed Salah",
+     "level": 2,
+     "number": 121,
+     "book_pages": [
+      196,
+      196
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/016-121-those-who-apostatize-from-islam-then-return-to-islam-aga.mdx"
+    },
+    {
+     "title": "122- Legal obligations become obligatory on a Mukallaf after reaching puberty",
+     "level": 2,
+     "number": 122,
+     "book_pages": [
+      197,
+      198
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/017-122-legal-obligations-become-obligatory-on-a-mukallaf-after.mdx"
+    },
+    {
+     "title": "123- Fathers should command their children to obey Allah (Exalted be He) and His Messenger (peace be upon him)",
+     "level": 2,
+     "number": 123,
+     "book_pages": [
+      198,
+      200
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/018-123-fathers-should-command-their-children-to-obey-allah-exal.mdx"
+    },
+    {
+     "title": "Ruling on a small girl praying without a Khimar",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      200,
+      201
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/019-ruling-on-a-small-girl-praying-without-a-khimar.mdx"
+    },
+    {
+     "title": "125- After reaching puberty a person should observe Salah regularly",
+     "level": 2,
+     "number": 125,
+     "book_pages": [
+      201,
+      203
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/020-125-after-reaching-puberty-a-person-should-observe-salah-reg.mdx"
+    },
+    {
+     "title": "126- It is obligatory to teach an old person if he is ignorant of the description of Salah",
+     "level": 2,
+     "number": 126,
+     "book_pages": [
+      203,
+      204
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/021-126-it-is-obligatory-to-teach-an-old-person-if-he-is-ignoran.mdx"
+    },
+    {
+     "title": "127- Ruling on making children develop the habit of offering Salah in congregation",
+     "level": 2,
+     "number": 127,
+     "book_pages": [
+      204,
+      205
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/022-127-ruling-on-making-children-develop-the-habit-of-offering.mdx"
+    },
+    {
+     "title": "128- Elaboration on the time of Zawal",
+     "level": 2,
+     "number": 128,
+     "book_pages": [
+      205,
+      205
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/023-128-elaboration-on-the-time-of-zawal.mdx"
+    },
+    {
+     "title": "129- Ruling on a Murabit and a watchman offering Salah in their place",
+     "level": 2,
+     "number": 129,
+     "book_pages": [
+      206,
+      206
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/024-129-ruling-on-a-murabit-and-a-watchman-offering-salah-in-the.mdx"
+    },
+    {
+     "title": "130- The time when a woman offers Zhuhr (Noon) Prayer on Friday",
+     "level": 2,
+     "number": 130,
+     "book_pages": [
+      207,
+      208
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/025-130-the-time-when-a-woman-offers-zhuhr-noon-prayer-on-friday.mdx"
+    },
+    {
+     "title": "131- Ruling on delaying offering Salah because of an excuse",
+     "level": 2,
+     "number": 131,
+     "book_pages": [
+      208,
+      208
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/026-131-ruling-on-delaying-offering-salah-because-of-an-excuse.mdx"
+    },
+    {
+     "title": "132- Ruling on delaying offering \\`Isha' Prayer for somebody who is offering Salah alone",
+     "level": 2,
+     "number": 132,
+     "book_pages": [
+      209,
+      209
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/027-132-ruling-on-delaying-offering-isha-prayer-for-somebody-who.mdx"
+    },
+    {
+     "title": "133- The necessity of caring to get up for Fajr Prayer",
+     "level": 2,
+     "number": 133,
+     "book_pages": [
+      209,
+      210
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/028-133-the-necessity-of-caring-to-get-up-for-fajr-prayer.mdx"
+    },
+    {
+     "title": "134- Ruling on offering Salah on a ship",
+     "level": 2,
+     "number": 134,
+     "book_pages": [
+      210,
+      212
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/029-134-ruling-on-offering-salah-on-a-ship.mdx"
+    },
+    {
+     "title": "135- Ruling on repeating Prayers offered in a Masjid after knowing that it has turned away from the Qiblah",
+     "level": 2,
+     "number": 135,
+     "book_pages": [
+      212,
+      213
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/030-135-ruling-on-repeating-prayers-offered-in-a-masjid-after-kn.mdx"
+    },
+    {
+     "title": "136- Issue on facing the Qiblah",
+     "level": 2,
+     "number": 136,
+     "book_pages": [
+      213,
+      214
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/031-136-issue-on-facing-the-qiblah.mdx"
+    },
+    {
+     "title": "137- Ruling on a person offering Salah without placing a garment on his shoulder",
+     "level": 2,
+     "number": 137,
+     "book_pages": [
+      214,
+      216
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/032-137-ruling-on-a-person-offering-salah-without-placing-a-garm.mdx"
+    },
+    {
+     "title": "138-Ruling on praying in tight clothes",
+     "level": 2,
+     "number": 138,
+     "book_pages": [
+      217,
+      217
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/033-138-ruling-on-praying-in-tight-clothes.mdx"
+    },
+    {
+     "title": "139- Ruling on offering Salah in short sleeves",
+     "level": 2,
+     "number": 139,
+     "book_pages": [
+      217,
+      218
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/034-139-ruling-on-offering-salah-in-short-sleeves.mdx"
+    },
+    {
+     "title": "140- Ruling on the thigh being uncovered during Salah",
+     "level": 2,
+     "number": 140,
+     "book_pages": [
+      218,
+      218
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/035-140-ruling-on-the-thigh-being-uncovered-during-salah.mdx"
+    },
+    {
+     "title": "141- Ruling on offering Salah in clothes stained with Hady blood",
+     "level": 2,
+     "number": 141,
+     "book_pages": [
+      219,
+      219
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/036-141-ruling-on-offering-salah-in-clothes-stained-with-hady-bl.mdx"
+    },
+    {
+     "title": "142- The Musbil is sinful (one who lengthens and trails clothing below the ankles) but his Salah is accepted",
+     "level": 2,
+     "number": 142,
+     "book_pages": [
+      220,
+      221
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/037-142-the-musbil-is-sinful-one-who-lengthens-and-trails-clothi.mdx"
+    },
+    {
+     "title": "143- Ruling on a woman showing her hands and feet during Salah",
+     "level": 2,
+     "number": 143,
+     "book_pages": [
+      221,
+      222
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/038-143-ruling-on-a-woman-showing-her-hands-and-feet-during-sala.mdx"
+    },
+    {
+     "title": "144- A woman covering her head while offering Sujud-ul-Tilawah",
+     "level": 2,
+     "number": 144,
+     "book_pages": [
+      223,
+      224
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/039-144-a-woman-covering-her-head-while-offering-sujud-ul-tilawa.mdx"
+    },
+    {
+     "title": "145- Ruling on a woman wearing gloves while performing Salah",
+     "level": 2,
+     "number": 145,
+     "book_pages": [
+      224,
+      224
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/040-145-ruling-on-a-woman-wearing-gloves-while-performing-salah.mdx"
+    },
+    {
+     "title": "146- Ruling on offering Salah (Prayer) while wearing shoes",
+     "level": 2,
+     "number": 146,
+     "book_pages": [
+      225,
+      227
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/041-146-ruling-on-offering-salah-prayer-while-wearing-shoes.mdx"
+    },
+    {
+     "title": "147- Ruling on performing Prayer in a place where there is a bathroom in the direction of the Qiblah.",
+     "level": 2,
+     "number": 147,
+     "book_pages": [
+      227,
+      227
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/042-147-ruling-on-performing-prayer-in-a-place-where-there-is-a.mdx"
+    },
+    {
+     "title": "148- Ruling on performing Salah in mosques containing graves",
+     "level": 2,
+     "number": 148,
+     "book_pages": [
+      228,
+      232
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/043-148-ruling-on-performing-salah-in-mosques-containing-graves.mdx"
+    },
+    {
+     "title": "149- Ruling on performing Salah (Prayer) in a mosque that has at its rear end a grave that is separated from it by a barrier.",
+     "level": 2,
+     "number": 149,
+     "book_pages": [
+      232,
+      236
+     ],
+     "path": "014-chapter-on-the-conditions-of-salah/044-149-ruling-on-performing-salah-prayer-in-a-mosque-that-has-a.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the manner of Salah (Prayer)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    237,
+    237
+   ],
+   "path": "015-chapter-on-the-manner-of-salah-prayer/index.mdx",
+   "children": [
+    {
+     "title": "155- We are commanded to perform Salah (Prayer) in the same way as the Prophet (peace be upon him) performed it",
+     "level": 2,
+     "number": 155,
+     "book_pages": [
+      237,
+      237
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/001-155-we-are-commanded-to-perform-salah-prayer-in-the-same-way.mdx"
+    },
+    {
+     "title": "151- Discussion on a Hadith concerning the etiquettes of walking to the Masjid to offer Salah",
+     "level": 2,
+     "number": 151,
+     "book_pages": [
+      238,
+      238
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/002-151-discussion-on-a-hadith-concerning-the-etiquettes-of-walk.mdx"
+    },
+    {
+     "title": "152- Ruling on placing the hands by one's sides when standing during Salah",
+     "level": 2,
+     "number": 152,
+     "book_pages": [
+      239,
+      239
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/003-152-ruling-on-placing-the-hands-by-ones-sides-when-standing.mdx"
+    },
+    {
+     "title": "153- Recommendation of putting the hands on the chest during Salah",
+     "level": 2,
+     "number": 153,
+     "book_pages": [
+      240,
+      240
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/004-153-recommendation-of-putting-the-hands-on-the-chest-during.mdx"
+    },
+    {
+     "title": "154- The Sunnah for a person during Salah is to look at the place of Sujud",
+     "level": 2,
+     "number": 154,
+     "book_pages": [
+      241,
+      241
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/005-154-the-sunnah-for-a-person-during-salah-is-to-look-at-the-p.mdx"
+    },
+    {
+     "title": "155- Attention of heart a means to Khushu\\`",
+     "level": 2,
+     "number": 155,
+     "book_pages": [
+      242,
+      243
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/006-155-attention-of-heart-a-means-to-khushu.mdx"
+    },
+    {
+     "title": "156- Ruling on saying Isti\\`adhah and Basmalah in every Rak\\`ah",
+     "level": 2,
+     "number": 156,
+     "book_pages": [
+      243,
+      244
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/007-156-ruling-on-saying-isti-adhah-and-basmalah-in-every-rak-ah.mdx"
+    },
+    {
+     "title": "157- Issue on saying Basmalah subvocally in Salah",
+     "level": 2,
+     "number": 157,
+     "book_pages": [
+      244,
+      245
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/008-157-issue-on-saying-basmalah-subvocally-in-salah.mdx"
+    },
+    {
+     "title": "158- Issue on Du\\`a'-ul-Istiftah in Salah",
+     "level": 2,
+     "number": 158,
+     "book_pages": [
+      245,
+      247
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/009-158-issue-on-du-a-ul-istiftah-in-salah.mdx"
+    },
+    {
+     "title": "159- Ruling on a woman reciting Qur'an loudly in Salah",
+     "level": 2,
+     "number": 159,
+     "book_pages": [
+      247,
+      247
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/010-159-ruling-on-a-woman-reciting-quran-loudly-in-salah.mdx"
+    },
+    {
+     "title": "160- Ruling on reciting Al-Fatihah in Salah",
+     "level": 2,
+     "number": 160,
+     "book_pages": [
+      248,
+      270
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/011-160-ruling-on-reciting-al-fatihah-in-salah.mdx"
+    },
+    {
+     "title": "Ruling on the Ma'mum reciting Al-Fatihah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      270,
+      271
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/012-ruling-on-the-mamum-reciting-al-fatihah.mdx"
+    },
+    {
+     "title": "162- Salah of someone not knowing how to recite Al-Fatihah",
+     "level": 2,
+     "number": 162,
+     "book_pages": [
+      272,
+      273
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/013-162-salah-of-someone-not-knowing-how-to-recite-al-fatihah.mdx"
+    },
+    {
+     "title": "163- Ruling on saying: \"We seek Allah's Help\" upon reciting the Noble Ayah, <Quran>and You (Alone) we ask for help (for each and everything).</Quran>",
+     "level": 2,
+     "number": 163,
+     "book_pages": [
+      274,
+      274
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/014-163-ruling-on-saying-we-seek-allahs-help-upon-reciting-the-n.mdx"
+    },
+    {
+     "title": "164- Ruling on saying \"Amen\" inaudibly in Salah",
+     "level": 2,
+     "number": 164,
+     "book_pages": [
+      274,
+      275
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/015-164-ruling-on-saying-amen-inaudibly-in-salah.mdx"
+    },
+    {
+     "title": "165- Ruling on joining Salah while the Imam is in Ruku\\`",
+     "level": 2,
+     "number": 165,
+     "book_pages": [
+      276,
+      281
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/016-165-ruling-on-joining-salah-while-the-imam-is-in-ruku.mdx"
+    },
+    {
+     "title": "166- Ruling on saying \"Yes\" during Salah",
+     "level": 2,
+     "number": 166,
+     "book_pages": [
+      282,
+      282
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/017-166-ruling-on-saying-yes-during-salah.mdx"
+    },
+    {
+     "title": "167- Ruling on placing the hands over each other after Ruku\\`",
+     "level": 2,
+     "number": 167,
+     "book_pages": [
+      283,
+      285
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/018-167-ruling-on-placing-the-hands-over-each-other-after-ruku.mdx"
+    },
+    {
+     "title": "168- Ruling on saying: \"Our Lord, praises and thanks are due to You\" after Ruku\\`",
+     "level": 2,
+     "number": 168,
+     "book_pages": [
+      286,
+      286
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/019-168-ruling-on-saying-our-lord-praises-and-thanks-are-due-to.mdx"
+    },
+    {
+     "title": "169- Ruling on saying Takbir on raising from Ruku\\`",
+     "level": 2,
+     "number": 169,
+     "book_pages": [
+      286,
+      287
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/020-169-ruling-on-saying-takbir-on-raising-from-ruku.mdx"
+    },
+    {
+     "title": "170- Ruling on prostrating to the place of Sujud during Salah without a Sutrah",
+     "level": 2,
+     "number": 170,
+     "book_pages": [
+      287,
+      288
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/021-170-ruling-on-prostrating-to-the-place-of-sujud-during-salah.mdx"
+    },
+    {
+     "title": "171- Du\\`a' during Sujud is limitless",
+     "level": 2,
+     "number": 171,
+     "book_pages": [
+      288,
+      290
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/022-171-du-a-during-sujud-is-limitless.mdx"
+    },
+    {
+     "title": "172- Ruling on Jalsat-ul-Istrirahah",
+     "level": 2,
+     "number": 172,
+     "book_pages": [
+      291,
+      292
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/023-172-ruling-on-jalsat-ul-istrirahah.mdx"
+    },
+    {
+     "title": "173- Ruling on moving one's forefinger during Salah",
+     "level": 2,
+     "number": 173,
+     "book_pages": [
+      292,
+      295
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/024-173-ruling-on-moving-ones-forefinger-during-salah.mdx"
+    },
+    {
+     "title": "174- Raising the index fingers of both hands during Salah",
+     "level": 2,
+     "number": 174,
+     "book_pages": [
+      296,
+      297
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/025-174-raising-the-index-fingers-of-both-hands-during-salah.mdx"
+    },
+    {
+     "title": "175- Ruling on invoking peace and blessings upon the Prophet in the last Tashahhud",
+     "level": 2,
+     "number": 175,
+     "book_pages": [
+      297,
+      301
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/026-175-ruling-on-invoking-peace-and-blessings-upon-the-prophet.mdx"
+    },
+    {
+     "title": "176- Question about invoking peace and blessings on the Prophet (peace be upon him) in Tashahhud",
+     "level": 2,
+     "number": 176,
+     "book_pages": [
+      302,
+      308
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/027-176-question-about-invoking-peace-and-blessings-on-the-proph.mdx"
+    },
+    {
+     "title": "177- Ruling on adding \"wabarakatuh\" to the Taslim",
+     "level": 2,
+     "number": 177,
+     "book_pages": [
+      308,
+      308
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/028-177-ruling-on-adding-wabarakatuh-to-the-taslim.mdx"
+    },
+    {
+     "title": "178- Ruling on shaking hands with others after Taslim",
+     "level": 2,
+     "number": 178,
+     "book_pages": [
+      309,
+      311
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/029-178-ruling-on-shaking-hands-with-others-after-taslim.mdx"
+    },
+    {
+     "title": "179. Ruling on people exchanging greetings after prayer",
+     "level": 2,
+     "number": 179,
+     "book_pages": [
+      312,
+      312
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/030-179-ruling-on-people-exchanging-greetings-after-prayer.mdx"
+    },
+    {
+     "title": "180- Ruling on saying: \"May Allah accept (your Salah)!\" upon saying Taslim",
+     "level": 2,
+     "number": 180,
+     "book_pages": [
+      313,
+      316
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/031-180-ruling-on-saying-may-allah-accept-your-salah-upon-saying.mdx"
+    },
+    {
+     "title": "181- Ruling on saying Qunut in Fajr Prayer",
+     "level": 2,
+     "number": 181,
+     "book_pages": [
+      316,
+      317
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/032-181-ruling-on-saying-qunut-in-fajr-prayer.mdx"
+    },
+    {
+     "title": "182- Ruling on saying Qunut in times of calamity",
+     "level": 2,
+     "number": 182,
+     "book_pages": [
+      317,
+      318
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/033-182-ruling-on-saying-qunut-in-times-of-calamity.mdx"
+    },
+    {
+     "title": "183- Ruling on using a rosary while reciting Adhkar (invocations and Remembrances said at certain times on a regular basis) after Salah",
+     "level": 2,
+     "number": 183,
+     "book_pages": [
+      318,
+      318
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/034-183-ruling-on-using-a-rosary-while-reciting-adhkar-invocatio.mdx"
+    },
+    {
+     "title": "184- Ruling on passing in front of somebody who is offering Salah",
+     "level": 2,
+     "number": 184,
+     "book_pages": [
+      319,
+      321
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/035-184-ruling-on-passing-in-front-of-somebody-who-is-offering-s.mdx"
+    },
+    {
+     "title": "185- Ruling on passing in front of a person offering Salah in Al-Masjid Al-Haram",
+     "level": 2,
+     "number": 185,
+     "book_pages": [
+      321,
+      324
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/036-185-ruling-on-passing-in-front-of-a-person-offering-salah-in.mdx"
+    },
+    {
+     "title": "186- Question on passing in front of a person who is performing Salah (Prayer)",
+     "level": 2,
+     "number": 186,
+     "book_pages": [
+      325,
+      325
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/037-186-question-on-passing-in-front-of-a-person-who-is-performi.mdx"
+    },
+    {
+     "title": "187- Ruling on passing in front of a person who is offering prayer in Al-Masjid Al-Haram (The Sacred Mosque) and Al-Masjid Al-Nabawy (the Prophet’s Mosque in Madinah)",
+     "level": 2,
+     "number": 187,
+     "book_pages": [
+      325,
+      327
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/038-187-ruling-on-passing-in-front-of-a-person-who-is-offering-p.mdx"
+    },
+    {
+     "title": "Ruling on a little child passing in front of people offering Salah in a mosque",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      327,
+      328
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/039-ruling-on-a-little-child-passing-in-front-of-people-offering.mdx"
+    },
+    {
+     "title": "189- Reconciliation between the Hadith that <Hadith>Prayer is annulled by a black dog, a donkey and a woman (if they pass in front of the praying people)</Hadith> and the Hadith that <Hadith>\\`Aishah would be sleeping across the bed in front of the Prophet (peace be upon him) while he was praying.</Hadith>",
+     "level": 2,
+     "number": 189,
+     "book_pages": [
+      328,
+      332
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/040-189-reconciliation-between-the-hadith-that-hadith-prayer-is.mdx"
+    },
+    {
+     "title": "190- How to overcome Satanic insinuations during Salah",
+     "level": 2,
+     "number": 190,
+     "book_pages": [
+      332,
+      336
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/041-190-how-to-overcome-satanic-insinuations-during-salah.mdx"
+    },
+    {
+     "title": "191- Ruling on Salah for someone suffering from enuresis",
+     "level": 2,
+     "number": 191,
+     "book_pages": [
+      337,
+      338
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/042-191-ruling-on-salah-for-someone-suffering-from-enuresis.mdx"
+    },
+    {
+     "title": "192- Ruling on a person having doubts about passing wind",
+     "level": 2,
+     "number": 192,
+     "book_pages": [
+      338,
+      339
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/043-192-ruling-on-a-person-having-doubts-about-passing-wind.mdx"
+    },
+    {
+     "title": "193- The obligation of teaching an illiterate person the rules of Salah",
+     "level": 2,
+     "number": 193,
+     "book_pages": [
+      339,
+      340
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/044-193-the-obligation-of-teaching-an-illiterate-person-the-rule.mdx"
+    },
+    {
+     "title": "194- Ruling on Salah of who resists the urge to urinate or defecate",
+     "level": 2,
+     "number": 194,
+     "book_pages": [
+      340,
+      342
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/045-194-ruling-on-salah-of-who-resists-the-urge-to-urinate-or-de.mdx"
+    },
+    {
+     "title": "195- Ruling on having Idtiba\\` in Salah",
+     "level": 2,
+     "number": 195,
+     "book_pages": [
+      342,
+      342
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/046-195-ruling-on-having-idtiba-in-salah.mdx"
+    },
+    {
+     "title": "196- Ruling on the Salah of a man who uncovers one of his shoulders",
+     "level": 2,
+     "number": 196,
+     "book_pages": [
+      342,
+      344
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/047-196-ruling-on-the-salah-of-a-man-who-uncovers-one-of-his-sho.mdx"
+    },
+    {
+     "title": "197- Ruling on laughing during Salah",
+     "level": 2,
+     "number": 197,
+     "book_pages": [
+      344,
+      344
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/048-197-ruling-on-laughing-during-salah.mdx"
+    },
+    {
+     "title": "198- Making up for Fajr Prayer after sunrise",
+     "level": 2,
+     "number": 198,
+     "book_pages": [
+      345,
+      345
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/049-198-making-up-for-fajr-prayer-after-sunrise.mdx"
+    },
+    {
+     "title": "199- Ruling on reciting part of the Qur'an after Surah Al-Fatihah",
+     "level": 2,
+     "number": 199,
+     "book_pages": [
+      345,
+      346
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/050-199-ruling-on-reciting-part-of-the-quran-after-surah-al-fati.mdx"
+    },
+    {
+     "title": "200- Ruling on what should be done if the door bell rings while one is offering Salah",
+     "level": 2,
+     "number": 200,
+     "book_pages": [
+      347,
+      347
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/051-200-ruling-on-what-should-be-done-if-the-door-bell-rings-whi.mdx"
+    },
+    {
+     "title": "201- Ruling on saying: \"al-Hamdu Lillah\" after sneezing during Salah",
+     "level": 2,
+     "number": 201,
+     "book_pages": [
+      348,
+      348
+     ],
+     "path": "015-chapter-on-the-manner-of-salah-prayer/052-201-ruling-on-saying-al-hamdu-lillah-after-sneezing-during-s.mdx"
     }
    ]
   }

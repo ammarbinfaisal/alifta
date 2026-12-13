@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import { Amiri, Cormorant_Garamond, Source_Serif_4 } from "next/font/google";
 import { Star } from "@/components/ornament";
 import { ThemeToggle, themeScript } from "@/components/theme-toggle";
@@ -39,6 +40,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={ldJson(websiteLd())} />
+        <Script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PGMNVXHR" />
+        <Script id="gtm-init" dangerouslySetInnerHTML={{ __html: `
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        ` }} />
       </head>
       <body>
         <a href="#main" className="skip">

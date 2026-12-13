@@ -1,0 +1,2184 @@
+{
+ "volume": 30,
+ "source_pdf": "en_30_Majmoo_alFatawa_IbnBaz.pdf",
+ "pages_converted": 279,
+ "sections": [
+  {
+   "title": "Volume 30: continued from the previous volume",
+   "level": 0,
+   "path": "000-continued.mdx",
+   "book_pages": [
+    null,
+    null
+   ]
+  },
+  {
+   "title": "Majmoo’al-Fatawa of late Scholar Ibn Bazz (R)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    null,
+    null
+   ],
+   "path": "001-majmooal-fatawa-of-late-scholar-ibn-bazz-r.mdx"
+  },
+  {
+   "title": "Kitab Mulhaqat Al-Salah (Book of Additional Features of Salah)",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    5,
+    5
+   ],
+   "path": "002-kitab-mulhaqat-al-salah-book-of-additional-features-of-salah.mdx"
+  },
+  {
+   "title": "Chapter on Sujud-ul-Sahw",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    5,
+    5
+   ],
+   "path": "003-chapter-on-sujud-ul-sahw/index.mdx",
+   "children": [
+    {
+     "title": "1- What is the ruling if out of forgetfulness an Imam concludes Salah before completing it?",
+     "level": 2,
+     "number": 1,
+     "book_pages": [
+      5,
+      8
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/001-1-what-is-the-ruling-if-out-of-forgetfulness-an-imam-conclud.mdx"
+    },
+    {
+     "title": "2- Ruling on whoever doubts the number of Rak\\`ahs they have performed",
+     "level": 2,
+     "number": 2,
+     "book_pages": [
+      8,
+      10
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/002-2-ruling-on-whoever-doubts-the-number-of-rak-ahs-they-have-p.mdx"
+    },
+    {
+     "title": "3- Ruling on uncertainty about Sujud",
+     "level": 2,
+     "number": 3,
+     "book_pages": [
+      10,
+      11
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/003-3-ruling-on-uncertainty-about-sujud.mdx"
+    },
+    {
+     "title": "4- Issue on forgetfulness in Salah",
+     "level": 2,
+     "number": 4,
+     "book_pages": [
+      11,
+      12
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/004-4-issue-on-forgetfulness-in-salah.mdx"
+    },
+    {
+     "title": "Ruling on performing Sujud-ul-Sahw in supererogatory Salah",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      12,
+      13
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/005-ruling-on-performing-sujud-ul-sahw-in-supererogatory-salah.mdx"
+    },
+    {
+     "title": "6- Ruling on an Imam forgetting to recite Surah Al-Fatihah",
+     "level": 2,
+     "number": 6,
+     "book_pages": [
+      13,
+      13
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/006-6-ruling-on-an-imam-forgetting-to-recite-surah-al-fatihah.mdx"
+    },
+    {
+     "title": "7- Ruling on the Imam who performed an extra Rak\\`ah",
+     "level": 2,
+     "number": 7,
+     "book_pages": [
+      13,
+      14
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/007-7-ruling-on-the-imam-who-performed-an-extra-rak-ah.mdx"
+    },
+    {
+     "title": "8- Ruling on an additional Rak\\`ah added to the Salah with regard to latecomers",
+     "level": 2,
+     "number": 8,
+     "book_pages": [
+      14,
+      16
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/008-8-ruling-on-an-additional-rak-ah-added-to-the-salah-with-reg.mdx"
+    },
+    {
+     "title": "9- Ruling on performing Sujud-ul-Sahw in Tarawih",
+     "level": 2,
+     "number": 9,
+     "book_pages": [
+      16,
+      17
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/009-9-ruling-on-performing-sujud-ul-sahw-in-tarawih.mdx"
+    },
+    {
+     "title": "10- Ruling on performing Sujud-ul-Sahw for making mistakes while reciting the Qur'an in Salah",
+     "level": 2,
+     "number": 10,
+     "book_pages": [
+      17,
+      17
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/010-10-ruling-on-performing-sujud-ul-sahw-for-making-mistakes-wh.mdx"
+    },
+    {
+     "title": "11- Ruling on the Salah of someone who is unsure whether they recited Surah Al-Fatihah or not",
+     "level": 2,
+     "number": 11,
+     "book_pages": [
+      18,
+      18
+     ],
+     "path": "003-chapter-on-sujud-ul-sahw/011-11-ruling-on-the-salah-of-someone-who-is-unsure-whether-they.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on supererogatory Prayer",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    19,
+    19
+   ],
+   "path": "004-chapter-on-supererogatory-prayer/index.mdx",
+   "children": [
+    {
+     "title": "12- The merit of supererogatory Prayer",
+     "level": 2,
+     "number": 12,
+     "book_pages": [
+      19,
+      19
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/001-12-the-merit-of-supererogatory-prayer.mdx"
+    },
+    {
+     "title": "13- Acts of worship are Tawqifiy",
+     "level": 2,
+     "number": 13,
+     "book_pages": [
+      20,
+      20
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/002-13-acts-of-worship-are-tawqifiy.mdx"
+    },
+    {
+     "title": "14- The merit of performing supererogatory prayers in Al-Haram",
+     "level": 2,
+     "number": 14,
+     "book_pages": [
+      21,
+      22
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/003-14-the-merit-of-performing-supererogatory-prayers-in-al-hara.mdx"
+    },
+    {
+     "title": "Offering supererogatory Salah at home is better",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      23,
+      23
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/004-offering-supererogatory-salah-at-home-is-better.mdx"
+    },
+    {
+     "title": "16- The best opinion regarding the number of Rak\\`ahs which make up Tarawih",
+     "level": 2,
+     "number": 16,
+     "book_pages": [
+      23,
+      25
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/005-16-the-best-opinion-regarding-the-number-of-rak-ahs-which-ma.mdx"
+    },
+    {
+     "title": "17- Ruling on offering Tarawih Prayer before seeing the new crescent of Ramadan",
+     "level": 2,
+     "number": 17,
+     "book_pages": [
+      26,
+      26
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/006-17-ruling-on-offering-tarawih-prayer-before-seeing-the-new-c.mdx"
+    },
+    {
+     "title": "18 - Ruling on offering Tarawih (special supererogatory night Prayer in Ramadan) Prayer",
+     "level": 2,
+     "number": 18,
+     "book_pages": [
+      26,
+      27
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/007-18-ruling-on-offering-tarawih-special-supererogatory-night-p.mdx"
+    },
+    {
+     "title": "19- Ruling on reciting Basmalah loudly in Tarawih Prayer",
+     "level": 2,
+     "number": 19,
+     "book_pages": [
+      27,
+      27
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/008-19-ruling-on-reciting-basmalah-loudly-in-tarawih-prayer.mdx"
+    },
+    {
+     "title": "20 - Merit of following the Imam until he finishes Tarawih Prayer",
+     "level": 2,
+     "number": 20,
+     "book_pages": [
+      28,
+      28
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/009-20-merit-of-following-the-imam-until-he-finishes-tarawih-pra.mdx"
+    },
+    {
+     "title": "The ruling on praying behind the Imam performing the Tarawih Prayer with intention to perform the \\`Isha' Prayer",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      29,
+      30
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/010-the-ruling-on-praying-behind-the-imam-performing-the-tarawih.mdx"
+    },
+    {
+     "title": "22 - Ruling on reciting the Qur'an in order during the Tarawih Prayer",
+     "level": 2,
+     "number": 22,
+     "book_pages": [
+      30,
+      31
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/011-22-ruling-on-reciting-the-quran-in-order-during-the-tarawih.mdx"
+    },
+    {
+     "title": "59- Ruling on reading invocations from a paper during Salah",
+     "level": 2,
+     "number": 59,
+     "book_pages": [
+      31,
+      31
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/012-59-ruling-on-reading-invocations-from-a-paper-during-salah.mdx"
+    },
+    {
+     "title": "24 - Ruling on Du\\`a' Khatm Al-Qur'an when finishing the entire Qur'an in Prayer",
+     "level": 2,
+     "number": 24,
+     "book_pages": [
+      32,
+      32
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/013-24-ruling-on-du-a-khatm-al-quran-when-finishing-the-entire-q.mdx"
+    },
+    {
+     "title": "25 - Ruling on making Qunut in Tarawih",
+     "level": 2,
+     "number": 25,
+     "book_pages": [
+      32,
+      33
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/014-25-ruling-on-making-qunut-in-tarawih.mdx"
+    },
+    {
+     "title": "26 - Ruling on Du\\`a' Khatm Al-Qur'an in Tarawih Prayer",
+     "level": 2,
+     "number": 26,
+     "book_pages": [
+      33,
+      34
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/015-26-ruling-on-du-a-khatm-al-quran-in-tarawih-prayer.mdx"
+    },
+    {
+     "title": "27 - Ruling on reciting Du\\`a' Khatm Al-Qur'an in Prayer",
+     "level": 2,
+     "number": 27,
+     "book_pages": [
+      34,
+      35
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/016-27-ruling-on-reciting-du-a-khatm-al-quran-in-prayer.mdx"
+    },
+    {
+     "title": "28 - Ruling on tranquility in Tarawih Prayer",
+     "level": 2,
+     "number": 28,
+     "book_pages": [
+      36,
+      37
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/017-28-ruling-on-tranquility-in-tarawih-prayer.mdx"
+    },
+    {
+     "title": "29- Ruling on offering four Rak\\`ahs with one Taslim in the Tarawih Prayer",
+     "level": 2,
+     "number": 29,
+     "book_pages": [
+      38,
+      39
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/018-29-ruling-on-offering-four-rak-ahs-with-one-taslim-in-the-ta.mdx"
+    },
+    {
+     "title": "30- Ruling on recitation from a printed copy of the Qur'an in the Tarawih Prayer",
+     "level": 2,
+     "number": 30,
+     "book_pages": [
+      39,
+      40
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/019-30-ruling-on-recitation-from-a-printed-copy-of-the-quran-in.mdx"
+    },
+    {
+     "title": "31- Ruling on pronouncing Istighfar and invoking blessings upon the Prophet (peace be upon him) during Salah",
+     "level": 2,
+     "number": 31,
+     "book_pages": [
+      41,
+      41
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/020-31-ruling-on-pronouncing-istighfar-and-invoking-blessings-up.mdx"
+    },
+    {
+     "title": "32- Sunnah regarding Du\\`a'-ul-Qunut",
+     "level": 2,
+     "number": 32,
+     "book_pages": [
+      41,
+      43
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/021-32-sunnah-regarding-du-a-ul-qunut.mdx"
+    },
+    {
+     "title": "33 - Ruling on raising one's hands and rubbing one's face after supererogatory Prayer",
+     "level": 2,
+     "number": 33,
+     "book_pages": [
+      43,
+      44
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/022-33-ruling-on-raising-ones-hands-and-rubbing-ones-face-after.mdx"
+    },
+    {
+     "title": "34- Ruling on remembrance of Allah in congregation between each two Rak\\`ahs of the Tarawih Prayer",
+     "level": 2,
+     "number": 34,
+     "book_pages": [
+      44,
+      45
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/023-34-ruling-on-remembrance-of-allah-in-congregation-between-ea.mdx"
+    },
+    {
+     "title": "35- Wisdom behind prolonging the Tarawih Prayer during the month of Ramadan",
+     "level": 2,
+     "number": 35,
+     "book_pages": [
+      45,
+      46
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/024-35-wisdom-behind-prolonging-the-tarawih-prayer-during-the-mo.mdx"
+    },
+    {
+     "title": "36- Ruling on offering the Witr after the Fajr Prayer",
+     "level": 2,
+     "number": 36,
+     "book_pages": [
+      46,
+      47
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/025-36-ruling-on-offering-the-witr-after-the-fajr-prayer.mdx"
+    },
+    {
+     "title": "37- Ruling on making up for the missed Witr",
+     "level": 2,
+     "number": 37,
+     "book_pages": [
+      47,
+      48
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/026-37-ruling-on-making-up-for-the-missed-witr.mdx"
+    },
+    {
+     "title": "38- Ruling on offering the Witr Prayer while traveling",
+     "level": 2,
+     "number": 38,
+     "book_pages": [
+      48,
+      49
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/027-38-ruling-on-offering-the-witr-prayer-while-traveling.mdx"
+    },
+    {
+     "title": "39- Ruling on offering the Witr Prayer and the two supererogatory Rak\\`ahs before the Fajr Prayer in Muzdalifah",
+     "level": 2,
+     "number": 39,
+     "book_pages": [
+      49,
+      50
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/028-39-ruling-on-offering-the-witr-prayer-and-the-two-supereroga.mdx"
+    },
+    {
+     "title": "40- Ruling on offering optional prayer in Muzdalifah",
+     "level": 2,
+     "number": 40,
+     "book_pages": [
+      50,
+      51
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/029-40-ruling-on-offering-optional-prayer-in-muzdalifah.mdx"
+    },
+    {
+     "title": "41- Ruling on raising hands in Witr Du\\`a'",
+     "level": 2,
+     "number": 41,
+     "book_pages": [
+      51,
+      51
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/030-41-ruling-on-raising-hands-in-witr-du-a.mdx"
+    },
+    {
+     "title": "42- Ruling on exaggeration in Qunut Du\\`a'",
+     "level": 2,
+     "number": 42,
+     "book_pages": [
+      51,
+      52
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/031-42-ruling-on-exaggeration-in-qunut-du-a.mdx"
+    },
+    {
+     "title": "43- Ruling on performing optional prayer for travelers and pilgrims in Mina",
+     "level": 2,
+     "number": 43,
+     "book_pages": [
+      52,
+      53
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/032-43-ruling-on-performing-optional-prayer-for-travelers-and-pi.mdx"
+    },
+    {
+     "title": "44- The supererogatory Salah before Zhuhr and \\`Asr Prayers are four Rak\\`ahs",
+     "level": 2,
+     "number": 44,
+     "book_pages": [
+      53,
+      55
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/033-44-the-supererogatory-salah-before-zhuhr-and-asr-prayers-are.mdx"
+    },
+    {
+     "title": "45- Ruling on offering the Sunnah Ratibah of \\`Isha' Prayer before Tarawih",
+     "level": 2,
+     "number": 45,
+     "book_pages": [
+      55,
+      56
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/034-45-ruling-on-offering-the-sunnah-ratibah-of-isha-prayer-befo.mdx"
+    },
+    {
+     "title": "46- The time of Salat-ul-Duha",
+     "level": 2,
+     "number": 46,
+     "book_pages": [
+      56,
+      57
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/035-46-the-time-of-salat-ul-duha.mdx"
+    },
+    {
+     "title": "47- The virtue of sitting after Fajr Prayer to remember Allah until sunrise and perform two Rak\\`ahs",
+     "level": 2,
+     "number": 47,
+     "book_pages": [
+      58,
+      58
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/036-47-the-virtue-of-sitting-after-fajr-prayer-to-remember-allah.mdx"
+    },
+    {
+     "title": "48- Ruling on Salat-ul-Duha",
+     "level": 2,
+     "number": 48,
+     "book_pages": [
+      58,
+      59
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/037-48-ruling-on-salat-ul-duha.mdx"
+    },
+    {
+     "title": "49- The Merits of Keeping up Salat-ul-Duha",
+     "level": 2,
+     "number": 49,
+     "book_pages": [
+      59,
+      61
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/038-49-the-merits-of-keeping-up-salat-ul-duha.mdx"
+    },
+    {
+     "title": "50- Ruling on offering Tahiyyat-ul-Masjid",
+     "level": 2,
+     "number": 50,
+     "book_pages": [
+      62,
+      62
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/039-50-ruling-on-offering-tahiyyat-ul-masjid.mdx"
+    },
+    {
+     "title": "51- Ruling on the Salah (Prayer) of Tahiyyat-ul-Masjid for a person praying in the courtyard of the Masjid",
+     "level": 2,
+     "number": 51,
+     "book_pages": [
+      62,
+      63
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/040-51-ruling-on-the-salah-prayer-of-tahiyyat-ul-masjid-for-a-pe.mdx"
+    },
+    {
+     "title": "52- Ruling on offering supererogatory Salah (prayer) while sitting down",
+     "level": 2,
+     "number": 52,
+     "book_pages": [
+      63,
+      64
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/041-52-ruling-on-offering-supererogatory-salah-prayer-while-sitt.mdx"
+    },
+    {
+     "title": "53- Ruling on offering Tahiyyat-ul-Masjid after \\`Asr prayer",
+     "level": 2,
+     "number": 53,
+     "book_pages": [
+      64,
+      65
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/042-53-ruling-on-offering-tahiyyat-ul-masjid-after-asr-prayer.mdx"
+    },
+    {
+     "title": "54- Ruling on Offering Tahiyyat Al-Masjid at Sunset",
+     "level": 2,
+     "number": 54,
+     "book_pages": [
+      65,
+      66
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/043-54-ruling-on-offering-tahiyyat-al-masjid-at-sunset.mdx"
+    },
+    {
+     "title": "55- A question about Tahiyyat-ul-Masjid",
+     "level": 2,
+     "number": 55,
+     "book_pages": [
+      66,
+      68
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/044-55-a-question-about-tahiyyat-ul-masjid.mdx"
+    },
+    {
+     "title": "56- Ruling on shaking hands after offering obligatory prayers",
+     "level": 2,
+     "number": 56,
+     "book_pages": [
+      68,
+      69
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/045-56-ruling-on-shaking-hands-after-offering-obligatory-prayers.mdx"
+    },
+    {
+     "title": "57- Salat-ul-Istikharah",
+     "level": 2,
+     "number": 57,
+     "book_pages": [
+      69,
+      70
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/046-57-salat-ul-istikharah.mdx"
+    },
+    {
+     "title": "58- Ruling on prostrating in the Sajdah of Surah \"Sad\" during Salah",
+     "level": 2,
+     "number": 58,
+     "book_pages": [
+      70,
+      71
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/047-58-ruling-on-prostrating-in-the-sajdah-of-surah-sad-during-s.mdx"
+    },
+    {
+     "title": "59- Times when Salah is prohibited",
+     "level": 2,
+     "number": 59,
+     "book_pages": [
+      71,
+      72
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/048-59-times-when-salah-is-prohibited.mdx"
+    },
+    {
+     "title": "60- Ruling on offering the Funeral Prayer on the deceased after burial during times when it is forbidden to offer prayer",
+     "level": 2,
+     "number": 60,
+     "book_pages": [
+      72,
+      73
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/049-60-ruling-on-offering-the-funeral-prayer-on-the-deceased-aft.mdx"
+    },
+    {
+     "title": "61- Ruling on making up for Sunnah Ratibah after \\`Asr Prayer",
+     "level": 2,
+     "number": 61,
+     "book_pages": [
+      73,
+      73
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/050-61-ruling-on-making-up-for-sunnah-ratibah-after-asr-prayer.mdx"
+    },
+    {
+     "title": "62- Ruling on commencing supererogatory Salah after the Iqamah for an obligatory Salah has been announced",
+     "level": 2,
+     "number": 62,
+     "book_pages": [
+      74,
+      74
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/051-62-ruling-on-commencing-supererogatory-salah-after-the-iqama.mdx"
+    },
+    {
+     "title": "63- The ruling on offering optional prayers at Al-Masjid Al-Haram after the obligatory \\`Asr Prayer",
+     "level": 2,
+     "number": 63,
+     "book_pages": [
+      75,
+      75
+     ],
+     "path": "004-chapter-on-supererogatory-prayer/052-63-the-ruling-on-offering-optional-prayers-at-al-masjid-al-h.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Imamate and rules of Masjids",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    76,
+    76
+   ],
+   "path": "005-chapter-on-imamate-and-rules-of-masjids/index.mdx",
+   "children": [
+    {
+     "title": "64- Is the prayer offered in the Masjids around the Ka\\`bah doubled in reward like a prayer performed in Al-Masjid Al-Haram?",
+     "level": 2,
+     "number": 64,
+     "book_pages": [
+      76,
+      80
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/001-64-is-the-prayer-offered-in-the-masjids-around-the-ka-bah-do.mdx"
+    },
+    {
+     "title": "65- Is the reward for Salah offered in Mas\\`a the same as the reward for Salah offered in Al-Masjid Al-Haram?",
+     "level": 2,
+     "number": 65,
+     "book_pages": [
+      80,
+      80
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/002-65-is-the-reward-for-salah-offered-in-mas-a-the-same-as-the.mdx"
+    },
+    {
+     "title": "66- Ruling on establishing a Masjid in the ground-floor of a residential building",
+     "level": 2,
+     "number": 66,
+     "book_pages": [
+      81,
+      81
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/003-66-ruling-on-establishing-a-masjid-in-the-ground-floor-of-a.mdx"
+    },
+    {
+     "title": "67- Ruling on building circular Masjids",
+     "level": 2,
+     "number": 67,
+     "book_pages": [
+      81,
+      82
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/004-67-ruling-on-building-circular-masjids.mdx"
+    },
+    {
+     "title": "68- Ruling on money that exceeds the needs of the Masjid",
+     "level": 2,
+     "number": 68,
+     "book_pages": [
+      82,
+      83
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/005-68-ruling-on-money-that-exceeds-the-needs-of-the-masjid.mdx"
+    },
+    {
+     "title": "69- Ruling on establishing buildings in the Masjid courtyard",
+     "level": 2,
+     "number": 69,
+     "book_pages": [
+      83,
+      84
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/006-69-ruling-on-establishing-buildings-in-the-masjid-courtyard.mdx"
+    },
+    {
+     "title": "70. The ruling on using stones from the building of an unused Masjid",
+     "level": 2,
+     "number": 70,
+     "book_pages": [
+      84,
+      89
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/007-70-the-ruling-on-using-stones-from-the-building-of-an-unused.mdx"
+    },
+    {
+     "title": "71- Ruling on announcing a lost object in the mosque",
+     "level": 2,
+     "number": 71,
+     "book_pages": [
+      89,
+      90
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/008-71-ruling-on-announcing-a-lost-object-in-the-mosque.mdx"
+    },
+    {
+     "title": "72- Smoking is forbidden and it is much more so within Masjids",
+     "level": 2,
+     "number": 72,
+     "book_pages": [
+      91,
+      92
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/009-72-smoking-is-forbidden-and-it-is-much-more-so-within-masjid.mdx"
+    },
+    {
+     "title": "73- Sins are doubled in the Haram of Makkah with regard to their extent of evil",
+     "level": 2,
+     "number": 73,
+     "book_pages": [
+      92,
+      92
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/010-73-sins-are-doubled-in-the-haram-of-makkah-with-regard-to-th.mdx"
+    },
+    {
+     "title": "74- Ruling on eating onions or smoking and then coming to the mosque",
+     "level": 2,
+     "number": 74,
+     "book_pages": [
+      93,
+      94
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/011-74-ruling-on-eating-onions-or-smoking-and-then-coming-to-the.mdx"
+    },
+    {
+     "title": "75- Ruling on offering prayer in a Musalla at work despite the presence of a nearby Masjid",
+     "level": 2,
+     "number": 75,
+     "book_pages": [
+      94,
+      96
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/012-75-ruling-on-offering-prayer-in-a-musalla-at-work-despite-th.mdx"
+    },
+    {
+     "title": "76- Virtue of Performing Salah at the Masjid of Ibn \\`Abbas (may Allah be pleased with him and his father), in At-Ta'if",
+     "level": 2,
+     "number": 76,
+     "book_pages": [
+      96,
+      96
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/013-76-virtue-of-performing-salah-at-the-masjid-of-ibn-abbas-may.mdx"
+    },
+    {
+     "title": "77- The merit of offering Salah in congregation",
+     "level": 2,
+     "number": 77,
+     "book_pages": [
+      97,
+      102
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/014-77-the-merit-of-offering-salah-in-congregation.mdx"
+    },
+    {
+     "title": "78- The obligation of offering Salah in congregation",
+     "level": 2,
+     "number": 78,
+     "book_pages": [
+      102,
+      105
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/015-78-the-obligation-of-offering-salah-in-congregation.mdx"
+    },
+    {
+     "title": "79 - Ruling on the virtue of offering Salah alone if one misses the congregational Salah",
+     "level": 2,
+     "number": 79,
+     "book_pages": [
+      106,
+      106
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/016-79-ruling-on-the-virtue-of-offering-salah-alone-if-one-misse.mdx"
+    },
+    {
+     "title": "80 - The obligation of regularly observing Salah with the congregation in the mosque",
+     "level": 2,
+     "number": 80,
+     "book_pages": [
+      107,
+      108
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/017-80-the-obligation-of-regularly-observing-salah-with-the-cong.mdx"
+    },
+    {
+     "title": "81. The ruling on offering Salah at home without a legitimate excuse",
+     "level": 2,
+     "number": 81,
+     "book_pages": [
+      108,
+      110
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/018-81-the-ruling-on-offering-salah-at-home-without-a-legitimate.mdx"
+    },
+    {
+     "title": "82 -Ruling On performing Prayer alone at home",
+     "level": 2,
+     "number": 82,
+     "book_pages": [
+      110,
+      111
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/019-82-ruling-on-performing-prayer-alone-at-home.mdx"
+    },
+    {
+     "title": "83 - An infirm aged person has a legal excuse to perform Salah at home",
+     "level": 2,
+     "number": 83,
+     "book_pages": [
+      112,
+      112
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/020-83-an-infirm-aged-person-has-a-legal-excuse-to-perform-salah.mdx"
+    },
+    {
+     "title": "84 - Explanation of the Imam's position on leading children, having reached age of discretion, prayer",
+     "level": 2,
+     "number": 84,
+     "book_pages": [
+      113,
+      114
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/021-84-explanation-of-the-imams-position-on-leading-children-hav.mdx"
+    },
+    {
+     "title": "85- The ruling on maintaining good ties with relatives who do not offer Salah with the congregation in the mosque",
+     "level": 2,
+     "number": 85,
+     "book_pages": [
+      114,
+      116
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/022-85-the-ruling-on-maintaining-good-ties-with-relatives-who-do.mdx"
+    },
+    {
+     "title": "86- The ruling on neglecting Fajr prayer",
+     "level": 2,
+     "number": 86,
+     "book_pages": [
+      117,
+      121
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/023-86-the-ruling-on-neglecting-fajr-prayer.mdx"
+    },
+    {
+     "title": "87- Ruling on abandoning congregational Salah on the pretext of unclean clothes",
+     "level": 2,
+     "number": 87,
+     "book_pages": [
+      121,
+      122
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/024-87-ruling-on-abandoning-congregational-salah-on-the-pretext.mdx"
+    },
+    {
+     "title": "88- Description of how to stand in rows for Salah",
+     "level": 2,
+     "number": 88,
+     "book_pages": [
+      122,
+      123
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/025-88-description-of-how-to-stand-in-rows-for-salah.mdx"
+    },
+    {
+     "title": "89- Issue on straightening the rows in Salah",
+     "level": 2,
+     "number": 89,
+     "book_pages": [
+      123,
+      124
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/026-89-issue-on-straightening-the-rows-in-salah.mdx"
+    },
+    {
+     "title": "90- The obligation of completing the rows",
+     "level": 2,
+     "number": 90,
+     "book_pages": [
+      124,
+      125
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/027-90-the-obligation-of-completing-the-rows.mdx"
+    },
+    {
+     "title": "91- The virtue of perfuming oneself for Salah",
+     "level": 2,
+     "number": 91,
+     "book_pages": [
+      125,
+      125
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/028-91-the-virtue-of-perfuming-oneself-for-salah.mdx"
+    },
+    {
+     "title": "92- Ruling on a woman passing in front of praying person",
+     "level": 2,
+     "number": 92,
+     "book_pages": [
+      126,
+      126
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/029-92-ruling-on-a-woman-passing-in-front-of-praying-person.mdx"
+    },
+    {
+     "title": "93- It is obligatory upon Imams to pray as the Prophet (peace be upon him) used to pray",
+     "level": 2,
+     "number": 93,
+     "book_pages": [
+      126,
+      129
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/030-93-it-is-obligatory-upon-imams-to-pray-as-the-prophet-peace.mdx"
+    },
+    {
+     "title": "94- Warning against an Imam's embellishing his voice when reciting the Qur'an for the sake of gaining people's praise",
+     "level": 2,
+     "number": 94,
+     "book_pages": [
+      129,
+      131
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/031-94-warning-against-an-imams-embellishing-his-voice-when-reci.mdx"
+    },
+    {
+     "title": "95- Ruling on an Imam's delegating another Imam",
+     "level": 2,
+     "number": 95,
+     "book_pages": [
+      132,
+      132
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/032-95-ruling-on-an-imams-delegating-another-imam.mdx"
+    },
+    {
+     "title": "96- Ruling on praying behind an Imam who does not proficient in reciting the Qur'an",
+     "level": 2,
+     "number": 96,
+     "book_pages": [
+      133,
+      133
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/033-96-ruling-on-praying-behind-an-imam-who-does-not-proficient.mdx"
+    },
+    {
+     "title": "97- Ruling on praying behind who attends celebrations for Awliya'",
+     "level": 2,
+     "number": 97,
+     "book_pages": [
+      134,
+      136
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/034-97-ruling-on-praying-behind-who-attends-celebrations-for-awl.mdx"
+    },
+    {
+     "title": "98- Ruling on offering Salah being led by an Imam who is juggler",
+     "level": 2,
+     "number": 98,
+     "book_pages": [
+      136,
+      137
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/035-98-ruling-on-offering-salah-being-led-by-an-imam-who-is-jugg.mdx"
+    },
+    {
+     "title": "99- Ruling on praying behind who beseeches others beside Allah for help",
+     "level": 2,
+     "number": 99,
+     "book_pages": [
+      138,
+      138
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/036-99-ruling-on-praying-behind-who-beseeches-others-beside-alla.mdx"
+    },
+    {
+     "title": "100- Ruling on offering Salah behind an Imam who shaves his beard",
+     "level": 2,
+     "number": 100,
+     "book_pages": [
+      139,
+      142
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/037-100-ruling-on-offering-salah-behind-an-imam-who-shaves-his-b.mdx"
+    },
+    {
+     "title": "101- Ruling on praying behind an Imam who is a smoker",
+     "level": 2,
+     "number": 101,
+     "book_pages": [
+      142,
+      143
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/038-101-ruling-on-praying-behind-an-imam-who-is-a-smoker.mdx"
+    },
+    {
+     "title": "102- Ruling on a Ma'mum who forgets to recite Surah Al-Fatihah",
+     "level": 2,
+     "number": 102,
+     "book_pages": [
+      143,
+      144
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/039-102-ruling-on-a-mamum-who-forgets-to-recite-surah-al-fatihah.mdx"
+    },
+    {
+     "title": "103- The obligation to follow the Imam in Salah",
+     "level": 2,
+     "number": 103,
+     "book_pages": [
+      144,
+      144
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/040-103-the-obligation-to-follow-the-imam-in-salah.mdx"
+    },
+    {
+     "title": "104- Ruling on rushing and running to catch the Salah",
+     "level": 2,
+     "number": 104,
+     "book_pages": [
+      145,
+      147
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/041-104-ruling-on-rushing-and-running-to-catch-the-salah.mdx"
+    },
+    {
+     "title": "105- Explanation of the Hadith:",
+     "level": 2,
+     "number": 105,
+     "book_pages": [
+      148,
+      149
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/042-105-explanation-of-the-hadith.mdx"
+    },
+    {
+     "title": "106- Ruling on reciting Du\\`a'-ul-Istiftah and Al-Fatihah when joining the Imam while he is bowing",
+     "level": 2,
+     "number": 106,
+     "book_pages": [
+      149,
+      150
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/043-106-ruling-on-reciting-du-a-ul-istiftah-and-al-fatihah-when.mdx"
+    },
+    {
+     "title": "107- The part of congregational Salah caught by a latecomer is considered the first part of their prayer",
+     "level": 2,
+     "number": 107,
+     "book_pages": [
+      150,
+      150
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/044-107-the-part-of-congregational-salah-caught-by-a-latecomer-i.mdx"
+    },
+    {
+     "title": "108- Ruling on the Imam prolonging Ruku\\` to give a chance to latecomers",
+     "level": 2,
+     "number": 108,
+     "book_pages": [
+      151,
+      151
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/045-108-ruling-on-the-imam-prolonging-ruku-to-give-a-chance-to-l.mdx"
+    },
+    {
+     "title": "109- The action prescribed for a latecomer who joins Salah while the Imam is still bowing",
+     "level": 2,
+     "number": 109,
+     "book_pages": [
+      151,
+      152
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/046-109-the-action-prescribed-for-a-latecomer-who-joins-salah-wh.mdx"
+    },
+    {
+     "title": "110- The ruling when the Imam bends for Ruku\\` before a latecomer completes Al-Fatihah",
+     "level": 2,
+     "number": 110,
+     "book_pages": [
+      152,
+      153
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/047-110-the-ruling-when-the-imam-bends-for-ruku-before-a-latecom.mdx"
+    },
+    {
+     "title": "111- Ruling on reciting Al-Fatihah behind the Imam in Jahri Salah",
+     "level": 2,
+     "number": 111,
+     "book_pages": [
+      153,
+      154
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/048-111-ruling-on-reciting-al-fatihah-behind-the-imam-in-jahri-s.mdx"
+    },
+    {
+     "title": "112- Ruling on one who joins Salah while the Imam is in the Ruku\\` position",
+     "level": 2,
+     "number": 112,
+     "book_pages": [
+      154,
+      155
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/049-112-ruling-on-one-who-joins-salah-while-the-imam-is-in-the-r.mdx"
+    },
+    {
+     "title": "113- What should one praying individually do if a congregational Salah begins?",
+     "level": 2,
+     "number": 113,
+     "book_pages": [
+      155,
+      156
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/050-113-what-should-one-praying-individually-do-if-a-congregatio.mdx"
+    },
+    {
+     "title": "114- Ruling on reciting Al-Fatihah behind the Imam in Sirri Salah",
+     "level": 2,
+     "number": 114,
+     "book_pages": [
+      157,
+      157
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/051-114-ruling-on-reciting-al-fatihah-behind-the-imam-in-sirri-s.mdx"
+    },
+    {
+     "title": "115- Ruling on joining one praying individually",
+     "level": 2,
+     "number": 115,
+     "book_pages": [
+      157,
+      158
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/052-115-ruling-on-joining-one-praying-individually.mdx"
+    },
+    {
+     "title": "116- Ruling on reciting Al-Fatihah in Jahri Salah",
+     "level": 2,
+     "number": 116,
+     "book_pages": [
+      159,
+      160
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/053-116-ruling-on-reciting-al-fatihah-in-jahri-salah.mdx"
+    },
+    {
+     "title": "117- Ruling on joining \\`Isha' congregational Prayer with the intention of offering Maghrib Prayer",
+     "level": 2,
+     "number": 117,
+     "book_pages": [
+      160,
+      161
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/054-117-ruling-on-joining-isha-congregational-prayer-with-the-in.mdx"
+    },
+    {
+     "title": "118- Ruling on joining one completing his Salah after the Imam has concluded the Salah",
+     "level": 2,
+     "number": 118,
+     "book_pages": [
+      162,
+      163
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/055-118-ruling-on-joining-one-completing-his-salah-after-the-ima.mdx"
+    },
+    {
+     "title": "119- Ruling on a traveler praying behind a resident Imam",
+     "level": 2,
+     "number": 119,
+     "book_pages": [
+      163,
+      163
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/056-119-ruling-on-a-traveler-praying-behind-a-resident-imam.mdx"
+    },
+    {
+     "title": "120- The part a latecomer prays along with the Imam is considered the beginning of his Salah while the part he makes up for is the last",
+     "level": 2,
+     "number": 120,
+     "book_pages": [
+      164,
+      164
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/057-120-the-part-a-latecomer-prays-along-with-the-imam-is-consid.mdx"
+    },
+    {
+     "title": "121- Ruling on following the Imam if he stands for a fifth Rak\\`ah",
+     "level": 2,
+     "number": 121,
+     "book_pages": [
+      165,
+      165
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/058-121-ruling-on-following-the-imam-if-he-stands-for-a-fifth-ra.mdx"
+    },
+    {
+     "title": "122- Ruling on a child leading Salah",
+     "level": 2,
+     "number": 122,
+     "book_pages": [
+      165,
+      166
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/059-122-ruling-on-a-child-leading-salah.mdx"
+    },
+    {
+     "title": "123- Ruling on a traveler praying behind one performing a supererogatory Salah",
+     "level": 2,
+     "number": 123,
+     "book_pages": [
+      166,
+      167
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/060-123-ruling-on-a-traveler-praying-behind-one-performing-a-sup.mdx"
+    },
+    {
+     "title": "124- Ruling on echoing the voice of the Imam in Al-Masjid Al-Haram",
+     "level": 2,
+     "number": 124,
+     "book_pages": [
+      167,
+      169
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/061-124-ruling-on-echoing-the-voice-of-the-imam-in-al-masjid-al.mdx"
+    },
+    {
+     "title": "125- Ruling on a worshipper who bows while the Imam is performing Sujud-ul-Tilawah",
+     "level": 2,
+     "number": 125,
+     "book_pages": [
+      169,
+      170
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/062-125-ruling-on-a-worshipper-who-bows-while-the-imam-is-perfor.mdx"
+    },
+    {
+     "title": "126- The Islamically prescribed way for Du\\`a' after obligatory Salah",
+     "level": 2,
+     "number": 126,
+     "book_pages": [
+      170,
+      171
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/063-126-the-islamically-prescribed-way-for-du-a-after-obligatory.mdx"
+    },
+    {
+     "title": "127- Ruling on prohibiting the poor from begging in the Masjid",
+     "level": 2,
+     "number": 127,
+     "book_pages": [
+      172,
+      172
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/064-127-ruling-on-prohibiting-the-poor-from-begging-in-the-masji.mdx"
+    },
+    {
+     "title": "128- Ruling on stepping forward to lead the Salah in the presence of the regular Imam",
+     "level": 2,
+     "number": 128,
+     "book_pages": [
+      172,
+      173
+     ],
+     "path": "005-chapter-on-imamate-and-rules-of-masjids/065-128-ruling-on-stepping-forward-to-lead-the-salah-in-the-pres.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on the way to perform Salah by people having legal excuses",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    174,
+    174
+   ],
+   "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/index.mdx",
+   "children": [
+    {
+     "title": "129- Explaining the manner in which the sick should purify themselves and perform their Salahs",
+     "level": 2,
+     "number": 129,
+     "book_pages": [
+      174,
+      176
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/001-129-explaining-the-manner-in-which-the-sick-should-purify-th.mdx"
+    },
+    {
+     "title": "130- Ruling on an ill person combining two Salahs",
+     "level": 2,
+     "number": 130,
+     "book_pages": [
+      176,
+      180
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/002-130-ruling-on-an-ill-person-combining-two-salahs.mdx"
+    },
+    {
+     "title": "131- Distance in which shortening Salah is allowed",
+     "level": 2,
+     "number": 131,
+     "book_pages": [
+      181,
+      184
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/003-131-distance-in-which-shortening-salah-is-allowed.mdx"
+    },
+    {
+     "title": "132- The period during which travelers may shorten Salah",
+     "level": 2,
+     "number": 132,
+     "book_pages": [
+      184,
+      184
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/004-132-the-period-during-which-travelers-may-shorten-salah.mdx"
+    },
+    {
+     "title": "133 - Ruling on shortening Salah and not observing Sawm during travel",
+     "level": 2,
+     "number": 133,
+     "book_pages": [
+      185,
+      187
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/005-133-ruling-on-shortening-salah-and-not-observing-sawm-during.mdx"
+    },
+    {
+     "title": "134- Performing obligatory Salahs on a plane while sitting",
+     "level": 2,
+     "number": 134,
+     "book_pages": [
+      188,
+      189
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/006-134-performing-obligatory-salahs-on-a-plane-while-sitting.mdx"
+    },
+    {
+     "title": "135- Shortening Salah by those who travel daily",
+     "level": 2,
+     "number": 135,
+     "book_pages": [
+      190,
+      190
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/007-135-shortening-salah-by-those-who-travel-daily.mdx"
+    },
+    {
+     "title": "136- Shortening Prayers while Traveling",
+     "level": 2,
+     "number": 136,
+     "book_pages": [
+      191,
+      191
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/008-136-shortening-prayers-while-traveling.mdx"
+    },
+    {
+     "title": "137- Prayer of the Traveler by Train",
+     "level": 2,
+     "number": 137,
+     "book_pages": [
+      192,
+      192
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/009-137-prayer-of-the-traveler-by-train.mdx"
+    },
+    {
+     "title": "138- Combining Two Prayers by a Traveler",
+     "level": 2,
+     "number": 138,
+     "book_pages": [
+      193,
+      193
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/010-138-combining-two-prayers-by-a-traveler.mdx"
+    },
+    {
+     "title": "139- Adhkar when combining Salah",
+     "level": 2,
+     "number": 139,
+     "book_pages": [
+      194,
+      194
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/011-139-adhkar-when-combining-salah.mdx"
+    },
+    {
+     "title": "140- Making up for Five Obligatory Daily Prayers in order",
+     "level": 2,
+     "number": 140,
+     "book_pages": [
+      194,
+      195
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/012-140-making-up-for-five-obligatory-daily-prayers-in-order.mdx"
+    },
+    {
+     "title": "141- Shortening and Combining Prayers by Pilgrims in Makkah",
+     "level": 2,
+     "number": 141,
+     "book_pages": [
+      195,
+      196
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/013-141-shortening-and-combining-prayers-by-pilgrims-in-makkah.mdx"
+    },
+    {
+     "title": "142- Shortening of Prayers by Pilgrims in Makkah",
+     "level": 2,
+     "number": 142,
+     "book_pages": [
+      197,
+      198
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/014-142-shortening-of-prayers-by-pilgrims-in-makkah.mdx"
+    },
+    {
+     "title": "143- Shortening Maghrib Prayer",
+     "level": 2,
+     "number": 143,
+     "book_pages": [
+      198,
+      198
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/015-143-shortening-maghrib-prayer.mdx"
+    },
+    {
+     "title": "144- Performing Complete Prayers by Pilgrim's while fulfilling the Rites of Hajj",
+     "level": 2,
+     "number": 144,
+     "book_pages": [
+      199,
+      199
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/016-144-performing-complete-prayers-by-pilgrims-while-fulfilling.mdx"
+    },
+    {
+     "title": "145- Shortening Prayers by Pilgrims",
+     "level": 2,
+     "number": 145,
+     "book_pages": [
+      199,
+      200
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/017-145-shortening-prayers-by-pilgrims.mdx"
+    },
+    {
+     "title": "146- Friday Prayer by Pilgrims",
+     "level": 2,
+     "number": 146,
+     "book_pages": [
+      201,
+      201
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/018-146-friday-prayer-by-pilgrims.mdx"
+    },
+    {
+     "title": "147- Shortening Prayers by Travelers if they settle in Makkah more than four days",
+     "level": 2,
+     "number": 147,
+     "book_pages": [
+      201,
+      202
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/019-147-shortening-prayers-by-travelers-if-they-settle-in-makkah.mdx"
+    },
+    {
+     "title": "148- Pilgrims' Prayer in Mina is the Recommended Act as the Sunnah dictates",
+     "level": 2,
+     "number": 148,
+     "book_pages": [
+      202,
+      202
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/020-148-pilgrims-prayer-in-mina-is-the-recommended-act-as-the-su.mdx"
+    },
+    {
+     "title": "149- Traveler's Shortening Prayers when Residing for a short while at a Destination",
+     "level": 2,
+     "number": 149,
+     "book_pages": [
+      203,
+      204
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/021-149-travelers-shortening-prayers-when-residing-for-a-short-w.mdx"
+    },
+    {
+     "title": "150- Shortening Prayers for Non-Pilgrims",
+     "level": 2,
+     "number": 150,
+     "book_pages": [
+      204,
+      205
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/022-150-shortening-prayers-for-non-pilgrims.mdx"
+    },
+    {
+     "title": "151- Remembrance of Allah after Offering Prayers while Traveling",
+     "level": 2,
+     "number": 151,
+     "book_pages": [
+      205,
+      207
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/023-151-remembrance-of-allah-after-offering-prayers-while-travel.mdx"
+    },
+    {
+     "title": "152- Shortening Salah in Mina: a ruling applicable generally to all Hajjis",
+     "level": 2,
+     "number": 152,
+     "book_pages": [
+      207,
+      209
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/024-152-shortening-salah-in-mina-a-ruling-applicable-generally-t.mdx"
+    },
+    {
+     "title": "153- Combining Prayers while Traveling",
+     "level": 2,
+     "number": 153,
+     "book_pages": [
+      209,
+      209
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/025-153-combining-prayers-while-traveling.mdx"
+    },
+    {
+     "title": "154- Prayers in Mina and during At-Tashreeq Days",
+     "level": 2,
+     "number": 154,
+     "book_pages": [
+      210,
+      211
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/026-154-prayers-in-mina-and-during-at-tashreeq-days.mdx"
+    },
+    {
+     "title": "155- Shortening Prayers when traveling for a month",
+     "level": 2,
+     "number": 155,
+     "book_pages": [
+      211,
+      212
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/027-155-shortening-prayers-when-traveling-for-a-month.mdx"
+    },
+    {
+     "title": "156- Shortening Prayers by Travelers when Returning Home after Prayer Time",
+     "level": 2,
+     "number": 156,
+     "book_pages": [
+      212,
+      212
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/028-156-shortening-prayers-by-travelers-when-returning-home-afte.mdx"
+    },
+    {
+     "title": "157- Combining Prayers when Stopping at a Place during Traveling",
+     "level": 2,
+     "number": 157,
+     "book_pages": [
+      213,
+      213
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/029-157-combining-prayers-when-stopping-at-a-place-during-travel.mdx"
+    },
+    {
+     "title": "158- Advanced or Delayed Combining of Prayers",
+     "level": 2,
+     "number": 158,
+     "book_pages": [
+      214,
+      214
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/030-158-advanced-or-delayed-combining-of-prayers.mdx"
+    },
+    {
+     "title": "159- Traveler's combining Jumu\\`ah and \\`Asr Prayers",
+     "level": 2,
+     "number": 159,
+     "book_pages": [
+      215,
+      215
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/031-159-travelers-combining-jumu-ah-and-asr-prayers.mdx"
+    },
+    {
+     "title": "160- Shortening Salah behind a resident Imam",
+     "level": 2,
+     "number": 160,
+     "book_pages": [
+      215,
+      216
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/032-160-shortening-salah-behind-a-resident-imam.mdx"
+    },
+    {
+     "title": "116- Traveler's shortening Salah behind a resident Imam",
+     "level": 2,
+     "number": 116,
+     "book_pages": [
+      216,
+      217
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/033-116-travelers-shortening-salah-behind-a-resident-imam.mdx"
+    },
+    {
+     "title": "162- Traveler's offering Prayers behind a Resident",
+     "level": 2,
+     "number": 162,
+     "book_pages": [
+      217,
+      220
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/034-162-travelers-offering-prayers-behind-a-resident.mdx"
+    },
+    {
+     "title": "163- Combining prayers then delaying the journey",
+     "level": 2,
+     "number": 163,
+     "book_pages": [
+      220,
+      221
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/035-163-combining-prayers-then-delaying-the-journey.mdx"
+    },
+    {
+     "title": "164- Traveler offering prayers missed at residence",
+     "level": 2,
+     "number": 164,
+     "book_pages": [
+      221,
+      222
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/036-164-traveler-offering-prayers-missed-at-residence.mdx"
+    },
+    {
+     "title": "165- Combining Maghrib and \\`Isha' Prayers during rainfall",
+     "level": 2,
+     "number": 165,
+     "book_pages": [
+      222,
+      222
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/037-165-combining-maghrib-and-isha-prayers-during-rainfall.mdx"
+    },
+    {
+     "title": "166- Combining Prayers Due to Heavy Rain",
+     "level": 2,
+     "number": 166,
+     "book_pages": [
+      223,
+      224
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/038-166-combining-prayers-due-to-heavy-rain.mdx"
+    },
+    {
+     "title": "167- Combining Dhuhr and 'Asr Due to Heavy Rain",
+     "level": 2,
+     "number": 167,
+     "book_pages": [
+      224,
+      224
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/039-167-combining-dhuhr-and-asr-due-to-heavy-rain.mdx"
+    },
+    {
+     "title": "168- Combining Two Prayers With no Excuse of Illness or Heavy Rain",
+     "level": 2,
+     "number": 168,
+     "book_pages": [
+      225,
+      225
+     ],
+     "path": "006-chapter-on-the-way-to-perform-salah-by-people-having-legal-e/040-168-combining-two-prayers-with-no-excuse-of-illness-or-heavy.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of Fear Prayer",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    226,
+    226
+   ],
+   "path": "007-book-of-fear-prayer/index.mdx",
+   "children": [
+    {
+     "title": "169- Ruling on the Fear Prayer",
+     "level": 2,
+     "number": 169,
+     "book_pages": [
+      226,
+      229
+     ],
+     "path": "007-book-of-fear-prayer/001-169-ruling-on-the-fear-prayer.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of Friday Prayer",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    230,
+    230
+   ],
+   "path": "008-book-of-friday-prayer/index.mdx",
+   "children": [
+    {
+     "title": "170- Minimum Number of Worshippers for the Friday Prayer",
+     "level": 2,
+     "number": 170,
+     "book_pages": [
+      230,
+      233
+     ],
+     "path": "008-book-of-friday-prayer/001-170-minimum-number-of-worshippers-for-the-friday-prayer.mdx"
+    },
+    {
+     "title": "171- Settling down as a Condition for the Obligation of the Friday Prayer",
+     "level": 2,
+     "number": 171,
+     "book_pages": [
+      234,
+      234
+     ],
+     "path": "008-book-of-friday-prayer/002-171-settling-down-as-a-condition-for-the-obligation-of-the-f.mdx"
+    },
+    {
+     "title": "172- Offering Friday Prayer by Temporary Residents",
+     "level": 2,
+     "number": 172,
+     "book_pages": [
+      234,
+      235
+     ],
+     "path": "008-book-of-friday-prayer/003-172-offering-friday-prayer-by-temporary-residents.mdx"
+    },
+    {
+     "title": "173- Travelers Leaving Combining Prayers and Friday Prayer when Staying in for a while",
+     "level": 2,
+     "number": 173,
+     "book_pages": [
+      236,
+      238
+     ],
+     "path": "008-book-of-friday-prayer/004-173-travelers-leaving-combining-prayers-and-friday-prayer-wh.mdx"
+    },
+    {
+     "title": "174- Some Rulings on the Friday Prayer",
+     "level": 2,
+     "number": 174,
+     "book_pages": [
+      239,
+      239
+     ],
+     "path": "008-book-of-friday-prayer/005-174-some-rulings-on-the-friday-prayer.mdx"
+    },
+    {
+     "title": "175- Time of Taking Ritual Shower for Friday Prayer",
+     "level": 2,
+     "number": 175,
+     "book_pages": [
+      240,
+      240
+     ],
+     "path": "008-book-of-friday-prayer/006-175-time-of-taking-ritual-shower-for-friday-prayer.mdx"
+    },
+    {
+     "title": "176- Virtue of First Row in Congregational Prayer and Nearness to the Imam",
+     "level": 2,
+     "number": 176,
+     "book_pages": [
+      240,
+      241
+     ],
+     "path": "008-book-of-friday-prayer/007-176-virtue-of-first-row-in-congregational-prayer-and-nearnes.mdx"
+    },
+    {
+     "title": "177- Raising Voices with Supplication During the Sermon",
+     "level": 2,
+     "number": 177,
+     "book_pages": [
+      242,
+      244
+     ],
+     "path": "008-book-of-friday-prayer/008-177-raising-voices-with-supplication-during-the-sermon.mdx"
+    },
+    {
+     "title": "178- Raising Hands in Supplication During The Sermon",
+     "level": 2,
+     "number": 178,
+     "book_pages": [
+      244,
+      246
+     ],
+     "path": "008-book-of-friday-prayer/009-178-raising-hands-in-supplication-during-the-sermon.mdx"
+    },
+    {
+     "title": "179- Talking While the Imam is Delivering the Sermon",
+     "level": 2,
+     "number": 179,
+     "book_pages": [
+      247,
+      247
+     ],
+     "path": "008-book-of-friday-prayer/010-179-talking-while-the-imam-is-delivering-the-sermon.mdx"
+    },
+    {
+     "title": "180- Supplication During the Friday Sermon",
+     "level": 2,
+     "number": 180,
+     "book_pages": [
+      248,
+      249
+     ],
+     "path": "008-book-of-friday-prayer/011-180-supplication-during-the-friday-sermon.mdx"
+    },
+    {
+     "title": "181- Raising Hands for Supplication During the Friday Sermon",
+     "level": 2,
+     "number": 181,
+     "book_pages": [
+      249,
+      252
+     ],
+     "path": "008-book-of-friday-prayer/012-181-raising-hands-for-supplication-during-the-friday-sermon.mdx"
+    },
+    {
+     "title": "182- Awakening One Who is Overtaken by Sleep During the Friday Sermon",
+     "level": 2,
+     "number": 182,
+     "book_pages": [
+      252,
+      253
+     ],
+     "path": "008-book-of-friday-prayer/013-182-awakening-one-who-is-overtaken-by-sleep-during-the-frida.mdx"
+    },
+    {
+     "title": "183- Sending Blessings Upon the Prophet Muhammad During the Sermon",
+     "level": 2,
+     "number": 183,
+     "book_pages": [
+      253,
+      254
+     ],
+     "path": "008-book-of-friday-prayer/014-183-sending-blessings-upon-the-prophet-muhammad-during-the-s.mdx"
+    },
+    {
+     "title": "184- Delivering Sermon and Leading Prayer Without Wearing a Head Cover",
+     "level": 2,
+     "number": 184,
+     "book_pages": [
+      254,
+      255
+     ],
+     "path": "008-book-of-friday-prayer/015-184-delivering-sermon-and-leading-prayer-without-wearing-a-h.mdx"
+    },
+    {
+     "title": "185- Preaching and Adminition Prior to the Friday Sermon",
+     "level": 2,
+     "number": 185,
+     "book_pages": [
+      255,
+      256
+     ],
+     "path": "008-book-of-friday-prayer/016-185-preaching-and-adminition-prior-to-the-friday-sermon.mdx"
+    },
+    {
+     "title": "186- The Duty of Praising Allah And Sending Blessings Upon The Prophet During the Friday Sermon",
+     "level": 2,
+     "number": 186,
+     "book_pages": [
+      256,
+      257
+     ],
+     "path": "008-book-of-friday-prayer/017-186-the-duty-of-praising-allah-and-sending-blessings-upon-th.mdx"
+    },
+    {
+     "title": "187- Accepting Salary for only Leading Friday Prayers",
+     "level": 2,
+     "number": 187,
+     "book_pages": [
+      258,
+      259
+     ],
+     "path": "008-book-of-friday-prayer/018-187-accepting-salary-for-only-leading-friday-prayers.mdx"
+    },
+    {
+     "title": "188- Time for Women to Offer Dhuhr Prayer On Friday",
+     "level": 2,
+     "number": 188,
+     "book_pages": [
+      259,
+      259
+     ],
+     "path": "008-book-of-friday-prayer/019-188-time-for-women-to-offer-dhuhr-prayer-on-friday.mdx"
+    },
+    {
+     "title": "Ruling on permitting those who perform Salat-ul-\\`Eid not to offer Jumu\\`ah and Zhuhr Prayers (when \\`Eid occurs on Friday)",
+     "level": 2,
+     "number": null,
+     "book_pages": [
+      260,
+      263
+     ],
+     "path": "008-book-of-friday-prayer/020-ruling-on-permitting-those-who-perform-salat-ul-eid-not-to-o.mdx"
+    },
+    {
+     "title": "190 - Reading Surat As-Sajdah and Al-Insan in Friday's Fajr prayer",
+     "level": 2,
+     "number": 190,
+     "book_pages": [
+      264,
+      264
+     ],
+     "path": "008-book-of-friday-prayer/021-190-reading-surat-as-sajdah-and-al-insan-in-fridays-fajr-pra.mdx"
+    },
+    {
+     "title": "191- Consistency in Reciting Surahs Al-A'la and Al-Ghashiyah in Friday Prayer",
+     "level": 2,
+     "number": 191,
+     "book_pages": [
+      264,
+      265
+     ],
+     "path": "008-book-of-friday-prayer/022-191-consistency-in-reciting-surahs-al-ala-and-al-ghashiyah-i.mdx"
+    },
+    {
+     "title": "192- Reciting the Qur'an for the Congregation Prior to Friday Prayer",
+     "level": 2,
+     "number": 192,
+     "book_pages": [
+      266,
+      267
+     ],
+     "path": "008-book-of-friday-prayer/023-192-reciting-the-quran-for-the-congregation-prior-to-friday.mdx"
+    },
+    {
+     "title": "193- Imam Falling Sick During the Friday Sermon and inability to administer the Prayer",
+     "level": 2,
+     "number": 193,
+     "book_pages": [
+      267,
+      268
+     ],
+     "path": "008-book-of-friday-prayer/024-193-imam-falling-sick-during-the-friday-sermon-and-inability.mdx"
+    },
+    {
+     "title": "194- Jumu\\`ah Prayer should not followed immediately by a subsequent Salah",
+     "level": 2,
+     "number": 194,
+     "book_pages": [
+      268,
+      269
+     ],
+     "path": "008-book-of-friday-prayer/025-194-jumu-ah-prayer-should-not-followed-immediately-by-a-subs.mdx"
+    },
+    {
+     "title": "195- Recommended Supererogatory Prayer Following Friday Prayer",
+     "level": 2,
+     "number": 195,
+     "book_pages": [
+      269,
+      270
+     ],
+     "path": "008-book-of-friday-prayer/026-195-recommended-supererogatory-prayer-following-friday-praye.mdx"
+    },
+    {
+     "title": "196- Virtue of Staying in the Mosque after 'Asr on Friday",
+     "level": 2,
+     "number": 196,
+     "book_pages": [
+      270,
+      273
+     ],
+     "path": "008-book-of-friday-prayer/027-196-virtue-of-staying-in-the-mosque-after-asr-on-friday.mdx"
+    },
+    {
+     "title": "197- Performing Friday Prayer in Mina",
+     "level": 2,
+     "number": 197,
+     "book_pages": [
+      274,
+      274
+     ],
+     "path": "008-book-of-friday-prayer/028-197-performing-friday-prayer-in-mina.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Book of the Two 'Eids Prayers",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    275,
+    275
+   ],
+   "path": "009-book-of-the-two-eids-prayers/index.mdx",
+   "children": [
+    {
+     "title": "198- Places of Performing the 'Eid Prayer Are Not Governed by the Same Rules for Mosques",
+     "level": 2,
+     "number": 198,
+     "book_pages": [
+      275,
+      276
+     ],
+     "path": "009-book-of-the-two-eids-prayers/001-198-places-of-performing-the-eid-prayer-are-not-governed-by.mdx"
+    },
+    {
+     "title": "199- A Woman Leading Women in 'Eid Prayer",
+     "level": 2,
+     "number": 199,
+     "book_pages": [
+      277,
+      277
+     ],
+     "path": "009-book-of-the-two-eids-prayers/002-199-a-woman-leading-women-in-eid-prayer.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Chapter on Salat-ul-Kusuf",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    278,
+    278
+   ],
+   "path": "010-chapter-on-salat-ul-kusuf/index.mdx",
+   "children": [
+    {
+     "title": "200- Sighting the new moon should be acted upon if legally confirmed",
+     "level": 2,
+     "number": 200,
+     "book_pages": [
+      278,
+      287
+     ],
+     "path": "010-chapter-on-salat-ul-kusuf/001-200-sighting-the-new-moon-should-be-acted-upon-if-legally-co.mdx"
+    },
+    {
+     "title": "201- Solar and Lunar Eclipses Occur as an Admonishment from Allah",
+     "level": 2,
+     "number": 201,
+     "book_pages": [
+      288,
+      292
+     ],
+     "path": "010-chapter-on-salat-ul-kusuf/002-201-solar-and-lunar-eclipses-occur-as-an-admonishment-from-a.mdx"
+    }
+   ]
+  },
+  {
+   "title": "Prayer For Sending Rain",
+   "level": 1,
+   "number": null,
+   "book_pages": [
+    293,
+    293
+   ],
+   "path": "011-prayer-for-sending-rain/index.mdx",
+   "children": [
+    {
+     "title": "202- Virtue Of The Prayer For Sending Rain",
+     "level": 2,
+     "number": 202,
+     "book_pages": [
+      293,
+      298
+     ],
+     "path": "011-prayer-for-sending-rain/001-202-virtue-of-the-prayer-for-sending-rain.mdx"
+    },
+    {
+     "title": "203- Usury And Its Damaging Effects",
+     "level": 2,
+     "number": 203,
+     "book_pages": [
+      299,
+      316
+     ],
+     "path": "011-prayer-for-sending-rain/002-203-usury-and-its-damaging-effects.mdx"
+    },
+    {
+     "title": "204- Exhortation to piety and uprightness in Din",
+     "level": 2,
+     "number": 204,
+     "book_pages": [
+      317,
+      332
+     ],
+     "path": "011-prayer-for-sending-rain/003-204-exhortation-to-piety-and-uprightness-in-din.mdx"
+    }
+   ]
+  }
+ ]
+}
